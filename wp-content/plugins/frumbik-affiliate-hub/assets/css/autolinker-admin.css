@@ -1,0 +1,332 @@
+/**
+ * Keywords Autolinker Admin Styles
+ */
+
+/* Keywords Autolinker Settings Page */
+.affiliate-hub-settings-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.affiliate-hub-settings-main {
+    flex: 2;
+}
+
+.affiliate-hub-settings-sidebar {
+    flex: 1;
+}
+
+.affiliate-hub-info-box {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.affiliate-hub-info-box h3 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.affiliate-hub-info-box h4 {
+    margin-top: 15px;
+    color: #23282d;
+}
+
+/* Cache Statistics */
+.affiliate-hub-cache-stats .stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.affiliate-hub-cache-stats .stat-item:last-child {
+    border-bottom: none;
+}
+
+.affiliate-hub-cache-stats .stat-item strong {
+    color: #0073aa;
+}
+
+.affiliate-hub-cache-actions {
+    margin-top: 15px;
+}
+
+.affiliate-hub-cache-actions .button {
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+/* Keywords Meta Box */
+.affiliate-hub-autolinker-keywords {
+    position: relative;
+}
+
+.affiliate-hub-autolinker-keywords .form-table th {
+    width: 150px;
+}
+
+#autolink-keywords-container {
+    margin-bottom: 10px;
+}
+
+.keyword-tag {
+    display: block;
+    margin: 0 0 15px 0;
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    position: relative;
+}
+
+.keyword-tag:hover {
+    background: #f0f8ff;
+    border-color: #0073aa;
+}
+
+.keyword-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.keyword-tag input[type="text"] {
+    flex: 1;
+    border: 1px solid #ddd;
+    background: white;
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 3px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.keyword-tag input[type="text"]:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+.keyword-tag .remove-keyword {
+    background: #dc3232;
+    color: white;
+    border: none;
+    padding: 0 6px;
+    margin-left: 8px;
+    border-radius: 2px;
+    cursor: pointer;
+    line-height: 1.4;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.keyword-tag .remove-keyword:hover {
+    background: #a00;
+}
+
+#add-keyword {
+    margin-top: 5px;
+}
+
+/* Keywords Container Sortable */
+#autolink-keywords-container.ui-sortable .keyword-tag {
+    cursor: move;
+}
+
+#autolink-keywords-container.ui-sortable .keyword-tag:hover {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.ui-sortable-placeholder {
+    display: inline-block;
+    background: #0073aa;
+    border: 2px dashed #0073aa;
+    margin: 0 5px 8px 0;
+    width: 170px;
+    height: 32px;
+    border-radius: 3px;
+    opacity: 0.5;
+    vertical-align: top;
+}
+
+/* Settings Sections */
+.affiliate-hub-autolinker-settings h2 {
+    color: #23282d;
+    border-bottom: 1px solid #e1e1e1;
+    padding-bottom: 10px;
+}
+
+.affiliate-hub-autolinker-settings .form-table th {
+    padding: 15px 10px 15px 0;
+    width: 200px;
+}
+
+.affiliate-hub-autolinker-settings .form-table td {
+    padding: 15px 10px;
+}
+
+/* Post Types Checkboxes */
+.affiliate-hub-autolinker-settings fieldset label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.affiliate-hub-autolinker-settings fieldset input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Help Section Styling */
+.affiliate-hub-info-box ol {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.affiliate-hub-info-box ul {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.affiliate-hub-info-box li {
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .affiliate-hub-settings-container {
+        flex-direction: column;
+    }
+    
+    .affiliate-hub-settings-sidebar {
+        order: -1;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .keyword-tag {
+        display: block;
+        margin-bottom: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .keyword-tag input[type="text"] {
+        width: calc(100% - 40px);
+    }
+    
+    .affiliate-hub-cache-actions .button {
+        margin-bottom: 10px;
+        width: 100%;
+    }
+}
+
+/* Admin Notices in Settings */
+.affiliate-hub-autolinker-settings .notice {
+    margin: 15px 0;
+}
+
+/* Loading States */
+.affiliate-hub-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.affiliate-hub-loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #0073aa;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Keyword Status Messages */
+.keyword-status-message {
+    font-size: 12px;
+    margin-top: 5px;
+    padding: 6px 10px;
+    border-radius: 3px;
+    line-height: 1.4;
+    display: none;
+}
+
+.keyword-status-message.available {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.keyword-status-message.conflict {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.keyword-status-message.checking {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.keyword-status-message a {
+    color: inherit;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.keyword-status-message a:hover {
+    text-decoration: none;
+}
+
+.keyword-status-actions {
+    margin-top: 5px;
+}
+
+.keyword-status-actions a {
+    display: inline-block;
+    padding: 2px 8px;
+    background: rgba(0,0,0,0.1);
+    border-radius: 2px;
+    margin-right: 5px;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.keyword-status-actions a:hover {
+    background: rgba(0,0,0,0.2);
+}
+
+/* Remove old validation styles since we're using status messages now */
+.keyword-tag.duplicate,
+.keyword-tag.conflict,
+.keyword-tag.invalid {
+    border-color: #ddd;
+    background-color: #f9f9f9;
+}
+
+.keyword-tag.duplicate input[type="text"],
+.keyword-tag.conflict input[type="text"],
+.keyword-tag.invalid input[type="text"] {
+    border-color: #ddd;
+    box-shadow: none;
+}
+
+.keyword-tag.duplicate:before,
+.keyword-tag.conflict:before {
+    display: none;
+}

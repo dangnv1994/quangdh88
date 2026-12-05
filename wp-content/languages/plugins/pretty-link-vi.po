@@ -1,0 +1,1480 @@
+# Translation of Plugins - PrettyLinks – Affiliate Link Management, URL Shortener, Link Cloaking, Tracking &amp; Branded Short Links - Stable (latest release) in Vietnamese
+# This file is distributed under the same license as the Plugins - PrettyLinks – Affiliate Link Management, URL Shortener, Link Cloaking, Tracking &amp; Branded Short Links - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-03-29 08:21:28+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: vi_VN\n"
+"Project-Id-Version: Plugins - PrettyLinks – Affiliate Link Management, URL Shortener, Link Cloaking, Tracking &amp; Branded Short Links - Stable (latest release)\n"
+
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+msgid "Installed"
+msgstr "Đã cài đặt"
+
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:31
+msgid "Addon activated."
+msgstr "Tiện ích đã được kích hoạt."
+
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:74
+msgid "Could not deactivate the addon. Please deactivate from the Plugins page."
+msgstr "Không thể tắt tiện ích. Vui lòng tắt từ trang Plugins."
+
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:41
+msgid "Could not activate addon. Please refresh page and try again."
+msgstr "Không thể kích hoạt tiện ích. Vui lòng làm mới trang và thử lại."
+
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:36
+msgid "Could not activate addon. Please activate from the Plugins page."
+msgstr "Không thể kích hoạt tiện ích. Vui lòng kích hoạt từ trang Plugins."
+
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:22
+msgid "Could not activate addon. Please check user permissions."
+msgstr "Không thể kích hoạt tiện ích. Vui lòng kiểm tra quyền của người dùng."
+
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:50
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:169
+msgid "Growth Tools"
+msgstr "Công cụ tăng trưởng"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:653
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:680
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:707
+msgid "Invalid nonce"
+msgstr "Nonce không hợp lệ"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:930
+msgid "License deactivated successfully"
+msgstr "Hủy kích hoạt giấy phép thành công"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:869
+msgid "License activated successfully"
+msgstr "Kích hoạt giấy phép thành công"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:573
+msgid "Please enter your license key to access add-ons."
+msgstr "Vui lòng nhập mã giấy phép của bạn để truy cập tiện ích bổ sung."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:711
+msgid "Could not install plugin. Please download and install manually."
+msgstr "Không thể cài đặt plugin. Vui lòng tải xuống và cài đặt thủ công."
+
+#. Translators: %s unread notification count.
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/View.php:210
+msgid "%s unread notification"
+msgid_plural "%s unread notifications"
+msgstr[0] "%s thông báo chưa đọc"
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/Ajax.php:140
+msgid "Unknown error."
+msgstr "Lỗi không xác định."
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/Ajax.php:136
+msgid "Missing required parameter: id."
+msgstr "Thiếu tham số bắt buộc: id."
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/Ajax.php:132
+msgid "You are not allowed to perform this action."
+msgstr "Bạn không được phép thực hiện hành động này."
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/Ajax.php:128
+msgid "You must log in to perform this action."
+msgstr "Bạn phải đăng nhập để thực hiện hành động này."
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/Ajax.php:124
+msgid "Invalid nonce."
+msgstr "Nonce không hợp lệ."
+
+#: src/Admin/Pages/AddNew.php:22
+msgid "Add New"
+msgstr "Thêm mới"
+
+#: src/Stripe/data/countries.php:254
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+#: src/Stripe/data/countries.php:253
+msgid "Zambia"
+msgstr "Zambia"
+
+#: src/Stripe/data/countries.php:252
+msgid "Yemen"
+msgstr "Yemen"
+
+#: src/Stripe/data/countries.php:251
+msgid "Western Samoa"
+msgstr "Samoa thuộc Tây Ban Nha"
+
+#: src/Stripe/data/countries.php:250
+msgid "Western Sahara"
+msgstr "Tây Sahara"
+
+#: src/Stripe/data/countries.php:249
+msgid "Wallis and Futuna"
+msgstr "Wallis và Futuna"
+
+#: src/Stripe/data/countries.php:248
+msgid "Vietnam"
+msgstr "Việt Nam"
+
+#: src/Stripe/data/countries.php:247
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: src/Stripe/data/countries.php:246
+msgid "Vatican"
+msgstr "Vatican"
+
+#: src/Stripe/data/countries.php:245
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: src/Stripe/data/countries.php:244
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+#: src/Stripe/data/countries.php:243
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: src/Stripe/data/countries.php:242
+msgid "United States"
+msgstr "Hoa Kỳ"
+
+#: src/Stripe/data/countries.php:241
+msgid "United Kingdom (UK)"
+msgstr "Vương quốc Anh (UK)"
+
+#: src/Stripe/data/countries.php:240
+msgid "United Arab Emirates"
+msgstr "Các Tiểu vương quốc Ả Rập Thống nhất"
+
+#: src/Stripe/data/countries.php:239
+msgid "Ukraine"
+msgstr "Ukraine"
+
+#: src/Stripe/data/countries.php:238
+msgid "Uganda"
+msgstr "Uganda"
+
+#: src/Stripe/data/countries.php:237
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: src/Stripe/data/countries.php:236
+msgid "Turks and Caicos Islands"
+msgstr "Quần đảo Turks và Caicos"
+
+#: src/Stripe/data/countries.php:235
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+#: src/Stripe/data/countries.php:234
+msgid "Turkey"
+msgstr "Thổ Nhĩ Kỳ"
+
+#: src/Stripe/data/countries.php:233
+msgid "Tunisia"
+msgstr "Tunisia"
+
+#: src/Stripe/data/countries.php:232
+msgid "Trinidad and Tobago"
+msgstr "Trinidad và Tobago"
+
+#: src/Stripe/data/countries.php:231
+msgid "Tonga"
+msgstr "Tonga"
+
+#: src/Stripe/data/countries.php:230
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: src/Stripe/data/countries.php:229
+msgid "Togo"
+msgstr "Togo"
+
+#: src/Stripe/data/countries.php:228
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: src/Stripe/data/countries.php:227
+msgid "Thailand"
+msgstr "Thái Lan"
+
+#: src/Stripe/data/countries.php:226
+msgid "Tanzania"
+msgstr "Tanzania"
+
+#: src/Stripe/data/countries.php:225
+msgid "Tajikistan"
+msgstr "Tajikistan"
+
+#: src/Stripe/data/countries.php:224
+msgid "Taiwan"
+msgstr "Đài Loan"
+
+#: src/Stripe/data/countries.php:223
+msgid "Syria"
+msgstr "Syria"
+
+#: src/Stripe/data/countries.php:222
+msgid "Switzerland"
+msgstr "Thụy Sĩ"
+
+#: src/Stripe/data/countries.php:221
+msgid "Sweden"
+msgstr "Thụy Điển"
+
+#: src/Stripe/data/countries.php:220
+msgid "Swaziland"
+msgstr "Swaziland"
+
+#: src/Stripe/data/countries.php:219
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard và Jan Mayen"
+
+#: src/Stripe/data/countries.php:218
+msgid "Suriname"
+msgstr "Suriname"
+
+#: src/Stripe/data/countries.php:217
+msgid "Sudan"
+msgstr "Sudan"
+
+#: src/Stripe/data/countries.php:216
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: src/Stripe/data/countries.php:215
+msgid "Spain"
+msgstr "Tây Ban Nha"
+
+#: src/Stripe/data/countries.php:214
+msgid "South Sudan"
+msgstr "Nam Sudan"
+
+#: src/Stripe/data/countries.php:213
+msgid "South Korea"
+msgstr "Hàn Quốc"
+
+#: src/Stripe/data/countries.php:212
+msgid "South Georgia/Sandwich Islands"
+msgstr "Quần đảo Georgia và Sandwich Nam"
+
+#: src/Stripe/data/countries.php:211
+msgid "South Africa"
+msgstr "Nam Phi"
+
+#: src/Stripe/data/countries.php:210
+msgid "Somalia"
+msgstr "Somalia"
+
+#: src/Stripe/data/countries.php:209
+msgid "Solomon Islands"
+msgstr "Quần đảo Solomon"
+
+#: src/Stripe/data/countries.php:208
+msgid "Slovenia"
+msgstr "Slovenia"
+
+#: src/Stripe/data/countries.php:207
+msgid "Slovakia"
+msgstr "Slovakia"
+
+#: src/Stripe/data/countries.php:206
+msgid "Singapore"
+msgstr "Singapore"
+
+#: src/Stripe/data/countries.php:205
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+#: src/Stripe/data/countries.php:204
+msgid "Seychelles"
+msgstr "Seychelles"
+
+#: src/Stripe/data/countries.php:203
+msgid "Serbia"
+msgstr "Serbia"
+
+#: src/Stripe/data/countries.php:202
+msgid "Senegal"
+msgstr "Senegal"
+
+#: src/Stripe/data/countries.php:201
+msgid "Saudi Arabia"
+msgstr "Ả Rập Xê Út"
+
+#: src/Stripe/data/countries.php:199
+msgid "San Marino"
+msgstr "San Marino"
+
+#: src/Stripe/data/countries.php:198
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent và Grenadines"
+
+#: src/Stripe/data/countries.php:197
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre và Miquelon"
+
+#: src/Stripe/data/countries.php:196
+msgid "Saint Martin (Dutch part)"
+msgstr "Saint Martin (Phần Hà Lan)"
+
+#: src/Stripe/data/countries.php:195
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (Phần Pháp)"
+
+#: src/Stripe/data/countries.php:194
+msgid "Saint Lucia"
+msgstr "Saint Lucia"
+
+#: src/Stripe/data/countries.php:193
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts và Nevis"
+
+#: src/Stripe/data/countries.php:192
+msgid "Saint Helena"
+msgstr "Saint Helena"
+
+#: src/Stripe/data/countries.php:190
+msgid "Rwanda"
+msgstr "Rwanda"
+
+#: src/Stripe/data/countries.php:189
+msgid "Russia"
+msgstr "Nga"
+
+#: src/Stripe/data/countries.php:188
+msgid "Romania"
+msgstr "Romania"
+
+#: src/Stripe/data/countries.php:187
+msgid "Reunion"
+msgstr "Réunion"
+
+#: src/Stripe/data/countries.php:186
+msgid "Qatar"
+msgstr "Qatar"
+
+#: src/Stripe/data/countries.php:185
+msgid "Puerto Rico"
+msgstr "Puerto Rico"
+
+#: src/Stripe/data/countries.php:184
+msgid "Portugal"
+msgstr "Bồ Đào Nha"
+
+#: src/Stripe/data/countries.php:183
+msgid "Poland"
+msgstr "Ba Lan"
+
+#: src/Stripe/data/countries.php:182
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: src/Stripe/data/countries.php:181
+msgid "Philippines"
+msgstr "Philippines"
+
+#: src/Stripe/data/countries.php:180
+msgid "Peru"
+msgstr "Peru"
+
+#: src/Stripe/data/countries.php:179
+msgid "Paraguay"
+msgstr "Paraguay"
+
+#: src/Stripe/data/countries.php:178
+msgid "Papua New Guinea"
+msgstr "Papua New Guinea"
+
+#: src/Stripe/data/countries.php:177
+msgid "Panama"
+msgstr "Panama"
+
+#: src/Stripe/data/countries.php:176
+msgid "Palestinian Territory"
+msgstr "Lãnh thổ Palestine"
+
+#: src/Stripe/data/countries.php:175
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: src/Stripe/data/countries.php:174
+msgid "Oman"
+msgstr "Oman"
+
+#: src/Stripe/data/countries.php:173
+msgid "Norway"
+msgstr "Na Uy"
+
+#: src/Stripe/data/countries.php:172
+msgid "North Korea"
+msgstr "Bắc Triều Tiên"
+
+#: src/Stripe/data/countries.php:171
+msgid "Norfolk Island"
+msgstr "Đảo Norfolk"
+
+#: src/Stripe/data/countries.php:170
+msgid "Niue"
+msgstr "Niue"
+
+#: src/Stripe/data/countries.php:169
+msgid "Nigeria"
+msgstr "Nigeria"
+
+#: src/Stripe/data/countries.php:168
+msgid "Niger"
+msgstr "Niger"
+
+#: src/Stripe/data/countries.php:167
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+#: src/Stripe/data/countries.php:166
+msgid "New Zealand"
+msgstr "New Zealand"
+
+#: src/Stripe/data/countries.php:165
+msgid "New Caledonia"
+msgstr "New Caledonia"
+
+#: src/Stripe/data/countries.php:164
+msgid "Netherlands Antilles"
+msgstr "Quần đảo Antilles thuộc Hà Lan"
+
+#: src/Stripe/data/countries.php:163
+msgid "Netherlands"
+msgstr "Hà Lan"
+
+#: src/Stripe/data/countries.php:162
+msgid "Nepal"
+msgstr "Nepal"
+
+#: src/Stripe/data/countries.php:161
+msgid "Nauru"
+msgstr "Nauru"
+
+#: src/Stripe/data/countries.php:160
+msgid "Namibia"
+msgstr "Namibia"
+
+#: src/Stripe/data/countries.php:159
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: src/Stripe/data/countries.php:158
+msgid "Mozambique"
+msgstr "Mozambique"
+
+#: src/Stripe/data/countries.php:157
+msgid "Morocco"
+msgstr "Ma-rốc"
+
+#: src/Stripe/data/countries.php:156
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: src/Stripe/data/countries.php:155
+msgid "Montenegro"
+msgstr "Montenegro"
+
+#: src/Stripe/data/countries.php:154
+msgid "Mongolia"
+msgstr "Mông Cổ"
+
+#: src/Stripe/data/countries.php:153
+msgid "Monaco"
+msgstr "Monaco"
+
+#: src/Stripe/data/countries.php:152
+msgid "Moldova"
+msgstr "Moldova"
+
+#: src/Stripe/data/countries.php:151
+msgid "Micronesia"
+msgstr "Micronesia"
+
+#: src/Stripe/data/countries.php:150
+msgid "Mexico"
+msgstr "Mexico"
+
+#: src/Stripe/data/countries.php:149
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: src/Stripe/data/countries.php:148
+msgid "Mauritius"
+msgstr "Mauritius"
+
+#: src/Stripe/data/countries.php:147
+msgid "Mauritania"
+msgstr "Mauritania"
+
+#: src/Stripe/data/countries.php:146
+msgid "Martinique"
+msgstr "Martinique"
+
+#: src/Stripe/data/countries.php:145
+msgid "Marshall Islands"
+msgstr "Quần đảo Marshall"
+
+#: src/Stripe/data/countries.php:144
+msgid "Malta"
+msgstr "Malta"
+
+#: src/Stripe/data/countries.php:143
+msgid "Mali"
+msgstr "Mali"
+
+#: src/Stripe/data/countries.php:142
+msgid "Maldives"
+msgstr "Maldives"
+
+#: src/Stripe/data/countries.php:141
+msgid "Malaysia"
+msgstr "Malaysia"
+
+#: src/Stripe/data/countries.php:140
+msgid "Malawi"
+msgstr "Malawi"
+
+#: src/Stripe/data/countries.php:139
+msgid "Madagascar"
+msgstr "Madagascar"
+
+#: src/Stripe/data/countries.php:138
+msgid "Macedonia"
+msgstr "Macedonia"
+
+#: src/Stripe/data/countries.php:137
+msgid "Macao S.A.R., China"
+msgstr "Ma Cao, Trung Quốc"
+
+#: src/Stripe/data/countries.php:136
+msgid "Luxembourg"
+msgstr "Luxembourg"
+
+#: src/Stripe/data/countries.php:135
+msgid "Lithuania"
+msgstr "Lithuania"
+
+#: src/Stripe/data/countries.php:134
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: src/Stripe/data/countries.php:133
+msgid "Libya"
+msgstr "Libya"
+
+#: src/Stripe/data/countries.php:132
+msgid "Liberia"
+msgstr "Liberia"
+
+#: src/Stripe/data/countries.php:131
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: src/Stripe/data/countries.php:130
+msgid "Lebanon"
+msgstr "Liban"
+
+#: src/Stripe/data/countries.php:129
+msgid "Latvia"
+msgstr "Latvia"
+
+#: src/Stripe/data/countries.php:128
+msgid "Laos"
+msgstr "Lào"
+
+#: src/Stripe/data/countries.php:127
+msgid "Kyrgyzstan"
+msgstr "Kyrgyzstan"
+
+#: src/Stripe/data/countries.php:126
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: src/Stripe/data/countries.php:125
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: src/Stripe/data/countries.php:124
+msgid "Kenya"
+msgstr "Kenya"
+
+#: src/Stripe/data/countries.php:123
+msgid "Kazakhstan"
+msgstr "Kazakhstan"
+
+#: src/Stripe/data/countries.php:122
+msgid "Jordan"
+msgstr "Jordan"
+
+#: src/Stripe/data/countries.php:121
+msgid "Jersey"
+msgstr "Jersey"
+
+#: src/Stripe/data/countries.php:120
+msgid "Japan"
+msgstr "Nhật Bản"
+
+#: src/Stripe/data/countries.php:119
+msgid "Jamaica"
+msgstr "Jamaica"
+
+#: src/Stripe/data/countries.php:118
+msgid "Ivory Coast"
+msgstr "Bờ Biển Ngà"
+
+#: src/Stripe/data/countries.php:116
+msgid "Israel"
+msgstr "Israel"
+
+#: src/Stripe/data/countries.php:115
+msgid "Isle of Man"
+msgstr "Đảo Man"
+
+#: src/Stripe/data/countries.php:114
+msgid "Republic of Ireland"
+msgstr "Cộng hòa Ireland"
+
+#: src/Stripe/data/countries.php:113
+msgid "Iraq"
+msgstr "Iraq"
+
+#: src/Stripe/data/countries.php:112
+msgid "Iran"
+msgstr "Iran"
+
+#: src/Stripe/data/countries.php:111
+msgid "Indonesia"
+msgstr "Indonesia"
+
+#: src/Stripe/data/countries.php:110
+msgid "India"
+msgstr "Ấn Độ"
+
+#: src/Stripe/data/countries.php:109
+msgid "Iceland"
+msgstr "Iceland"
+
+#: src/Stripe/data/countries.php:108
+msgid "Hungary"
+msgstr "Hungary"
+
+#: src/Stripe/data/countries.php:107
+msgid "Hong Kong"
+msgstr "Hồng Kông"
+
+#: src/Stripe/data/countries.php:106
+msgid "Honduras"
+msgstr "Honduras"
+
+#: src/Stripe/data/countries.php:105
+msgid "Heard Island and McDonald Islands"
+msgstr "Đảo Heard và quần đảo McDonald"
+
+#: src/Stripe/data/countries.php:104
+msgid "Haiti"
+msgstr "Haiti"
+
+#: src/Stripe/data/countries.php:103
+msgid "Guyana"
+msgstr "Guyana"
+
+#: src/Stripe/data/countries.php:102
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+#: src/Stripe/data/countries.php:101
+msgid "Guinea"
+msgstr "Guinea"
+
+#: src/Stripe/data/countries.php:100
+msgid "Guernsey"
+msgstr "Guernsey"
+
+#: src/Stripe/data/countries.php:99
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: src/Stripe/data/countries.php:98
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: src/Stripe/data/countries.php:97
+msgid "Grenada"
+msgstr "Grenada"
+
+#: src/Stripe/data/countries.php:96
+msgid "Greenland"
+msgstr "Greenland"
+
+#: src/Stripe/data/countries.php:95
+msgid "Greece"
+msgstr "Hy Lạp"
+
+#: src/Stripe/data/countries.php:94
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: src/Stripe/data/countries.php:93
+msgid "Ghana"
+msgstr "Ghana"
+
+#: src/Stripe/data/countries.php:92
+msgid "Germany"
+msgstr "Đức"
+
+#: src/Stripe/data/countries.php:91
+msgid "Georgia"
+msgstr "Gruzia"
+
+#: src/Stripe/data/countries.php:90
+msgid "Gambia"
+msgstr "Gambia"
+
+#: src/Stripe/data/countries.php:89
+msgid "Gabon"
+msgstr "Gabon"
+
+#: src/Stripe/data/countries.php:88
+msgid "French Southern Territories"
+msgstr "Vùng đất phía Nam thuộc Pháp"
+
+#: src/Stripe/data/countries.php:87
+msgid "French Polynesia"
+msgstr "Polynésie thuộc Pháp"
+
+#: src/Stripe/data/countries.php:86
+msgid "French Guiana"
+msgstr "Guyana thuộc Pháp"
+
+#: src/Stripe/data/countries.php:85
+msgid "France"
+msgstr "Pháp"
+
+#: src/Stripe/data/countries.php:84
+msgid "Finland"
+msgstr "Phần Lan"
+
+#: src/Stripe/data/countries.php:83
+msgid "Fiji"
+msgstr "Fiji"
+
+#: src/Stripe/data/countries.php:82
+msgid "Faroe Islands"
+msgstr "Quần đảo Faroe"
+
+#: src/Stripe/data/countries.php:81
+msgid "Falkland Islands"
+msgstr "Quần đảo Falkland"
+
+#: src/Stripe/data/countries.php:80
+msgid "Ethiopia"
+msgstr "Ethiopia"
+
+#: src/Stripe/data/countries.php:79
+msgid "Estonia"
+msgstr "Estonia"
+
+#: src/Stripe/data/countries.php:78
+msgid "Eritrea"
+msgstr "Eritrea"
+
+#: src/Stripe/data/countries.php:77
+msgid "Equatorial Guinea"
+msgstr "Guinea Xích đạo"
+
+#: src/Stripe/data/countries.php:76
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: src/Stripe/data/countries.php:75
+msgid "Egypt"
+msgstr "Ai Cập"
+
+#: src/Stripe/data/countries.php:74
+msgid "Ecuador"
+msgstr "Ecuador"
+
+#: src/Stripe/data/countries.php:73
+msgid "Dominican Republic"
+msgstr "Cộng hòa Dominica"
+
+#: src/Stripe/data/countries.php:72
+msgid "Dominica"
+msgstr "Dominica"
+
+#: src/Stripe/data/countries.php:71
+msgid "Djibouti"
+msgstr "Djibouti"
+
+#: src/Stripe/data/countries.php:70
+msgid "Denmark"
+msgstr "Đan Mạch"
+
+#: src/Stripe/data/countries.php:69
+msgid "Czech Republic"
+msgstr "Cộng hòa Séc"
+
+#: src/Stripe/data/countries.php:68
+msgid "Cyprus"
+msgstr "Síp"
+
+#: src/Stripe/data/countries.php:66
+msgid "Cuba"
+msgstr "Cuba"
+
+#: src/Stripe/data/countries.php:65
+msgid "Croatia"
+msgstr "Croatia"
+
+#: src/Stripe/data/countries.php:64
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: src/Stripe/data/countries.php:63
+msgid "Cook Islands"
+msgstr "Quần đảo Cook"
+
+#: src/Stripe/data/countries.php:62
+msgid "Congo (Kinshasa)"
+msgstr "Cộng hòa Dân chủ Congo"
+
+#: src/Stripe/data/countries.php:61
+msgid "Congo (Brazzaville)"
+msgstr "Cộng hòa Congo"
+
+#: src/Stripe/data/countries.php:60
+msgid "Comoros"
+msgstr "Comoros"
+
+#: src/Stripe/data/countries.php:59
+msgid "Colombia"
+msgstr "Colombia"
+
+#: src/Stripe/data/countries.php:58
+msgid "Cocos (Keeling) Islands"
+msgstr "Quần đảo Cocos (Keeling)"
+
+#: src/Stripe/data/countries.php:57
+msgid "Christmas Island"
+msgstr "Đảo Giáng Sinh"
+
+#: src/Stripe/data/countries.php:56
+msgid "China"
+msgstr "Trung Quốc"
+
+#: src/Stripe/data/countries.php:55
+msgid "Chile"
+msgstr "Chile"
+
+#: src/Stripe/data/countries.php:54
+msgid "Chad"
+msgstr "Chad"
+
+#: src/Stripe/data/countries.php:53
+msgid "Central African Republic"
+msgstr "Cộng hòa Trung Phi"
+
+#: src/Stripe/data/countries.php:52
+msgid "Cayman Islands"
+msgstr "Quần đảo Cayman"
+
+#: src/Stripe/data/countries.php:51
+msgid "Cape Verde"
+msgstr "Cabo Verde"
+
+#: src/Stripe/data/countries.php:50
+msgid "Canada"
+msgstr "Canada"
+
+#: src/Stripe/data/countries.php:49
+msgid "Cameroon"
+msgstr "Cameroon"
+
+#: src/Stripe/data/countries.php:48
+msgid "Cambodia"
+msgstr "Campuchia"
+
+#: src/Stripe/data/countries.php:47
+msgid "Burundi"
+msgstr "Burundi"
+
+#: src/Stripe/data/countries.php:46
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: src/Stripe/data/countries.php:45
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+#: src/Stripe/data/countries.php:44
+msgid "Brunei"
+msgstr "Brunei"
+
+#: src/Stripe/data/countries.php:43
+msgid "British Virgin Islands"
+msgstr "Quần đảo Virgin thuộc Anh"
+
+#: src/Stripe/data/countries.php:42
+msgid "British Indian Ocean Territory"
+msgstr "Lãnh thổ Ấn Độ Dương thuộc Anh"
+
+#: src/Stripe/data/countries.php:41
+msgid "Brazil"
+msgstr "Brazil"
+
+#: src/Stripe/data/countries.php:40
+msgid "Bouvet Island"
+msgstr "Đảo Bouvet"
+
+#: src/Stripe/data/countries.php:39
+msgid "Botswana"
+msgstr "Botswana"
+
+#: src/Stripe/data/countries.php:38
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia và Herzegovina"
+
+#: src/Stripe/data/countries.php:37
+msgid "Bonaire, Saint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius và Saba"
+
+#: src/Stripe/data/countries.php:36
+msgid "Bolivia"
+msgstr "Bolivia"
+
+#: src/Stripe/data/countries.php:35
+msgid "Bhutan"
+msgstr "Bhutan"
+
+#: src/Stripe/data/countries.php:34
+msgid "Bermuda"
+msgstr "Bermuda"
+
+#: src/Stripe/data/countries.php:33
+msgid "Benin"
+msgstr "Bénin"
+
+#: src/Stripe/data/countries.php:32
+msgid "Belize"
+msgstr "Belize"
+
+#: src/Stripe/data/countries.php:31
+msgid "Belau"
+msgstr "Palau"
+
+#: src/Stripe/data/countries.php:30
+msgid "Belgium"
+msgstr "Bỉ"
+
+#: src/Stripe/data/countries.php:29
+msgid "Belarus"
+msgstr "Belarus"
+
+#: src/Stripe/data/countries.php:28
+msgid "Barbados"
+msgstr "Barbados"
+
+#: src/Stripe/data/countries.php:27
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#: src/Stripe/data/countries.php:26
+msgid "Bahrain"
+msgstr "Bahrain"
+
+#: src/Stripe/data/countries.php:25
+msgid "Bahamas"
+msgstr "Bahamas"
+
+#: src/Stripe/data/countries.php:24
+msgid "Azerbaijan"
+msgstr "Azerbaijan"
+
+#: src/Stripe/data/countries.php:23
+msgid "Austria"
+msgstr "Áo"
+
+#: src/Stripe/data/countries.php:22
+msgid "Australia"
+msgstr "Úc"
+
+#: src/Stripe/data/countries.php:21
+msgid "Aruba"
+msgstr "Aruba"
+
+#: src/Stripe/data/countries.php:20
+msgid "Armenia"
+msgstr "Armenia"
+
+#: src/Stripe/data/countries.php:19
+msgid "Argentina"
+msgstr "Argentina"
+
+#: src/Stripe/data/countries.php:18
+msgid "Antigua and Barbuda"
+msgstr "Antigua và Barbuda"
+
+#: src/Stripe/data/countries.php:17
+msgid "Antarctica"
+msgstr "Nam Cực"
+
+#: src/Stripe/data/countries.php:16
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: src/Stripe/data/countries.php:15
+msgid "Angola"
+msgstr "Angola"
+
+#: src/Stripe/data/countries.php:14
+msgid "Andorra"
+msgstr "Andorra"
+
+#: src/Stripe/data/countries.php:13
+msgid "Algeria"
+msgstr "Algeria"
+
+#: src/Stripe/data/countries.php:12
+msgid "Albania"
+msgstr "Albania"
+
+#: src/Stripe/data/countries.php:10
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+#: src/Stripe/InvoiceRenderer.php:202
+msgid "Total"
+msgstr "Tổng cộng"
+
+#: src/Stripe/InvoiceRenderer.php:200
+msgid "Tax"
+msgstr "Thuế"
+
+#: src/Stripe/InvoiceRenderer.php:197
+msgid "Discount"
+msgstr "Giảm giá"
+
+#: src/Stripe/InvoiceRenderer.php:195
+msgid "Subtotal"
+msgstr "Tổng tiền hàng"
+
+#: src/Onboarding/Wizard.php:1114
+msgid "Recommended"
+msgstr "Được đề xuất"
+
+#: src/Stripe/CustomerPortal.php:79
+msgid "The Customer Portal is not yet configured."
+msgstr "Cổng thông tin khách hàng chưa được cấu hình."
+
+#: src/Stripe/CustomerPortal.php:74 assets/js/build/options.js:1
+msgid "Configure Customer Portal"
+msgstr "Cấu hình cổng thông tin khách hàng"
+
+#: src/Rest/Controllers/StripeController.php:677
+msgid "The given tax behavior is not supported"
+msgstr "Hành vi thuế được cung cấp không được hỗ trợ"
+
+#: src/Rest/Controllers/StripeController.php:672
+msgid "The given custom billing interval is not supported"
+msgstr "Khoảng thời gian thanh toán tùy chỉnh được cung cấp không được hỗ trợ"
+
+#: src/Rest/Controllers/StripeController.php:669
+msgid "The given custom billing interval count must be numeric and greater than zero"
+msgstr "Số lượng khoảng thời gian thanh toán tùy chỉnh phải là số và lớn hơn không"
+
+#: src/Rest/Controllers/StripeController.php:665
+msgid "The given billing period is not supported"
+msgstr "Chu kỳ thanh toán đã cho không được hỗ trợ"
+
+#: src/Rest/Controllers/StripeController.php:661
+msgid "The given product type is not supported"
+msgstr "Loại sản phẩm đã cho không được hỗ trợ"
+
+#: src/Rest/Controllers/StripeController.php:658
+msgid "The given currency is not supported"
+msgstr "Loại tiền tệ đã cho không được hỗ trợ"
+
+#: src/Rest/Controllers/StripeController.php:655
+msgid "A product currency is required"
+msgstr "Cần có loại tiền tệ cho sản phẩm"
+
+#: src/Rest/Controllers/StripeController.php:652
+msgid "The product price must be numeric and greater than zero"
+msgstr "Giá sản phẩm phải là số và lớn hơn không"
+
+#: src/Rest/Controllers/StripeController.php:649
+msgid "A product price is required"
+msgstr "Cần có giá sản phẩm"
+
+#: src/Rest/Controllers/StripeController.php:646
+msgid "A product name is required"
+msgstr "Cần có tên sản phẩm"
+
+#: src/Stripe/Client.php:83
+msgid "Invalid response from the remote server"
+msgstr "Phản hồi không hợp lệ từ máy chủ từ xa"
+
+#: src/Stripe/Client.php:76
+msgid "HTTP error"
+msgstr "Lỗi HTTP"
+
+#: src/Stripe/ConnectAjax.php:135 src/Stripe/ConnectAjax.php:142
+msgid "Sorry, the disconnect failed."
+msgstr "Xin lỗi, ngắt kết nối không thành công."
+
+#: src/Stripe/ConnectAjax.php:101 src/Stripe/ConnectAjax.php:118
+msgid "Sorry, the refresh failed."
+msgstr "Xin lỗi, làm mới không thành công."
+
+#: src/Stripe/ConnectAjax.php:58
+msgid "Sorry, updating your credentials failed. (pmt)"
+msgstr "Xin lỗi, cập nhật thông tin đăng nhập của bạn không thành công. (thanh toán)"
+
+#: src/Stripe/ConnectAjax.php:50
+msgid "Sorry, updating your credentials failed. (security)"
+msgstr "Xin lỗi, cập nhật thông tin đăng nhập của bạn không thành công. (bảo mật)"
+
+#: src/Stripe/data/countries.php:117
+msgid "Italy"
+msgstr "Italy"
+
+#: src/Onboarding/Wizard.php:627 assets/js/build/options.js:1
+#: assets/js/build/shared.js:9
+msgid "PrettyPay™"
+msgstr "PrettyPay™"
+
+#: src/Onboarding/views/welcome.php:24
+msgid "Get Started"
+msgstr "Bắt đầu"
+
+#: src/Admin/Dashboard.php:164
+msgid "Create Pretty Link"
+msgstr "Tạo Liên kết Đẹp"
+
+#: src/Onboarding/views/finish.php:29
+msgid "Finish setup"
+msgstr "Hoàn tất thiết lập"
+
+#: src/Onboarding/Wizard.php:628
+msgid "Finish"
+msgstr "Hoàn thành"
+
+#: src/Onboarding/views/category.php:49 src/Onboarding/views/features.php:118
+#: src/Onboarding/views/finish.php:140 src/Onboarding/views/license.php:57
+#: src/Onboarding/views/paylinks.php:67 assets/js/build/options.js:19
+#: assets/js/build/options.js:20
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: src/Onboarding/views/category.php:103
+msgid "Skip"
+msgstr "Bỏ qua"
+
+#: src/Onboarding/views/features.php:52 src/Onboarding/Wizard.php:1148
+msgid "Link Tracking"
+msgstr "Theo dõi Liên kết"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/views/license-deactivation-form.php:79
+msgid "Product"
+msgstr "Sản phẩm"
+
+#: src/Onboarding/views/features.php:97
+msgid "MonsterInsights"
+msgstr "MonsterInsights"
+
+#: src/Onboarding/Wizard.php:629
+msgid "Complete"
+msgstr "Hoàn thành"
+
+#: src/Onboarding/views/complete.php:24
+msgid "Finish Setup"
+msgstr "Hoàn thành thiết lập"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/views/license-activation-form.php:47
+#: assets/js/build/options.js:1
+msgid "Activate License"
+msgstr "Kích hoạt giấy phép"
+
+#: src/Admin/PluginRow.php:30
+msgid "Manage License"
+msgstr "Quản lý giấy phép"
+
+#. Translators: %s: add-on status label.
+#: vendor-prefixed/caseproof/ground-level-mothership/views/products.php:66
+msgid "Status: %s"
+msgstr "Trạng thái: %s"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:654
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+#: assets/js/build/addons.js:1
+msgid "Not Installed"
+msgstr "Chưa cài đặt"
+
+#: src/Admin/Pages/WhatsNew.php:221
+#: src/Admin/Upsell/ProductDisplaysLocked.php:31
+#: src/Admin/Upsell/ProUpsell.php:227 src/Licensing/PlanCatalog.php:102
+msgid "Product Displays"
+msgstr "Hiển thị sản phẩm"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/views/products.php:17
+msgid "Available Add-ons"
+msgstr "Tiện ích bổ sung có sẵn"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/views/products.php:25
+#: assets/js/build/addons.js:1
+msgid "Search add-ons"
+msgstr "Tìm kiếm tiện ích bổ sung"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/views/products.php:21
+#: assets/js/build/addons.js:1
+msgid "Refresh Add-ons"
+msgstr "Làm mới tiện ích bổ sung"
+
+#: src/Admin/TopBar.php:116
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:557
+msgid "Plugin installed."
+msgstr "Plugin đã được cài đặt."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:437
+#: assets/js/build/addons.js:1
+msgid "Add-on deactivated."
+msgstr "Tiện ích bổ sung đã bị tắt."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:436
+#: vendor-prefixed/caseproof/growth-tools/src/Helper/AddonHelper.php:72
+msgid "Plugin deactivated."
+msgstr "Plugin đã bị tắt."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:365
+msgid "Plugin activated."
+msgstr "Plugin đã được kích hoạt."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:645
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:704
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+#: assets/js/build/addons.js:1
+msgid "Deactivate"
+msgstr "Tắt"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:663
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:702
+#: assets/js/build/addons.js:1
+msgid "Inactive"
+msgstr "Không hoạt động"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:643
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:701
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+#: assets/js/build/addons.js:1 assets/js/build/options.js:1
+msgid "Active"
+msgstr "Hoạt động"
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/View.php:307
+msgid "Dismiss All"
+msgstr "Bỏ qua tất cả"
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/View.php:311
+msgid "Close"
+msgstr "Đóng"
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/View.php:310
+msgid "Inbox"
+msgstr "Hộp thư đến"
+
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Models/Button.php:128
+#: vendor-prefixed/caseproof/ground-level-in-product-notifications/Services/View.php:306
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:277
+msgid "Security check failed."
+msgstr "Kiểm tra bảo mật thất bại."
+
+#: src/Stripe/ConnectAjax.php:62 src/Stripe/ConnectAjax.php:104
+#: src/Stripe/ConnectAjax.php:138
+msgid "Sorry, you don't have permission to do this."
+msgstr "Xin lỗi, bạn không có quyền thực hiện thao tác này."
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:286
+msgid "Bad request."
+msgstr "Yêu cầu không hợp lệ."
+
+#: src/Editor/ClassicEditor.php:111 src/Onboarding/views/features.php:74
+#: src/Onboarding/Wizard.php:1154 assets/js/build/editor.js:1
+msgid "Sponsored"
+msgstr "Được tài trợ"
+
+#: src/Editor/ClassicEditor.php:120
+msgid "Edit Pretty Link"
+msgstr "Chỉnh sửa Pretty Link"
+
+#: src/Editor/ClassicEditor.php:109 assets/js/build/editor.js:1
+msgid "Open in New Tab"
+msgstr "Mở trong tab mới"
+
+#. Translators: %s: site domain.
+#: vendor-prefixed/caseproof/ground-level-mothership/views/license-deactivation-form.php:67
+msgid "Active on %s"
+msgstr "Hoạt động trên %s"
+
+#: src/Admin/Pages/Onboarding.php:32 src/Onboarding/views/welcome.php:15
+msgid "Welcome to Pretty Links"
+msgstr "Chào mừng đến với Pretty Links"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:622
+msgid "Upgrade"
+msgstr "Nâng cấp"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:647
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:674
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/LicenseManager.php:701
+msgid "Insufficient permissions"
+msgstr "Quyền không đủ"
+
+#: src/Admin/PluginRow.php:24
+msgid "Settings"
+msgstr "Cài đặt"
+
+#. translators: suffix appended to Pro-locked options in the Lite dropdown.
+#: src/Admin/Pages/WhatsNew.php:286 src/Admin/Upsell/ProUpsell.php:573
+#: src/Licensing/PlanCatalog.php:218 assets/js/build/shared.js:3
+#: assets/js/build/shared.js:7 assets/js/build/shared.js:8
+msgid "Pro"
+msgstr "Pro"
+
+#. Plugin URI of the plugin
+#: pretty-link.php
+msgid "https://prettylinks.com/pl/plugin-uri"
+msgstr "https://prettylinks.com/pl/plugin-uri"
+
+#: src/Admin/Upsell/ProUpsell.php:374 assets/js/build/shared.js:8
+msgid "Upgrade to Pretty Links Pro"
+msgstr "Nâng cấp lên Pretty Links Pro"
+
+#: src/Onboarding/views/license.php:57
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:664
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:703
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+#: assets/js/build/addons.js:1
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#: src/Admin/PluginRow.php:27
+msgid "Docs"
+msgstr "Tài liệu"
+
+#: src/Admin/Upsell/ProUpsell.php:251
+msgid "Bookmarklet"
+msgstr "Bookmarklet"
+
+#: src/Editor/ClassicEditor.php:114 assets/js/build/editor.js:1
+#: assets/js/build/shared.js:8 assets/js/build/shared.js:12
+#: assets/js/build/shared.js:17 assets/js/build/shared.js:19
+msgid "Slug"
+msgstr "Slug"
+
+#: src/Editor/ClassicEditor.php:112 assets/js/build/editor.js:1
+msgid "Create New Pretty Link"
+msgstr "Tạo Pretty Link Mới"
+
+#: src/Editor/ClassicEditor.php:104 src/Editor/ClassicEditor.php:119
+msgid "Insert Pretty Link"
+msgstr "Chèn Pretty Link"
+
+#: src/Onboarding/views/features.php:63 src/Onboarding/Wizard.php:1151
+msgid "No Follow"
+msgstr "No Follow"
+
+#: src/Admin/Pages/Addons.php:22 src/Admin/Pages/Addons.php:23
+#: src/Onboarding/views/features.php:92 assets/js/build/addons.js:1
+msgid "Add-ons"
+msgstr "Tiện ích mở rộng"
+
+#: src/Onboarding/views/finish.php:94 src/Onboarding/Wizard.php:623
+#: assets/js/build/options.js:19
+msgid "License"
+msgstr "Giấy phép"
+
+#: vendor-prefixed/caseproof/ground-level-mothership/Manager/AddonsManager.php:655
+#: assets/js/build/addons.js:1
+msgid "Install Add-on"
+msgstr "Cài đặt tiện ích mở rộng"
+
+#. translators: %s: error message returned by the licenses server.
+#: src/Licensing/LicenseManager.php:1011
+msgid "Error with PRETTYLINK_LICENSE_KEY: %s"
+msgstr "Lỗi với PRETTYLINK_LICENSE_KEY: %s"
+
+#. Translators: %s: site domain.
+#: vendor-prefixed/caseproof/ground-level-mothership/views/license-deactivation-form.php:175
+msgid "Deactivate License Key on %s"
+msgstr "Hủy kích hoạt mã bản quyền trên %s"
+
+#: vendor-prefixed/caseproof/growth-tools/src/App.php:80
+msgid "Install"
+msgstr "Cài đặt"
+
+#: src/Admin/Upsell/ProUpsell.php:55 assets/js/build/shared.js:7
+msgid "Upgrade to Pro"
+msgstr "Nâng cấp lên Pro"
+
+#: src/Editor/ClassicEditor.php:107
+msgid "Update"
+msgstr "Cập nhật"
+
+#: src/Admin/Pages/Options.php:22 src/Admin/Pages/Options.php:23
+#: assets/js/build/options.js:20
+msgid "Options"
+msgstr "Tùy chọn"
+
+#: src/Editor/ClassicEditor.php:108 assets/js/build/clicks.js:5
+#: assets/js/build/options.js:18 assets/js/build/options.js:19
+#: assets/js/build/options.js:20 assets/js/build/shared.js:3
+#: assets/js/build/shared.js:13 assets/js/build/shared.js:15
+#: assets/js/build/shared.js:19
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/Editor/ClassicEditor.php:106 assets/js/build/editor.js:1
+#: assets/js/build/shared.js:14
+msgid "Apply"
+msgstr "Đồng ý"
+
+#: src/Editor/ClassicEditor.php:110 assets/js/build/editor.js:1
+msgid "Nofollow"
+msgstr "Nofollow"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: pretty-link.php src/Admin/Page.php:52 src/Admin/Page.php:94
+#: src/Admin/Page.php:114 src/Admin/Pages/Links.php:31
+#: src/Admin/Pages/Links.php:32 src/Admin/Pages/Links.php:41
+#: src/Admin/Pages/Links.php:42 src/Admin/Pages/WhatsNew.php:254
+#: src/Admin/PluginRow.php:59 src/Admin/TopBar.php:71
+#: src/Onboarding/Wizard.php:610 assets/js/build/shared.js:7
+msgid "Pretty Links"
+msgstr "Pretty Links"
+
+#: src/Admin/AdminBar.php:35 src/Onboarding/Wizard.php:625
+#: assets/js/build/editor.js:1
+msgid "Pretty Link"
+msgstr "Pretty Link"
+
+#: src/Admin/Dashboard.php:127 src/Editor/ClassicEditor.php:113
+#: src/Onboarding/views/first-link.php:41 assets/js/build/editor.js:1
+#: assets/js/build/shared.js:8
+msgid "Target URL"
+msgstr "URL Mục tiêu"

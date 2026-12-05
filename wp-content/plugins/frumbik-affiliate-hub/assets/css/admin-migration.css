@@ -1,0 +1,618 @@
+/**
+ * Affiliate Hub - Migration Wizard Styles
+ *
+ * @package AffiliateHub
+ * @since   2.1.0
+ */
+
+/* =========================================================================
+   Step indicator
+   ========================================================================= */
+
+.frumbik-migration-steps {
+	display: flex;
+	align-items: center;
+	gap: 0;
+	margin: 24px 0 32px;
+	padding: 0;
+	list-style: none;
+	counter-reset: step;
+}
+
+.frumbik-migration-step {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex: 1;
+	position: relative;
+	padding: 12px 16px;
+	background: #f0f0f1;
+	border: 1px solid #dcdcde;
+	border-right: none;
+	color: #787c82;
+	font-size: 13px;
+}
+
+.frumbik-migration-step:first-child {
+	border-radius: 4px 0 0 4px;
+}
+
+.frumbik-migration-step:last-child {
+	border-radius: 0 4px 4px 0;
+	border-right: 1px solid #dcdcde;
+}
+
+.frumbik-migration-step.active {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+}
+
+.frumbik-migration-step.completed {
+	background: #e7f5e8;
+	border-color: #00a32a;
+	color: #00a32a;
+}
+
+.frumbik-migration-step-number {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: #dcdcde;
+	color: #50575e;
+	font-weight: 600;
+	font-size: 12px;
+	flex-shrink: 0;
+}
+
+.frumbik-migration-step.active .frumbik-migration-step-number {
+	background: rgba(255, 255, 255, 0.3);
+	color: #fff;
+}
+
+.frumbik-migration-step.completed .frumbik-migration-step-number {
+	background: #00a32a;
+	color: #fff;
+}
+
+.frumbik-migration-step-label {
+	font-weight: 500;
+}
+
+/* =========================================================================
+   Plugin detection cards (Step 1)
+   ========================================================================= */
+
+.frumbik-migration-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 16px;
+	margin: 24px 0;
+}
+
+.frumbik-migration-card {
+	display: block;
+	cursor: pointer;
+}
+
+.frumbik-migration-card input[type="radio"] {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.frumbik-migration-card-inner {
+	padding: 20px;
+	border: 2px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.frumbik-migration-card input[type="radio"]:checked + .frumbik-migration-card-inner {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.frumbik-migration-card input[type="radio"]:focus + .frumbik-migration-card-inner {
+	box-shadow: 0 0 0 2px #2271b1;
+}
+
+.frumbik-migration-card-inner:hover {
+	border-color: #a7aaad;
+}
+
+.frumbik-migration-card-inner h3 {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.frumbik-migration-card-stats {
+	list-style: none;
+	margin: 12px 0 0;
+	padding: 0;
+	display: flex;
+	gap: 16px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.frumbik-migration-card-stats strong {
+	display: block;
+	font-size: 18px;
+	color: #1d2327;
+}
+
+/* =========================================================================
+   Status badges
+   ========================================================================= */
+
+.frumbik-migration-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.frumbik-migration-badge--active {
+	background: #e7f5e8;
+	color: #00a32a;
+}
+
+.frumbik-migration-badge--inactive {
+	background: #fcf0e3;
+	color: #996800;
+}
+
+.frumbik-migration-badge--data-only {
+	background: #f0f0f1;
+	color: #787c82;
+}
+
+/* =========================================================================
+   Configuration form (Step 2)
+   ========================================================================= */
+
+.frumbik-migration-section {
+	margin: 24px 0;
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.frumbik-migration-section h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.frumbik-migration-section fieldset {
+	border: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.frumbik-migration-section legend h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.frumbik-migration-checkbox-group {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.frumbik-migration-checkbox {
+	display: block;
+	padding: 12px;
+	border: 1px solid #f0f0f1;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.frumbik-migration-checkbox:hover {
+	background: #f9f9f9;
+}
+
+.frumbik-migration-checkbox-label {
+	font-weight: 500;
+}
+
+.frumbik-migration-checkbox-label em {
+	font-weight: 400;
+	color: #787c82;
+}
+
+.frumbik-migration-count {
+	color: #787c82;
+	font-weight: 400;
+}
+
+.frumbik-migration-warning {
+	margin: 6px 0 0 24px;
+	color: #996800;
+	font-size: 12px;
+}
+
+.frumbik-migration-warning .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+	vertical-align: text-bottom;
+}
+
+/* Radio cards for conflict resolution */
+.frumbik-migration-radio-cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.frumbik-migration-radio-card {
+	display: block;
+	cursor: pointer;
+}
+
+.frumbik-migration-radio-card input[type="radio"] {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+.frumbik-migration-radio-card-inner {
+	padding: 16px;
+	border: 2px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	transition: border-color 0.15s, box-shadow 0.15s;
+	text-align: center;
+}
+
+.frumbik-migration-radio-card input[type="radio"]:checked + .frumbik-migration-radio-card-inner {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.frumbik-migration-radio-card input[type="radio"]:focus + .frumbik-migration-radio-card-inner {
+	box-shadow: 0 0 0 2px #2271b1;
+}
+
+.frumbik-migration-radio-card-inner:hover {
+	border-color: #a7aaad;
+}
+
+.frumbik-migration-radio-card-inner strong {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.frumbik-migration-radio-card-inner p {
+	margin: 0;
+	font-size: 12px;
+	color: #787c82;
+}
+
+/* =========================================================================
+   Empty state
+   ========================================================================= */
+
+.frumbik-migration-empty-state {
+	text-align: center;
+	padding: 48px 24px;
+	background: #f9f9f9;
+	border: 1px dashed #dcdcde;
+	border-radius: 4px;
+	margin: 24px 0;
+}
+
+.frumbik-migration-empty-state .dashicons {
+	font-size: 48px;
+	width: 48px;
+	height: 48px;
+	color: #a7aaad;
+	margin-bottom: 12px;
+}
+
+.frumbik-migration-empty-state p {
+	font-size: 14px;
+	color: #787c82;
+	max-width: 480px;
+	margin: 0 auto;
+}
+
+/* =========================================================================
+   Summary cards (Step 3)
+   ========================================================================= */
+
+.frumbik-migration-summary-cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+	margin: 24px 0;
+}
+
+.frumbik-migration-summary-card {
+	text-align: center;
+	padding: 20px;
+	border-radius: 4px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.frumbik-migration-summary-number {
+	display: block;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.frumbik-migration-summary-label {
+	display: block;
+	margin-top: 4px;
+	font-size: 13px;
+	color: #787c82;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.frumbik-migration-summary--new .frumbik-migration-summary-number {
+	color: #00a32a;
+}
+
+.frumbik-migration-summary--duplicates .frumbik-migration-summary-number {
+	color: #996800;
+}
+
+.frumbik-migration-summary--errors .frumbik-migration-summary-number {
+	color: #d63638;
+}
+
+/* Status labels in preview table */
+.frumbik-migration-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.frumbik-status--new {
+	background: #e7f5e8;
+	color: #00a32a;
+}
+
+.frumbik-status--skip {
+	background: #f0f0f1;
+	color: #787c82;
+}
+
+.frumbik-status--rename {
+	background: #fcf0e3;
+	color: #996800;
+}
+
+.frumbik-status--overwrite {
+	background: #fce2e4;
+	color: #d63638;
+}
+
+.frumbik-status--error {
+	background: #fce2e4;
+	color: #d63638;
+}
+
+/* Source-specific conversion notices */
+.frumbik-migration-conversion-notice {
+	margin: 1em 0;
+}
+
+.frumbik-migration-conversion-notice ul {
+	list-style: disc;
+	margin-left: 1.5em;
+}
+
+/* Loading spinner */
+.frumbik-migration-loading {
+	text-align: center;
+	padding: 32px;
+}
+
+.frumbik-migration-loading .spinner {
+	float: none;
+	margin: 0 auto 8px;
+}
+
+.frumbik-migration-error {
+	color: #d63638;
+	font-weight: 500;
+}
+
+/* =========================================================================
+   Progress bar (Step 4)
+   ========================================================================= */
+
+.frumbik-migration-progress-wrap {
+	margin: 24px 0;
+}
+
+.frumbik-migration-progress-bar {
+	width: 100%;
+	height: 24px;
+	background: #f0f0f1;
+	border-radius: 12px;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+}
+
+.frumbik-migration-progress-fill {
+	height: 100%;
+	background: linear-gradient(90deg, #2271b1, #135e96);
+	border-radius: 12px;
+	transition: width 0.3s ease;
+	min-width: 0;
+}
+
+.frumbik-migration-progress-text {
+	text-align: center;
+	margin: 8px 0 0;
+	font-size: 13px;
+	color: #50575e;
+}
+
+/* =========================================================================
+   Log window (Step 4)
+   ========================================================================= */
+
+.frumbik-migration-log-wrap {
+	margin: 24px 0;
+}
+
+.frumbik-migration-log-wrap h3 {
+	margin: 0 0 8px;
+}
+
+.frumbik-migration-log {
+	max-height: 300px;
+	overflow-y: auto;
+	background: #1d2327;
+	color: #c3c4c7;
+	padding: 12px 16px;
+	border-radius: 4px;
+	font-family: Consolas, Monaco, "Andale Mono", monospace;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+.frumbik-migration-log-entry {
+	padding: 2px 0;
+}
+
+.frumbik-migration-log--info {
+	color: #72aee6;
+}
+
+.frumbik-migration-log--success {
+	color: #00ba37;
+}
+
+.frumbik-migration-log--error {
+	color: #f86368;
+}
+
+.frumbik-migration-log--detail {
+	color: #a7aaad;
+}
+
+/* =========================================================================
+   Results (Step 4)
+   ========================================================================= */
+
+.frumbik-migration-results {
+	margin: 24px 0;
+	padding: 20px;
+	background: #e7f5e8;
+	border: 1px solid #00a32a;
+	border-radius: 4px;
+}
+
+.frumbik-migration-results h3 {
+	margin: 0 0 8px;
+	color: #00a32a;
+}
+
+.frumbik-migration-results--warning {
+	background: #fcf0e3;
+	border-color: #dba617;
+}
+
+.frumbik-migration-results--warning h3 {
+	color: #996800;
+}
+
+.frumbik-migration-results-summary p {
+	font-size: 14px;
+	margin: 0;
+}
+
+.frumbik-migration-rollback-btn {
+	color: #d63638 !important;
+	border-color: #d63638 !important;
+}
+
+.frumbik-migration-rollback-btn:hover {
+	background: #fce2e4 !important;
+}
+
+/* =========================================================================
+   Preview table
+   ========================================================================= */
+
+.frumbik-migration-preview-table-wrap {
+	margin: 24px 0;
+}
+
+.frumbik-migration-preview-table-wrap code {
+	font-size: 12px;
+	word-break: break-all;
+}
+
+/* =========================================================================
+   Responsive
+   ========================================================================= */
+
+@media screen and (max-width: 782px) {
+	.frumbik-migration-radio-cards {
+		grid-template-columns: 1fr;
+	}
+
+	.frumbik-migration-summary-cards {
+		grid-template-columns: 1fr;
+	}
+
+	.frumbik-migration-cards {
+		grid-template-columns: 1fr;
+	}
+
+	.frumbik-migration-steps {
+		flex-direction: column;
+	}
+
+	.frumbik-migration-step {
+		border-right: 1px solid #dcdcde;
+		border-bottom: none;
+		border-radius: 0;
+		width: 100%;
+	}
+
+	.frumbik-migration-step:first-child {
+		border-radius: 4px 4px 0 0;
+	}
+
+	.frumbik-migration-step:last-child {
+		border-radius: 0 0 4px 4px;
+		border-bottom: 1px solid #dcdcde;
+	}
+}

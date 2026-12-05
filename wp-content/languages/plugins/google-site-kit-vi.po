@@ -1,0 +1,2706 @@
+# Translation of Plugins - Site Kit by Google &#8211; Analytics, Search Console, AdSense, Speed - Stable (latest release) in Vietnamese
+# This file is distributed under the same license as the Plugins - Site Kit by Google &#8211; Analytics, Search Console, AdSense, Speed - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-07 03:39:37+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: vi_VN\n"
+"Project-Id-Version: Plugins - Site Kit by Google &#8211; Analytics, Search Console, AdSense, Speed - Stable (latest release)\n"
+
+#: includes/Core/Intents/REST_Intents_Controller.php:190
+msgid "Your Google account isn’t connected to Site Kit. Connect Site Kit with your Google account, then try again."
+msgstr "Tài khoản Google của bạn chưa được kết nối với Site Kit. Hãy kết nối Site Kit với tài khoản Google của bạn, sau đó thử lại."
+
+#: includes/Core/Intents/REST_Intents_Controller.php:186
+msgid "This link can’t be used. Go back to where you started and try again."
+msgstr "Liên kết này không thể sử dụng. Vui lòng quay lại nơi bạn đã bắt đầu và thử lại."
+
+#. translators: %s: New features count badge.
+#: includes/Core/Admin/Screens.php:712
+msgid "Add Features %s"
+msgstr "Thêm tính năng %s"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:147
+msgid "Are people reaching out to my business?"
+msgstr "Mọi người có liên hệ với doanh nghiệp của tôi không?"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:142
+msgid "How is my online store performing?"
+msgstr "Cửa hàng trực tuyến của tôi đang hoạt động như thế nào?"
+
+#: includes/Modules/Reader_Revenue_Manager.php:932
+msgid "Reader Revenue Manager: Configured CTAs"
+msgstr "Trình quản lý doanh thu từ độc giả: CTA đã định cấu hình"
+
+#: includes/Modules/Reader_Revenue_Manager.php:924
+msgid "Reader Revenue Manager: Organization ID"
+msgstr "Trình quản lý doanh thu từ độc giả: Mã tổ chức"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:671
+msgid "enable data breakdown"
+msgstr "bật phân tích chi tiết dữ liệu"
+
+#. translators: %s: link text, "enable data breakdown".
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:296
+msgid "Your events data may be grouped together across forms. To see separate results by form, %s."
+msgstr "Dữ liệu sự kiện của bạn có thể được nhóm lại trên các biểu mẫu. Để xem kết quả riêng biệt theo biểu mẫu, %s."
+
+#. translators: %s: link text, "enable data breakdown".
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:223
+msgid "Your events data may be grouped together across plugins. To see separate results by plugin, %s."
+msgstr "Dữ liệu sự kiện của bạn có thể được nhóm lại trên các plugin. Để xem kết quả riêng biệt theo plugin, %s."
+
+#: includes/Core/Site_Health/Debug_Data.php:679
+msgid "Enabled (requires a Google Analytics or Google Ads web tag on the page)"
+msgstr "Đã bật (yêu cầu thẻ web Google Analytics hoặc Google Ads trên trang)"
+
+#: includes/Core/Site_Health/Debug_Data.php:673
+msgid "Content events"
+msgstr "Sự kiện nội dung"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:215
+msgid "The recipient does not have access to the connected service."
+msgstr "Người nhận không có quyền truy cập vào dịch vụ đã kết nối."
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:197
+msgid "Vimeo embeds"
+msgstr "Nội dung nhúng Vimeo"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:196
+msgid "external links with rel=\"sponsored\", rel=\"ugc\" or rel=\"nofollow\""
+msgstr "liên kết bên ngoài với rel=\"sponsored\", rel=\"ugc\" hoặc rel=\"nofollow\""
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:195
+msgid "email, phone, SMS and messaging-app links"
+msgstr "liên kết email, điện thoại, SMS và ứng dụng nhắn tin"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:194
+msgid "posts split into pages"
+msgstr "bài đăng chia thành nhiều trang"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:193
+msgid "posts split into pages, bbPress topics"
+msgstr "bài đăng chia thành nhiều trang, chủ đề bbPress"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:191
+msgid "single blog posts"
+msgstr "bài đăng blog đơn lẻ"
+
+#: includes/Core/Admin/Screens.php:709
+msgid "Add Features"
+msgstr "Thêm tính năng"
+
+#: includes/Modules/Reader_Revenue_Manager/Datapoints/Get_Terms_Of_Service.php:55
+msgid "The Terms of Service could not be retrieved."
+msgstr "Không thể truy xuất Điều khoản dịch vụ."
+
+#. translators: %s: Missing setting name
+#: includes/Core/REST_API/Exception/Missing_Required_Setting_Exception.php:36
+msgid "Required setting is missing: %s."
+msgstr "Thiếu cài đặt bắt buộc: %s."
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:466
+msgid "An account with that email address uses two-factor authentication. To use %s, log in with your username and password, then connect your Google account on your profile page."
+msgstr "Một tài khoản với địa chỉ email đó sử dụng xác thực hai yếu tố. Để sử dụng %s, hãy đăng nhập bằng tên người dùng và mật khẩu của bạn, sau đó kết nối tài khoản Google của bạn trên trang hồ sơ của bạn."
+
+#: includes/Core/Email_Reporting/Subscribed_Users_Query.php:336
+msgid "Super Admin"
+msgstr "Quản trị viên cấp cao"
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:560
+msgid "Unable to unsubscribe the user from email reports."
+msgstr "Không thể hủy đăng ký người dùng khỏi các báo cáo email."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:540
+msgid "The user is not subscribed to email reports."
+msgstr "Người dùng chưa đăng ký nhận báo cáo email."
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:399
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:14
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:47
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:10
+msgid "Other sources"
+msgstr "Các nguồn khác"
+
+#: includes/Modules/Sign_In_With_Google.php:1170
+msgid "Connect your account to Sign in with Google."
+msgstr "Kết nối tài khoản của bạn để đăng nhập bằng Google."
+
+#: includes/Modules/Sign_In_With_Google.php:1003
+msgid "Another user on this site already connected this Google account to their profile."
+msgstr "Một người dùng khác trên trang web này đã kết nối tài khoản Google này với hồ sơ của họ rồi."
+
+#. translators: %s: Missing parameter name
+#: includes/Modules/Analytics_4/Datapoints/Get_Form_Metadata.php:88
+msgid "Request parameter must be an array: %s."
+msgstr "Tham số yêu cầu phải là một mảng: %s."
+
+#: includes/Modules/Analytics_4.php:761
+msgid "Analytics: Site Goal Widgets"
+msgstr "Analytics: Tiện ích mục tiêu trang web"
+
+#: includes/Modules/Analytics_4/Datapoints/Save_Advanced_Data_Breakdowns_Settings.php:67
+msgid "User does not have permission to save advanced data breakdowns settings."
+msgstr "Người dùng không có quyền lưu cài đặt phân tích dữ liệu nâng cao."
+
+#: includes/Modules/Analytics_4.php:750
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:23
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:42
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+msgid "Online store performance"
+msgstr "Hiệu suất cửa hàng trực tuyến"
+
+#: includes/Modules/Reader_Revenue_Manager.php:619
+msgid "Add simple CTAs to your pages that ask readers to sign up for your newsletter, complete a survey, make a contribution, or subscribe"
+msgstr "Thêm các CTA đơn giản vào các trang của bạn để yêu cầu độc giả đăng ký nhận bản tin, hoàn thành khảo sát, đóng góp hoặc đăng ký"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:655
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+msgid "Add to cart rate"
+msgstr "Tỷ lệ thêm vào giỏ hàng"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:650
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:20
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "Total sales"
+msgstr "Tổng doanh số"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:649
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "Sales rate"
+msgstr "Tỷ lệ doanh số"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:292
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "Total form completions"
+msgstr "Tổng số lượt hoàn thành biểu mẫu"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:291
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "Form completion rate"
+msgstr "Tỷ lệ hoàn thành biểu mẫu"
+
+#: includes/Modules/Analytics_4.php:751
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:23
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:42
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+msgid "Lead generation performance"
+msgstr "Hiệu suất tạo lượt dẫn"
+
+#: includes/Core/Admin/Dashboard.php:131
+msgid "Site Kit Summary – last 28 days"
+msgstr "Tóm tắt Site Kit – 28 ngày qua"
+
+#: includes/Core/Email_Reporting/Cron_Health_Check.php:248
+msgid "Email report generation could not be completed due to a cron scheduling issue."
+msgstr "Việc tạo báo cáo email không thể hoàn tất do sự cố lập lịch cron."
+
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:154
+msgid "Get a deeper understanding of your customers. Analytics gives you the free tools you need to analyze data for your business in one place."
+msgstr "Hiểu rõ hơn về khách hàng của bạn. Analytics cung cấp cho bạn các công cụ miễn phí bạn cần để phân tích dữ liệu cho doanh nghiệp của bạn ở một nơi."
+
+#: includes/Core/Email_Reporting/Content_Map.php:229
+#: includes/Core/Email_Reporting/Content_Map.php:234
+#: includes/Core/Email_Reporting/Content_Map.php:239
+#: includes/Core/Email_Reporting/Content_Map.php:244
+msgid "Report delivery will automatically resume once the issue is resolved."
+msgstr "Việc gửi báo cáo sẽ tự động tiếp tục khi sự cố được giải quyết."
+
+#: includes/Core/Email_Reporting/Content_Map.php:222
+msgid "We were unable to generate your report due to a server error. To fix this, contact your host. Report delivery will automatically resume once the issue is resolved."
+msgstr "Chúng tôi không thể tạo báo cáo của bạn do lỗi máy chủ. Để khắc phục sự cố này, hãy liên hệ với nhà cung cấp dịch vụ lưu trữ của bạn. Việc gửi báo cáo sẽ tự động tiếp tục khi sự cố được giải quyết."
+
+#: includes/Core/Email_Reporting/Content_Map.php:179
+#: includes/Core/Email_Reporting/Content_Map.php:180
+#: includes/Core/Email_Reporting/Content_Map.php:181
+#: includes/Core/Email_Reporting/Content_Map.php:182
+#: includes/Core/Email_Reporting/Content_Map.php:198
+msgid "Action needed: your Site Kit report couldn’t be generated"
+msgstr "Cần hành động: không thể tạo báo cáo Site Kit của bạn"
+
+#. translators: 1: opening anchor tag with mailto link, 2: inviter email
+#. address, 3: closing anchor tag
+#: includes/Core/Email_Reporting/Content_Map.php:176
+msgid "%1$s%2$s%3$s invited you to receive periodic performance reports"
+msgstr "%1$s%2$s%3$s đã mời bạn nhận báo cáo hiệu suất định kỳ"
+
+#: includes/Core/Email_Reporting/Content_Map.php:332
+#: includes/Core/Email_Reporting/Content_Map.php:338
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:52
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:41
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:65
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:43
+msgid "Go to settings"
+msgstr "Đi tới cài đặt"
+
+#: includes/Core/Golinks/Golinks.php:200
+msgid "The link you followed is invalid."
+msgstr "Liên kết bạn đã theo dõi không hợp lệ."
+
+#: includes/Core/Golinks/Golinks.php:195
+msgid "Site Kit setup page"
+msgstr "Trang thiết lập Site Kit"
+
+#: includes/Core/Golinks/Golinks.php:192
+msgid "Site Kit dashboard"
+msgstr "Bảng điều khiển Site Kit"
+
+#: includes/Core/Email_Reporting/Subscription_Confirmation_Task.php:89
+msgid "Invalid user ID for email reporting subscription."
+msgstr "ID người dùng không hợp lệ cho đăng ký báo cáo email."
+
+#: includes/Core/Email_Reporting/Subscription_Confirmation_Task.php:80
+msgid "Email reporting log post type is not available."
+msgstr "Loại bài đăng nhật ký báo cáo email không có sẵn."
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:392
+msgid "Your subscription is confirmed and your first report is on the way."
+msgstr "Đăng ký của bạn đã được xác nhận và báo cáo đầu tiên của bạn đang được gửi đến."
+
+#. translators: %s: Site domain.
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:389
+msgid "Success! You’re subscribed to Site Kit reports for %s"
+msgstr "Thành công! Bạn đã đăng ký nhận báo cáo Site Kit cho %s"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:368
+msgid "Subscription confirmation batch payload is invalid."
+msgstr "Tải trọng hàng loạt xác nhận đăng ký không hợp lệ."
+
+#: includes/Core/Email_Reporting/Content_Map.php:177
+msgid "Success! You’re subscribed to Site Kit reports"
+msgstr "Thành công! Bạn đã đăng ký nhận báo cáo của Site Kit"
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:731
+msgid "You received this email because your site admin invited you to use Site Kit email reports feature"
+msgstr "Bạn nhận được email này vì quản trị viên trang web của bạn đã mời bạn sử dụng tính năng báo cáo email của Site Kit"
+
+#. translators: %s: Inviter email address.
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:708
+msgid "%s invited you to receive periodic performance reports"
+msgstr "%s đã mời bạn nhận báo cáo hiệu suất định kỳ"
+
+#. translators: %s: Site domain.
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:703
+msgid "Invitation to receive Site Kit reports for %s"
+msgstr "Lời mời nhận báo cáo của Site Kit cho %s"
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:484
+msgid "Unable to render invitation email content."
+msgstr "Không thể hiển thị nội dung email lời mời."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:471
+msgid "An invitation has already been sent to this user recently."
+msgstr "Lời mời đã được gửi đến người dùng này gần đây."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:455
+msgid "The user is already subscribed to email reports."
+msgstr "Người dùng đã đăng ký nhận báo cáo qua email."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:463
+msgid "The provided user is not eligible for invitation."
+msgstr "Người dùng được cung cấp không đủ điều kiện để nhận lời mời."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:438
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:447
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:532
+msgid "Invalid user ID."
+msgstr "ID người dùng không hợp lệ."
+
+#. translators: %s: Month name (e.g., "April").
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:624
+msgid "1st of %s"
+msgstr "Ngày 1 của %s"
+
+#. translators: %s: Day of the week (e.g., "Monday").
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:585
+msgid "next %s"
+msgstr "tiếp theo %s"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:555
+msgid "1st of the following month"
+msgstr "Ngày 1 của tháng tiếp theo"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:358
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:127
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:727
+#: includes/Core/Email_Reporting/templates/simple-email/parts/content.php:110
+msgid "Get your report"
+msgstr "Nhận báo cáo của bạn"
+
+#: includes/Core/Email_Reporting/Content_Map.php:219
+msgid "You can manage your subscription settings or change the report frequency anytime in your Site Kit dashboard."
+msgstr "Bạn có thể quản lý cài đặt đăng ký hoặc thay đổi tần suất báo cáo bất cứ lúc nào trong bảng điều khiển Site Kit của mình."
+
+#: includes/Core/Email_Reporting/Content_Map.php:216
+msgid "You’re all set to receive your site performance reports."
+msgstr "Bạn đã sẵn sàng nhận báo cáo hiệu suất trang web của mình."
+
+#: includes/Core/Email_Reporting/Content_Map.php:213
+msgid "You can unsubscribe or change how often emails are sent anytime from your Site Kit dashboard."
+msgstr "Bạn có thể hủy đăng ký hoặc thay đổi tần suất gửi email bất cứ lúc nào từ bảng điều khiển Site Kit của mình."
+
+#: includes/Core/Email_Reporting/Content_Map.php:212
+msgid "Receive the most important insights about your site’s performance, key trends, and tailored metrics, powered by Site Kit, directly in your inbox."
+msgstr "Nhận những thông tin chi tiết quan trọng nhất về hiệu suất trang web của bạn, các xu hướng chính và các chỉ số tùy chỉnh, được cung cấp bởi Site Kit, trực tiếp trong hộp thư đến của bạn."
+
+#: includes/Core/Email_Reporting/Content_Map.php:178
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:51
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:52
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:40
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:41
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:65
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:42
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:43
+msgid "Email reports are failing to send"
+msgstr "Báo cáo email không gửi được"
+
+#: includes/Modules/Reader_Revenue_Manager.php:941
+msgid "Reader Revenue Manager: Content policy state"
+msgstr "Trình quản lý doanh thu người đọc: Trạng thái chính sách nội dung"
+
+#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:191
+#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:236
+msgid "Search Console data could not be retrieved."
+msgstr "Không thể truy xuất dữ liệu Search Console."
+
+#: includes/Modules/Search_Console/Email_Reporting/Report_Data_Builder.php:228
+msgctxt "billions abbreviation"
+msgid "B"
+msgstr "Tỷ"
+
+#: includes/Modules/Search_Console/Datapoints/Batch_Search_Analytics.php:151
+msgid "Missing response from Search Console."
+msgstr "Phản hồi từ Search Console bị thiếu."
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:537
+msgid "weekly"
+msgstr "hàng tuần"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:534
+msgid "quarterly"
+msgstr "hàng quý"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:532
+msgid "monthly"
+msgstr "hàng tháng"
+
+#. translators: 1: Report frequency, 2: Site domain.
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:515
+msgid "Your %1$s Site Kit report for %2$s"
+msgstr "Báo cáo Site Kit %1$s của bạn cho %2$s"
+
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:325
+#: includes/Core/Email_Reporting/templates/parts/footer.php:51
+msgid "Manage Subscription"
+msgstr "Quản lý gói đăng ký"
+
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:328
+#: includes/Core/Email_Reporting/templates/parts/footer.php:56
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:1
+msgid "Privacy Policy"
+msgstr "Chính sách quyền riêng tư"
+
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:329
+#: includes/Core/Email_Reporting/templates/parts/footer.php:60
+msgid "Help Center"
+msgstr "Trung tâm trợ giúp"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:441
+msgid "See the latest highlights from Site Kit."
+msgstr "Xem các điểm nổi bật mới nhất từ Site Kit."
+
+#. translators: %s: Number of days.
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:289
+msgid "Compared to previous %s days"
+msgstr "So với %s ngày trước"
+
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:284
+msgid "Compared to previous period"
+msgstr "So với kỳ trước"
+
+#: includes/Core/Email_Reporting/Email_Report_Sender.php:139
+msgid "Unable to render plain text email template."
+msgstr "Không thể hiển thị mẫu email văn bản thuần túy."
+
+#: includes/Core/Email_Reporting/Email_Report_Sender.php:119
+msgid "Unable to render email template."
+msgstr "Không thể hiển thị mẫu email."
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:656
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:10
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:20
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:45
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:7
+msgid "Products added to cart"
+msgstr "Sản phẩm đã thêm vào giỏ hàng"
+
+#. translators: %s: Requested report key.
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:567
+msgid "Failed to fetch required report: %s."
+msgstr "Không thể tìm nạp báo cáo yêu cầu: %s."
+
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:305
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:146
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:154
+msgid "No email report data available."
+msgstr "Không có dữ liệu báo cáo email nào."
+
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:278
+msgid "Email report date range is invalid."
+msgstr "Phạm vi ngày báo cáo qua email không hợp lệ."
+
+#: includes/Modules/Search_Console/Email_Reporting/Report_Data_Builder.php:244
+msgctxt "thousands abbreviation"
+msgid "K"
+msgstr "K"
+
+#: includes/Modules/Search_Console/Email_Reporting/Report_Data_Builder.php:236
+msgctxt "millions abbreviation"
+msgid "M"
+msgstr "M"
+
+#: includes/Core/Email_Reporting/templates/parts/dashboard-link.php:14
+msgid "Open dashboard"
+msgstr "Mở trang tổng quan"
+
+#: includes/Core/Email_Reporting/templates/email-report/parts/view-more-in-dashboard.php:15
+msgid "View more in dashboard"
+msgstr "Xem thêm trong trang tổng quan"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:47
+msgid "Pages with the biggest increase in Search clicks"
+msgstr "Các trang có số nhấp chuột tìm kiếm tăng nhiều nhất"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:46
+msgid "Search keywords with the biggest increase in CTR"
+msgstr "Từ khóa tìm kiếm có CTR tăng nhiều nhất"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:44
+msgid "Top authors by pageviews"
+msgstr "Tác giả hàng đầu theo lượt xem trang"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:43
+msgid "Pages with the most clicks from Search"
+msgstr "Các trang có nhiều nhấp chuột nhất từ Tìm kiếm"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:42
+msgid "Pages with the most pageviews"
+msgstr "Các trang có nhiều lượt xem nhất"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:41
+msgid "Keywords with highest CTR in Search"
+msgstr "Từ khóa có CTR cao nhất trong Tìm kiếm"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:40
+msgid "Traffic channels by visitor count"
+msgstr "Kênh lưu lượng truy cập theo số lượng khách truy cập"
+
+#. translators: %s: Section title
+#: includes/Core/Email_Reporting/templates/email-report/parts/section-header.php:24
+msgid "%s section icon"
+msgstr "Biểu tượng phần %s"
+
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:32
+#: includes/Core/Email_Reporting/templates/email-report/parts/header.php:44
+msgid "Your performance at a glance"
+msgstr "Hiệu suất của bạn trong nháy mắt"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:334
+msgid "What is driving growth and bringing more visitors?"
+msgstr "Điều gì đang thúc đẩy tăng trưởng và mang lại nhiều khách truy cập hơn?"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:301
+msgid "What’s grabbing their attention?"
+msgstr "Điều gì đang thu hút sự chú ý của họ?"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:262
+msgid "How are people finding me?"
+msgstr "Mọi người đang tìm thấy tôi bằng cách nào?"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:229
+msgid "How many people are finding and visiting my site?"
+msgstr "Có bao nhiêu người đang tìm thấy và truy cập trang web của tôi?"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:182
+msgid "Email reporting date range must include start and end dates."
+msgstr "Khoảng thời gian báo cáo qua email phải bao gồm ngày bắt đầu và ngày kết thúc."
+
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:257
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:175
+msgid "Invalid user for email reporting data."
+msgstr "Người dùng không hợp lệ để gửi dữ liệu báo cáo qua email."
+
+#: includes/Core/Email/Email.php:198
+msgid "Failed to send email."
+msgstr "Không gửi được email."
+
+#: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:105
+msgid "Total clicks from Search"
+msgstr "Tổng số lượt nhấp từ Tìm kiếm"
+
+#: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:104
+msgid "Total impressions from Search"
+msgstr "Tổng số lượt hiển thị từ Tìm kiếm"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:409
+msgid "Once Monthly"
+msgstr "Mỗi tháng một lần"
+
+#: includes/Modules/Analytics_4/Datapoints/Get_Batch_Report.php:91
+msgid "Batch report requests must be an array with 1-5 requests."
+msgstr "Các yêu cầu báo cáo hàng loạt phải là một mảng với 1-5 yêu cầu."
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:89
+msgid "Email Reports last sent"
+msgstr "Báo cáo qua email được gửi lần cuối"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:84
+msgid "Email Reports deliverability"
+msgstr "Khả năng gửi Báo cáo qua email"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:79
+msgid "Email Reports subscribers"
+msgstr "Người đăng ký Báo cáo qua email"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:74
+msgid "Email Reports status"
+msgstr "Trạng thái Báo cáo qua email"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:110
+msgid "Keep track of your site with Site Kit"
+msgstr "Theo dõi trang web của bạn với Site Kit"
+
+#: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:121
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:407
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:452
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:291
+#: includes/Core/Email_Reporting/templates/parts/footer.php:26
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-9f8f2c8a8fc611277e09.js:1
+msgid "View dashboard"
+msgstr "Xem trang tổng quan"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:167
+msgid "⚠️ some failed in last run"
+msgstr "⚠️ một số đã bị lỗi trong lần chạy trước"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:161
+msgid "❌ all failed in last run"
+msgstr "❌ tất cả đều bị lỗi trong lần chạy trước"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:154
+msgid "✅ all emails in last run sent"
+msgstr "✅ tất cả email trong lần chạy trước đã được gửi"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:181
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:9
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:8
+msgid "Set up"
+msgstr "Thiết lập"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:101
+#: dist/assets/js/googlesitekit-feature-discovery-3e3cd9aaad576d0b9825.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:3
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:1
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:8
+msgid "Get site insights in your inbox"
+msgstr "Nhận thông tin chi tiết về trang web trong hộp thư đến của bạn"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:867
+msgid "%s: Show next to comments"
+msgstr "%s: Hiển thị bên cạnh bình luận"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:111
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:3
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:1
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:8
+msgid "Receive the most important insights about your site’s performance, key trends, and tailored metrics directly in your inbox"
+msgstr "Nhận những thông tin chi tiết quan trọng nhất về hiệu suất trang web, xu hướng chính và các chỉ số tùy chỉnh trực tiếp trong hộp thư đến của bạn"
+
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:323
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+msgid "Unsubscribe"
+msgstr "Hủy đăng ký"
+
+#: includes/Modules/Sign_In_With_Google/Datapoint/Compatibility_Checks.php:61
+msgid "You are not allowed to access this resource."
+msgstr "Bạn không được phép truy cập tài nguyên này."
+
+#: includes/Core/Admin/Screens.php:773
+msgid "Key Metrics Setup"
+msgstr "Thiết lập chỉ số quan trọng"
+
+#: includes/Core/HTTP/Middleware.php:38
+msgid "User has blocked requests through HTTP."
+msgstr "Người dùng đã chặn các yêu cầu qua HTTP."
+
+#: includes/Core/Tags/GTag.php:109
+msgid "Google tag gateway for advertisers snippet added by Site Kit"
+msgstr "Đoạn mã cổng thẻ Google cho nhà quảng cáo được thêm bởi Site Kit"
+
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:203
+msgid "Google tag gateway for advertisers: Script accessible"
+msgstr "Cổng thẻ Google cho nhà quảng cáo: Tập lệnh có thể truy cập"
+
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:198
+msgid "Google tag gateway for advertisers: Service healthy"
+msgstr "Cổng thẻ Google cho nhà quảng cáo: Dịch vụ hoạt động tốt"
+
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:193
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:31
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:7
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:93
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:5
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:36
+msgid "Google tag gateway for advertisers"
+msgstr "Cổng thẻ Google cho nhà quảng cáo"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/WooCommerce.php:189
+msgid "Events tracked through Analytics integration addon"
+msgstr "Sự kiện được theo dõi thông qua addon tích hợp Analytics"
+
+#: dist/assets/blocks/reader-revenue-manager/subscribe-with-google/block.json
+#: dist/assets/blocks/reader-revenue-manager/subscribe-with-google/v3/block.json
+msgctxt "block description"
+msgid "Allow users to subscribe using Reader Revenue Manager to access content behind a paywall."
+msgstr "Cho phép người dùng đăng ký bằng Trình quản lý doanh thu người đọc để truy cập nội dung phía sau tường thanh toán."
+
+#: dist/assets/blocks/reader-revenue-manager/subscribe-with-google/block.json
+#: dist/assets/blocks/reader-revenue-manager/subscribe-with-google/v3/block.json
+msgctxt "block title"
+msgid "Subscribe with Google"
+msgstr "Đăng ký với Google"
+
+#: dist/assets/blocks/reader-revenue-manager/contribute-with-google/block.json
+#: dist/assets/blocks/reader-revenue-manager/contribute-with-google/v3/block.json
+msgctxt "block description"
+msgid "Allow users to make voluntary contributions using Reader Revenue Manager."
+msgstr "Cho phép người dùng đóng góp tự nguyện bằng Trình quản lý doanh thu người đọc."
+
+#: dist/assets/blocks/reader-revenue-manager/contribute-with-google/block.json
+#: dist/assets/blocks/reader-revenue-manager/contribute-with-google/v3/block.json
+msgctxt "block title"
+msgid "Contribute with Google"
+msgstr "Đóng góp với Google"
+
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:151
+msgid "— No Change —"
+msgstr "— Không thay đổi —"
+
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:139
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:152
+#: dist/assets/blocks/reader-revenue-manager/block-editor-plugin/index.js:2
+msgid "Default"
+msgstr "Mặc định"
+
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:90
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:160
+msgid "Reader Revenue CTA"
+msgstr "Lời kêu gọi hành động doanh thu người đọc"
+
+#: includes/Modules/Analytics_4/Datapoints/Save_Audience_Settings.php:63
+msgid "User does not have permission to save audience settings."
+msgstr "Người dùng không có quyền lưu cài đặt đối tượng."
+
+#: includes/Modules/Ads.php:394
+msgid "Ads: Conversion ID"
+msgstr "Quảng cáo: ID chuyển đổi"
+
+#: dist/assets/blocks/sign-in-with-google/block.json
+#: dist/assets/blocks/sign-in-with-google/v3/block.json
+msgctxt "block description"
+msgid "Allow users to sign in to your site using their Google Account."
+msgstr "Cho phép người dùng đăng nhập vào trang web của bạn bằng tài khoản Google của họ."
+
+#: dist/assets/blocks/sign-in-with-google/block.json
+#: dist/assets/blocks/sign-in-with-google/v3/block.json
+msgctxt "block title"
+msgid "Sign in with Google"
+msgstr "Đăng nhập với Google"
+
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:115
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:154
+#: dist/assets/blocks/reader-revenue-manager/block-editor-plugin/index.js:2
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:3
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:6
+msgid "Open access"
+msgstr "Truy cập mở"
+
+#: includes/Modules/Reader_Revenue_Manager.php:864
+msgid "Per post"
+msgstr "Mỗi bài viết"
+
+#. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
+#: includes/Modules/Sign_In_With_Google.php:1150
+msgid "%1$s (via %2$s)"
+msgstr "%1$s (qua %2$s)"
+
+#: includes/Modules/Reader_Revenue_Manager.php:898
+msgid "Reader Revenue Manager: Payment option"
+msgstr "Trình quản lý doanh thu người đọc: Tùy chọn thanh toán"
+
+#: includes/Modules/Reader_Revenue_Manager.php:893
+msgid "Reader Revenue Manager: Available product IDs"
+msgstr "Trình quản lý doanh thu người đọc: ID sản phẩm khả dụng"
+
+#: includes/Modules/Reader_Revenue_Manager.php:908
+msgid "Reader Revenue Manager: Product ID"
+msgstr "Trình quản lý doanh thu người đọc: ID sản phẩm"
+
+#: includes/Modules/Reader_Revenue_Manager.php:916
+msgid "Reader Revenue Manager: Post types"
+msgstr "Trình quản lý doanh thu người đọc: Loại bài viết"
+
+#: includes/Modules/Reader_Revenue_Manager.php:903
+msgid "Reader Revenue Manager: Snippet placement"
+msgstr "Trình quản lý doanh thu người đọc: Vị trí đoạn code"
+
+#: includes/Modules/Reader_Revenue_Manager.php:865
+msgid "Sitewide"
+msgstr "Toàn trang web"
+
+#: includes/Core/Site_Health/Debug_Data.php:677
+msgid "Conversion Tracking"
+msgstr "Theo dõi chuyển đổi"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:1061
+msgid "%s button added by Site Kit"
+msgstr "Nút %s được thêm bởi Site Kit"
+
+#. translators: %1$s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:873
+msgid "%1$s: Number of users who have authenticated using %1$s"
+msgstr "%1$s: Số người dùng đã xác thực bằng %1$s"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:855
+msgid "%s: Theme"
+msgstr "%s: Chủ đề"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:849
+msgid "%s: Text"
+msgstr "%s: Văn bản"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:843
+msgid "%s: Shape"
+msgstr "%s: Hình dạng"
+
+#: includes/Core/Admin/Screens.php:751
+msgid "Select Key Metrics"
+msgstr "Chọn chỉ số chính"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:861
+msgid "%s: One Tap Enabled"
+msgstr "%s: Bật One Tap"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:837
+msgid "%s: Client ID"
+msgstr "%s: Client ID"
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:456
+msgid "Login with %s failed."
+msgstr "Đăng nhập với %s không thành công."
+
+#: includes/Modules/Sign_In_With_Google.php:1165
+msgid "Disconnect Google Account"
+msgstr "Ngắt kết nối Tài khoản Google"
+
+#: includes/Modules/Sign_In_With_Google.php:1159
+msgid "This user can sign in with their Google account."
+msgstr "Người dùng này có thể đăng nhập bằng tài khoản Google của họ."
+
+#: includes/Modules/Sign_In_With_Google.php:1158
+msgid "You can sign in with your Google account."
+msgstr "Bạn có thể đăng nhập bằng tài khoản Google của mình."
+
+#: includes/Modules/Sign_In_With_Google.php:459
+msgid "The user is not registered on this site."
+msgstr "Người dùng chưa được đăng ký trên trang web này."
+
+#: includes/Modules/Reader_Revenue_Manager.php:558
+#: includes/Modules/Reader_Revenue_Manager.php:573
+msgid "Publication not found."
+msgstr "Không tìm thấy bài viết."
+
+#: includes/Modules/AdSense.php:289
+msgid "AdSense: Ad Blocking Recovery setup status"
+msgstr "AdSense: Trạng thái thiết lập phục hồi chặn quảng cáo"
+
+#: includes/Modules/AdSense.php:273
+msgid "AdSense: Ad Blocking Recovery snippet placed"
+msgstr "AdSense: Đoạn mã phục hồi chặn quảng cáo đã được đặt"
+
+#: includes/Modules/AdSense.php:260
+msgid "AdSense: Web Stories Ad Unit ID"
+msgstr "AdSense: ID đơn vị quảng cáo Web Stories"
+
+#: includes/Core/Site_Health/Debug_Data.php:721
+msgid "Key Metrics Source"
+msgstr "Nguồn chỉ số chính"
+
+#: includes/Core/Site_Health/Debug_Data.php:713
+msgid "Tailored Metrics"
+msgstr "Chỉ số được tùy chỉnh"
+
+#: includes/Core/Site_Health/Debug_Data.php:712
+msgid "Manual Selection"
+msgstr "Chọn thủ công"
+
+#: includes/Core/Site_Health/Debug_Data.php:708
+msgid "Setup and Enabled"
+msgstr "Đã thiết lập và bật"
+
+#: includes/Core/Site_Health/Debug_Data.php:707
+msgid "Setup and Disabled"
+msgstr "Đã thiết lập và tắt"
+
+#: includes/Core/Site_Health/Debug_Data.php:701
+msgid "Not setup"
+msgstr "Chưa thiết lập"
+
+#: includes/Core/Site_Health/Debug_Data.php:700
+#: includes/Core/Site_Health/Debug_Data.php:717
+msgid "Key Metrics Status"
+msgstr "Trạng thái chỉ số chính"
+
+#: includes/Modules/Sign_In_With_Google/Web_Tag.php:216
+msgid "End Sign in with Google button added by Site Kit"
+msgstr "Nút đăng nhập bằng Google đã được thêm bởi Site Kit"
+
+#: includes/Modules/Sign_In_With_Google/Web_Tag.php:202
+msgid "Sign in with Google button added by Site Kit"
+msgstr "Nút đăng nhập bằng Google đã được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4/Datapoints/Sync_Audiences.php:81
+msgid "User must be authenticated to sync audiences."
+msgstr "Người dùng phải được xác thực để đồng bộ hóa đối tượng."
+
+#: includes/Modules/Ads.php:301
+msgid "Grow sales, leads or awareness for your business by advertising with Google Ads"
+msgstr "Tăng doanh số, khách hàng tiềm năng hoặc nhận thức về doanh nghiệp của bạn bằng cách quảng cáo với Google Ads."
+
+#: includes/Modules/Sign_In_With_Google.php:530
+msgid "https://developers.google.com/identity/gsi/web/guides/overview"
+msgstr "https://developers.google.com/identity/gsi/web/guides/overview"
+
+#: includes/Modules/Sign_In_With_Google.php:529
+msgid "Improve user engagement, trust and data privacy, while creating a simple, secure and personalized experience for your visitors"
+msgstr "Cải thiện sự tương tác của người dùng, niềm tin và quyền riêng tư dữ liệu, đồng thời tạo ra một trải nghiệm đơn giản, an toàn và cá nhân hóa cho khách truy cập của bạn."
+
+#: includes/Modules/Reader_Revenue_Manager/Web_Tag.php:140
+msgid "End Google Reader Revenue Manager snippet added by Site Kit"
+msgstr "Đoạn mã quản lý doanh thu Google Reader đã được thêm bởi Site Kit"
+
+#: includes/Modules/Reader_Revenue_Manager/Web_Tag.php:139
+msgid "Google Reader Revenue Manager snippet added by Site Kit"
+msgstr "Đoạn mã quản lý doanh thu Google Reader được thêm bởi Site Kit"
+
+#: includes/Core/Consent_Mode/Consent_Mode.php:142
+msgid "You do not have permission to activate plugins on this site."
+msgstr "Bạn không có quyền kích hoạt plugin trên trang web này."
+
+#: includes/Modules/Reader_Revenue_Manager.php:888
+msgid "Reader Revenue Manager: Publication onboarding state"
+msgstr "Quản lý doanh thu độc giả: Trạng thái tiếp nhận xuất bản"
+
+#: includes/Modules/Reader_Revenue_Manager.php:883
+msgid "Reader Revenue Manager: Publication ID"
+msgstr "Quản lý doanh thu độc giả: ID xuất bản"
+
+#: includes/Modules/Reader_Revenue_Manager.php:618
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:10
+msgctxt "Service name"
+msgid "Reader Revenue Manager"
+msgstr "Quản lý doanh thu độc giả"
+
+#: includes/Modules/Analytics_4.php:735
+msgid "Analytics: Site created audiences"
+msgstr "Phân tích: Đối tượng được tạo ra từ trang web"
+
+#: includes/Core/Admin/Authorize_Application.php:123
+msgid "Powered by Site Kit"
+msgstr "Được cung cấp bởi Site Kit"
+
+#. translators: %s: Missing parameter name
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:134
+msgid "Request parameter is invalid: %s."
+msgstr "Tham số yêu cầu không hợp lệ: %s."
+
+#: includes/Core/Site_Health/Debug_Data.php:651
+msgid "Active conversion event providers"
+msgstr "Nhà cung cấp sự kiện chuyển đổi đang hoạt động"
+
+#: includes/Modules/Analytics_4/Web_Tag.php:74
+msgid "Please use the consent mode feature instead."
+msgstr "Vui lòng sử dụng tính năng Chế độ đồng ý thay thế."
+
+#: includes/Modules/Ads/AMP_Tag.php:83
+msgid "Google Ads AMP snippet added by Site Kit"
+msgstr "Đoạn mã Google Ads AMP được thêm bởi Site Kit"
+
+#: includes/Core/Site_Health/Debug_Data.php:626
+msgid "Not detected"
+msgstr "Không phát hiện"
+
+#: includes/Core/Site_Health/Debug_Data.php:626
+msgid "Detected"
+msgstr "Phát hiện"
+
+#: includes/Core/Site_Health/Debug_Data.php:625
+msgid "WP Consent API"
+msgstr "API Đồng ý WP"
+
+#: includes/Modules/Ads/Web_Tag.php:85
+msgid "Google Ads snippet added by Site Kit"
+msgstr "Đoạn mã Google Ads được thêm bởi Site Kit"
+
+#: includes/Core/Tags/GTag.php:201
+msgid "Google tag (gtag.js) snippet added by Site Kit"
+msgstr "Đoạn mã Google tag (gtag.js) được thêm bởi Site Kit"
+
+#. translators: %s: Invalid parameter
+#: includes/Core/REST_API/Exception/Invalid_Param_Exception.php:48
+msgid "Invalid parameter: %s."
+msgstr "Tham số không hợp lệ: %s."
+
+#: includes/Modules/Analytics_4.php:724
+msgid "Analytics: AdSense Linked Last Synced At"
+msgstr "Phân tích: AdSense Liên kết Lần đồng bộ cuối cùng tại"
+
+#: includes/Modules/Analytics_4.php:718
+msgid "Analytics: AdSense Linked"
+msgstr "Phân tích: Liên kết AdSense"
+
+#: includes/Modules/Analytics_4.php:710
+msgid "Analytics: Ads Linked Last Synced At"
+msgstr "Phân tích: Quảng cáo liên kết cuối cùng đồng bộ vào lúc"
+
+#: includes/Modules/Analytics_4.php:705
+msgid "Analytics: Ads Linked"
+msgstr "Phân tích: Liên kết quảng cáo"
+
+#: includes/Core/Site_Health/Debug_Data.php:620
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:8
+msgid "Consent mode"
+msgstr "Chế độ đồng ý"
+
+#: includes/Core/Consent_Mode/Consent_Mode.php:265
+msgid "End Google tag (gtag.js) consent mode dataLayer added by Site Kit"
+msgstr "Kết thúc dataLayer Chế độ đồng ý của thẻ Google (gtag.js) do Site Kit thêm vào"
+
+#: includes/Core/Consent_Mode/Consent_Mode.php:252
+msgid "Google tag (gtag.js) consent mode dataLayer added by Site Kit"
+msgstr "DataLayer Chế độ đồng ý của thẻ Google (gtag.js) do Site Kit thêm vào"
+
+#: includes/Modules/Analytics_4.php:711 includes/Modules/Analytics_4.php:725
+msgid "Never synced"
+msgstr "Chưa bao giờ đồng bộ"
+
+#: includes/Modules/Ads.php:300
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+msgctxt "Service name"
+msgid "Ads"
+msgstr "Quảng cáo"
+
+#: includes/Modules/Ads.php:302
+msgid "https://google.com/ads"
+msgstr "https://google.com/ads"
+
+#. translators: %s: Invalid property names
+#: includes/Modules/Analytics_4/Datapoints/Create_Audience.php:92
+msgid "Invalid properties in audience: %s."
+msgstr "Thuộc tính không hợp lệ trong đối tượng: %s."
+
+#: includes/Modules/Analytics_4.php:1031
+msgid "You’ll need to grant Site Kit permission to create new audiences for your Analytics property on your behalf."
+msgstr "Bạn cần cấp quyền cho Site Kit để tạo đối tượng mới cho thuộc tính Analytics của bạn thay mặt bạn."
+
+#: includes/Modules/AdSense.php:684
+msgid "End Google AdSense meta tags added by Site Kit"
+msgstr "Kết thúc thẻ meta Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense.php:680
+msgid "Google AdSense meta tags added by Site Kit"
+msgstr "Thẻ meta Google AdSense được thêm bởi Site Kit"
+
+#: includes/Core/Site_Health/Tag_Placement.php:244
+#: includes/Core/Site_Health/Tag_Placement.php:251
+msgid "No tag detected."
+msgstr "Không phát hiện thẻ."
+
+#: includes/Core/Site_Health/Tag_Placement.php:237
+msgid "Tag detected but could not verify that Site Kit placed the tag."
+msgstr "Phát hiện thẻ nhưng không thể xác minh rằng Site Kit đã đặt thẻ."
+
+#: includes/Core/Site_Health/Tag_Placement.php:230
+msgid "Tag detected and placed by Site Kit."
+msgstr "Phát hiện thẻ và được đặt bởi Site Kit."
+
+#: includes/Core/Site_Health/Tag_Placement.php:151
+msgid "Tag placement disabled in settings."
+msgstr "Vị trí đặt thẻ bị vô hiệu hóa trong cài đặt."
+
+#: includes/Core/Site_Health/Tag_Placement.php:125
+msgid "Tags are not output in the current environment."
+msgstr "Thẻ không được xuất ra trong môi trường hiện tại."
+
+#: includes/Core/Site_Health/Tag_Placement.php:168
+msgid "There was an error while trying to get the status, please try again later."
+msgstr "Có lỗi khi cố gắng lấy trạng thái, vui lòng thử lại sau."
+
+#: includes/Core/Site_Health/Tag_Placement.php:135
+msgid "Tag status not available: no modules that place tags are connected."
+msgstr "Trạng thái thẻ không khả dụng: không có mô-đun nào đặt thẻ được kết nối."
+
+#: includes/Core/Site_Health/Tag_Placement.php:116
+msgid "This feature requires WordPress version 5.6 or higher"
+msgstr "Tính năng này yêu cầu phiên bản WordPress 5.6 trở lên"
+
+#: includes/Core/Site_Health/Tag_Placement.php:73
+#: includes/Core/Site_Health/Tag_Placement.php:81
+#: includes/Core/Site_Health/Tag_Placement.php:103
+msgid "Tag Placement"
+msgstr "Vị trí đặt thẻ"
+
+#. translators: %s: translatable module name
+#: includes/Core/Modules/Module_With_Tag_Trait.php:38
+msgid "Google %s snippet added by Site Kit"
+msgstr "Đoạn mã Google %s được thêm bởi Site Kit"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:96
+#: includes/Core/Site_Health/Debug_Data.php:621
+#: includes/Core/Site_Health/Debug_Data.php:680
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:194
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:32
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:6
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:36
+msgid "Disabled"
+msgstr "Bị vô hiệu hóa"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:96
+#: includes/Core/Site_Health/Debug_Data.php:621
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:194
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:32
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:6
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:36
+msgid "Enabled"
+msgstr "Đã bật"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:45
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "Top categories by pageviews"
+msgstr "Danh mục hàng đầu theo lượt xem trang"
+
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:153
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:11
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:42
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:5
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+msgid "Understand how visitors interact with your content"
+msgstr "Hiểu cách khách truy cập tương tác với nội dung của bạn"
+
+#. translators: %s: Invalid custom dimension slug
+#: includes/Modules/Analytics_4/Datapoints/Save_Custom_Dimension_Data_Available.php:69
+msgid "Invalid custom dimension slug: %s."
+msgstr "Slug chiều tùy chỉnh không hợp lệ: %s."
+
+#: includes/Modules/Analytics_4.php:692
+msgid "Analytics: Available Custom Dimensions"
+msgstr "Phân tích: Các kích thước tùy chỉnh có sẵn"
+
+#. translators: %s: Invalid scope
+#: includes/Modules/Analytics_4/Datapoints/Create_Custom_Dimension.php:77
+msgid "Invalid scope: %s."
+msgstr "Phạm vi không hợp lệ: %s."
+
+#. translators: %s: Invalid property names
+#: includes/Modules/Analytics_4/Datapoints/Create_Custom_Dimension.php:64
+msgid "Invalid properties in customDimension: %s."
+msgstr "Thuộc tính không hợp lệ trong customDimension: %s."
+
+#. translators: %s: Invalid property names
+#: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:89
+msgid "Invalid properties in enhancedMeasurementSettings: %s."
+msgstr "Thuộc tính không hợp lệ trong enhancedMeasurementSettings: %s."
+
+#: includes/Modules/Analytics_4.php:980
+msgid "You’ll need to grant Site Kit permission to update enhanced measurement settings for this Analytics web data stream on your behalf."
+msgstr "Bạn cần cấp quyền cho Site Kit để cập nhật cài đặt đo lường nâng cao cho luồng dữ liệu web Analytics này thay mặt bạn."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:128
+msgid "Selected metrics cannot be empty."
+msgstr "Các chỉ số đã chọn không thể trống."
+
+#: includes/Modules/AdSense.php:733
+msgid "Not set up"
+msgstr "Chưa thiết lập"
+
+#: includes/Modules/AdSense.php:731
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:10
+msgid "Setup complete"
+msgstr "Thiết lập hoàn tất"
+
+#: includes/Modules/AdSense.php:729
+msgid "Snippet is placed"
+msgstr "Snippet đã được đặt"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:70
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:142
+#: includes/Modules/AdSense.php:269
+msgid "Not available"
+msgstr "Không khả dụng"
+
+#: includes/Modules/AdSense.php:281
+msgid "AdSense: Ad Blocking Recovery error protection snippet placed"
+msgstr "AdSense: Đoạn mã bảo vệ lỗi phục hồi chặn quảng cáo đã được đặt"
+
+#: includes/Modules/AdSense.php:265
+msgid "AdSense: Setup completed at"
+msgstr "AdSense: Cài đặt đã hoàn tất tại"
+
+#: includes/Modules/AdSense/Ad_Blocking_Recovery_Web_Tag.php:92
+msgid "End Google AdSense Ad Blocking Recovery Error Protection snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Bảo vệ lỗi khôi phục chặn quảng cáo Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/Ad_Blocking_Recovery_Web_Tag.php:90
+msgid "Google AdSense Ad Blocking Recovery Error Protection snippet added by Site Kit"
+msgstr "Đoạn mã Bảo vệ lỗi khôi phục chặn quảng cáo Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/Ad_Blocking_Recovery_Web_Tag.php:88
+msgid "End Google AdSense Ad Blocking Recovery snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Khôi phục chặn quảng cáo Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/Ad_Blocking_Recovery_Web_Tag.php:86
+msgid "Google AdSense Ad Blocking Recovery snippet added by Site Kit"
+msgstr "Đoạn mã Khôi phục chặn quảng cáo Google AdSense được thêm bởi Site Kit"
+
+#: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:102
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:10
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:47
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:28
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:43
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:9
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+msgid "New visitors"
+msgstr "Khách truy cập mới"
+
+#: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:101
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:25
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:28
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:32
+msgid "Total visitors"
+msgstr "Tổng số khách truy cập"
+
+#: includes/Core/Admin/Screens.php:742
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:37
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:52
+msgid "Ad Blocking Recovery"
+msgstr "Phục hồi chặn quảng cáo"
+
+#. translators: 1: the regular expression for a valid name, 2: the invalid
+#. metric.
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:182
+msgid "Metric name should match the expression %1$s: %2$s"
+msgstr "Tên số liệu phải khớp với biểu thức %1$s: %2$s"
+
+#. translators: 1: the regular expression for a valid name, 2: a comma
+#. separated list of the invalid metrics.
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:170
+msgid "Metric names should match the expression %1$s: %2$s"
+msgstr "Tên số liệu phải khớp với biểu thức %1$s: %2$s"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:586
+msgid "Module does not support setting data available state."
+msgstr "Mô-đun không hỗ trợ cài đặt trạng thái dữ liệu khả dụng."
+
+#: includes/Modules/Analytics_4.php:1920
+#: includes/Modules/Analytics_4/Datapoints/Create_Audience.php:65
+#: includes/Modules/Analytics_4/Datapoints/Get_Batch_Report.php:100
+#: includes/Modules/Analytics_4/Datapoints/Get_Key_Events.php:64
+#: includes/Modules/Analytics_4/Datapoints/Get_Plain_Permalink_Top_Posts.php:140
+#: includes/Modules/Analytics_4/Datapoints/Get_Report.php:93
+#: includes/Modules/Analytics_4/Datapoints/Sync_Audiences.php:90
+#: includes/Modules/Analytics_4/Datapoints/Sync_Custom_Dimensions.php:73
+msgid "No connected Google Analytics property ID."
+msgstr "Không có ID thuộc tính Google Analytics 4 được kết nối."
+
+#. translators: %d: maximum number of key metrics that can be selected.
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:142
+msgid "No more than %d key metrics can be selected."
+msgstr "Không thể chọn quá %d chỉ số chính."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:159
+msgid "Whether the module is recoverable."
+msgstr "Cho dù mô-đun có thể phục hồi hay không."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:155
+msgid "Whether the module is shareable."
+msgstr "Cho dù mô-đun có thể chia sẻ được hay không."
+
+#. translators: %s: is replaced with a comma separated list of the invalid
+#. dimensions.
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:319
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:315
+msgid "Unsupported dimensions requested: %s"
+msgstr "Yêu cầu kích thước không được hỗ trợ: %s"
+
+#. translators: %s: is replaced with a comma separated list of the invalid
+#. metrics.
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:276
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:242
+msgid "Unsupported metrics requested: %s"
+msgstr "Yêu cầu số liệu không được hỗ trợ: %s"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:735
+msgid "Request parameter slugs is not valid."
+msgstr "Slug tham số yêu cầu không hợp lệ."
+
+#: includes/Core/Util/BC_Functions.php:151
+msgid "Inactive widgets"
+msgstr "Tiện ích không hoạt động"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:646
+#: includes/Core/Modules/REST_Modules_Controller.php:670
+msgid "Module must be active to request data."
+msgstr "Mô-đun phải hoạt động để yêu cầu dữ liệu."
+
+#: includes/Plugin.php:78
+msgid "The Site Kit by Google plugin does <strong>not yet offer</strong> a network mode, but we&#8217;re actively working on that."
+msgstr "Plugin Site Kit by Google <strong>chưa cung cấp</strong> chế độ mạng, nhưng chúng tôi đang tích cực làm việc để phát triển tính năng này."
+
+#. translators: 1: Admin splash URL. 2: Support link URL.
+#: includes/Core/Authentication/Authentication.php:1374
+msgid "<a href=\"%1$s\">Please try again</a>. Retry didn’t work? <a href=\"%2$s\" target=\"_blank\">Get help</a>."
+msgstr "<a href=\"%1$s\">Vui lòng thử lại</a>. Thử lại không thành công? <a href=\"%2$s\" target=\"_blank\">Nhận hỗ trợ</a>."
+
+#. translators: %s: version number
+#: google-site-kit.php:60
+msgid "Site Kit requires WordPress version %s or higher"
+msgstr "Site Kit yêu cầu phiên bản WordPress %s trở lên"
+
+#. translators: %s: version number
+#: google-site-kit.php:52
+msgid "Site Kit requires PHP version %s or higher"
+msgstr "Site Kit yêu cầu phiên bản PHP %s trở lên"
+
+#: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:81
+msgid "Check Site Kit’s dashboard to find out how much traffic your site is getting, your most popular pages, top keywords people use to find your site on Search, and more."
+msgstr "Kiểm tra bảng điều khiển của Site Kit để tìm hiểu lượng truy cập vào trang web của bạn, các trang phổ biến nhất, các từ khóa hàng đầu mà mọi người sử dụng để tìm trang web của bạn trên Tìm kiếm, v.v."
+
+#: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:76
+msgid "You now have access to Site Kit"
+msgstr "Bây giờ bạn đã có quyền truy cập vào Site Kit"
+
+#: includes/Core/Email_Reporting/Content_Map.php:320
+#: includes/Core/Email_Reporting/Content_Map.php:326
+#: dist/assets/js/googlesitekit-adminbar-36acce1c074fccc6f3ac.js:38
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:42
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:51
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:40
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:55
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:65
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:69
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:71
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:47
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:90
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:98
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:100
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-a14b94a3e3ecb2fb8e98.js:31
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:35
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:42
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:51
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:54
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:58
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-ec3df0d4a8930b204c22.js:38
+msgid "Request access"
+msgstr "Yêu cầu truy cập"
+
+#. translators: %s: is replaced with the invalid dimension.
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:330
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:326
+msgid "Unsupported dimension requested: %s"
+msgstr "Yêu cầu chiều không hợp lệ: %s"
+
+#. translators: %s: is replaced with the invalid metric.
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:287
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:253
+msgid "Unsupported metric requested: %s"
+msgstr "Yêu cầu số liệu không hợp lệ: %s"
+
+#: includes/Modules/Reader_Revenue_Manager.php:863
+msgid "Post types"
+msgstr "Loại nội dung"
+
+#. translators: 1: Support link URL. 2: Get help string.
+#: includes/Core/Authentication/Setup.php:138
+msgid "<a href=\"%1$s\" target=\"_blank\">%2$s</a>"
+msgstr "<a href=\"%1$s\" target=\"_blank\">%2$s</a>"
+
+#. translators: 1: Plugin name. 2: URL change message. 3: Proxy setup URL. 4:
+#. Reconnect string. 5: Proxy support link for the url-has-changed help page.
+#. 6: Help link message.
+#: includes/Core/Authentication/Authentication.php:1071
+msgid "%1$s: %2$s <a href=\"%3$s\">%4$s</a>. <a target=\"_blank\" href=\"%5$s\">%6$s</a>"
+msgstr "%1$s: %2$s <a href=\"%3$s\">%4$s</a>. <a target=\"_blank\" href=\"%5$s\">%6$s</a>"
+
+#: includes/Core/Authentication/Authentication.php:1077
+#: includes/Core/Authentication/Setup.php:140
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:37
+#: dist/assets/js/googlesitekit-adminbar-36acce1c074fccc6f3ac.js:38
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:42
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:51
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:52
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:2
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:40
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:41
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:3
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:55
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:65
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:69
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:71
+#: dist/assets/js/googlesitekit-modules-03eef243d8656e923ec6.js:27
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:32
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:46
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:47
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:52
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:82
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:90
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:98
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:100
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-a14b94a3e3ecb2fb8e98.js:31
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:35
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:9
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:42
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:43
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:44
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:4
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:8
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:43
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:51
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:54
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:58
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-ec3df0d4a8930b204c22.js:38
+msgid "Get help"
+msgstr "Nhận trợ giúp"
+
+#: includes/Core/Site_Health/Debug_Data.php:504
+msgid "Owner"
+msgstr "Chủ sở hữu"
+
+#: includes/Core/Site_Health/Debug_Data.php:499
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:45
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:34
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:58
+msgid "Any admin signed in with Google"
+msgstr "Bất kỳ quản trị viên nào đăng nhập bằng Google"
+
+#: includes/Core/Site_Health/Debug_Data.php:406
+msgid "Recoverable Modules"
+msgstr "Mô-đun có thể phục hồi"
+
+#. translators: %s: module name
+#: includes/Core/Site_Health/Debug_Data.php:441
+msgid "%s: Management"
+msgstr "%s: Quản lý"
+
+#. translators: %s: module name
+#: includes/Core/Site_Health/Debug_Data.php:433
+msgid "%s: Shared Roles"
+msgstr "%s: Vai trò chia sẻ"
+
+#. translators: %s: Sign in with Google service name
+#. translators: %1$s: Sign in with Google service name
+#. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
+#: includes/Modules/Sign_In_With_Google.php:456
+#: includes/Modules/Sign_In_With_Google.php:467
+#: includes/Modules/Sign_In_With_Google.php:477
+#: includes/Modules/Sign_In_With_Google.php:528
+#: includes/Modules/Sign_In_With_Google.php:837
+#: includes/Modules/Sign_In_With_Google.php:843
+#: includes/Modules/Sign_In_With_Google.php:849
+#: includes/Modules/Sign_In_With_Google.php:855
+#: includes/Modules/Sign_In_With_Google.php:861
+#: includes/Modules/Sign_In_With_Google.php:867
+#: includes/Modules/Sign_In_With_Google.php:873
+#: includes/Modules/Sign_In_With_Google.php:1061
+#: includes/Modules/Sign_In_With_Google.php:1150
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:32
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:34
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:32
+#: dist/assets/js/googlesitekit-key-metrics-setup-e0dbc72082c5f7400503.js:27
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:42
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:30
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:41
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:77
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:43
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:2
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:3
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:4
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:5
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:6
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:8
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:9
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:10
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:11
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:12
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:13
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:2
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:4
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:37
+#: dist/assets/js/googlesitekit-user-input-e2cce73ec1bc74aa58e6.js:31
+msgctxt "Service name"
+msgid "Sign in with Google"
+msgstr "Đăng nhập với Google"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:375
+msgid "Module access cannot be checked."
+msgstr "Không thể kiểm tra quyền truy cập mô-đun."
+
+#. translators: 1: Error message or error code. 2: Get help link.
+#: includes/Core/Authentication/Setup.php:179
+msgid "The request to the authentication proxy has failed with an error: %1$s %2$s."
+msgstr "Yêu cầu đến proxy xác thực đã thất bại với lỗi: %1$s %2$s."
+
+#. translators: 1: Plugin name. 2: Message.
+#. translators: 1: Module name, 2: Error message
+#: includes/Core/Authentication/Authentication.php:1132
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:3
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: includes/Core/Admin/Screens.php:375
+#: dist/assets/js/googlesitekit-activation-c2efbaed0a997518710b.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:32
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:34
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:32
+#: dist/assets/js/googlesitekit-key-metrics-setup-e0dbc72082c5f7400503.js:27
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:42
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:30
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:41
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:77
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:43
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:37
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:2
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:4
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:37
+#: dist/assets/js/googlesitekit-user-input-e2cce73ec1bc74aa58e6.js:31
+msgid "Go to dashboard"
+msgstr "Truy cập bảng điều khiển"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:996
+msgid "Module is not accessible by current user."
+msgstr "Mô-đun không thể truy cập bởi người dùng hiện tại."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:964
+msgid "Module is not recoverable."
+msgstr "Mô-đun không thể khôi phục."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:952
+msgid "Module is not shareable."
+msgstr "Mô-đun không thể chia sẻ."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:363
+#: includes/Core/Modules/REST_Modules_Controller.php:582
+#: includes/Modules/AdSense/Datapoints/Sync_Ad_Blocking_Recovery_Tags.php:87
+msgid "Module is not connected."
+msgstr "Mô-đun chưa được kết nối."
+
+#. translators: %s: The module name
+#: includes/Core/Admin/Screens.php:616
+msgid "The %s module cannot be set up as it has not been activated yet."
+msgstr "Mô-đun %s không thể được thiết lập vì nó chưa được kích hoạt."
+
+#: includes/Modules/AdSense.php:251
+msgid "AdSense: Site status"
+msgstr "AdSense: Trạng thái trang web"
+
+#. translators: %s: Get help link.
+#: includes/Core/Authentication/Setup.php:198
+msgid "The request to the authentication proxy has failed. Please, try again later. %s."
+msgstr "Yêu cầu đến proxy xác thực đã thất bại. Vui lòng thử lại sau. %s."
+
+#: includes/Core/Authentication/Google_Proxy.php:563
+msgid "Failed to retrieve redirect URL."
+msgstr "Không thể truy xuất URL chuyển hướng."
+
+#: includes/Core/Authentication/Google_Proxy.php:144
+msgid "Missing site_id or site_code parameter for setup URL."
+msgstr "Thiếu tham số site_id hoặc site_code cho URL thiết lập."
+
+#: includes/Core/Authentication/Google_Proxy.php:141
+msgid "Missing code parameter for setup URL."
+msgstr "Thiếu tham số mã cho URL thiết lập."
+
+#: includes/Core/Authentication/Setup.php:251
+msgid "Verifying site ownership requires a token and verification method."
+msgstr "Xác minh quyền sở hữu trang web yêu cầu mã thông báo và phương thức xác minh."
+
+#: includes/Core/Authentication/Setup.php:247
+#: includes/Core/Authentication/Setup.php:304
+msgid "Invalid request."
+msgstr "Yêu cầu không hợp lệ."
+
+#. translators: %s: Current URL
+#. translators: %s: the URL the site currently uses, eg.
+#. "https://newsite.com/".
+#: includes/Core/Authentication/Authentication.php:1096
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:8
+msgid "New URL: %s"
+msgstr "URL mới: %s"
+
+#. translators: %s: Previous URL
+#. translators: %s: the URL the site connected with, eg.
+#. "https://oldsite.com/".
+#: includes/Core/Authentication/Authentication.php:1091
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:7
+msgid "Old URL: %s"
+msgstr "URL cũ: %s"
+
+#: includes/Modules/PageSpeed_Insights.php:189
+msgid "https://pagespeed.web.dev"
+msgstr "https://pagespeed.web.dev"
+
+#: includes/Core/Authentication/Authentication.php:1370
+msgid "The link you followed has expired."
+msgstr "Liên kết bạn đã theo dõi đã hết hạn."
+
+#: includes/Modules/Tag_Manager/Web_Tag.php:132
+msgid "End Google Tag Manager (noscript) snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Tag Manager (noscript) được thêm bởi Site Kit"
+
+#: includes/Modules/Tag_Manager/Web_Tag.php:128
+msgid "Google Tag Manager (noscript) snippet added by Site Kit"
+msgstr "Đoạn mã Google Tag Manager (noscript) được thêm bởi Site Kit"
+
+#: includes/Modules/Tag_Manager/Web_Tag.php:106
+msgid "End Google Tag Manager snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Tag Manager được thêm bởi Site Kit"
+
+#: includes/Modules/Tag_Manager/Web_Tag.php:104
+#: includes/Modules/Tag_Manager/Web_Tag.php:175
+msgid "Google Tag Manager snippet added by Site Kit"
+msgstr "Đoạn mã Google Tag Manager được thêm bởi Site Kit"
+
+#: includes/Modules/Tag_Manager/AMP_Tag.php:75
+msgid "End Google Tag Manager AMP snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Tag Manager AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Tag_Manager/AMP_Tag.php:66
+msgid "Google Tag Manager AMP snippet added by Site Kit"
+msgstr "Đoạn mã Google Tag Manager AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Ads/AMP_Tag.php:91
+msgid "End Google Ads AMP snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Ads AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4/Web_Tag.php:146
+msgid "Google Analytics snippet added by Site Kit"
+msgstr "Đoạn mã Google Analytics được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4/AMP_Tag.php:134
+msgid "End Google Analytics AMP snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Analytics AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4/AMP_Tag.php:126
+msgid "Google Analytics AMP snippet added by Site Kit"
+msgstr "Đoạn mã Google Analytics AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4.php:1240
+msgid "End Google Analytics opt-out snippet added by Site Kit"
+msgstr "Kết thúc đoạn mã Google Analytics từ chối được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4.php:1231
+msgid "Google Analytics opt-out snippet added by Site Kit"
+msgstr "Mã đoạn loại trừ Google Analytics được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4.php:1229
+msgid "End Google Analytics AMP opt-out snippet added by Site Kit"
+msgstr "Kết thúc mã đoạn loại trừ Google Analytics AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4.php:1227
+msgid "Google Analytics AMP opt-out snippet added by Site Kit"
+msgstr "Mã đoạn loại trừ Google Analytics AMP được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/Web_Tag.php:97
+msgid "End Google AdSense snippet added by Site Kit"
+msgstr "Kết thúc mã đoạn Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/Web_Tag.php:95
+msgid "Google AdSense snippet added by Site Kit"
+msgstr "Mã đoạn Google AdSense được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/AMP_Tag.php:123
+#: includes/Modules/AdSense/AMP_Tag.php:143
+#: includes/Modules/AdSense/AMP_Tag.php:188
+msgid "End Google AdSense AMP snippet added by Site Kit"
+msgstr "Kết thúc mã đoạn Google AdSense AMP được thêm bởi Site Kit"
+
+#: includes/Modules/AdSense/AMP_Tag.php:115
+#: includes/Modules/AdSense/AMP_Tag.php:142
+#: includes/Modules/AdSense/AMP_Tag.php:184
+msgid "Google AdSense AMP snippet added by Site Kit"
+msgstr "Mã đoạn Google AdSense AMP được thêm bởi Site Kit"
+
+#: includes/Modules/Analytics_4.php:905
+msgid "You’ll need to grant Site Kit permission to create a new Analytics web data stream for this site on your behalf."
+msgstr "Bạn sẽ cần cấp quyền cho Site Kit để tạo luồng dữ liệu web Analytics mới cho trang web này thay mặt bạn."
+
+#: includes/Core/Site_Health/Debug_Data.php:346
+msgid "Verified outside of Site Kit"
+msgstr "Đã được xác minh bên ngoài Site Kit"
+
+#: includes/Core/Site_Health/Debug_Data.php:339
+msgid "Verified through meta tag"
+msgstr "Đã được xác minh thông qua thẻ meta"
+
+#: includes/Core/Site_Health/Debug_Data.php:331
+msgid "Verified through file"
+msgstr "Đã được xác minh thông qua tệp"
+
+#: includes/Core/Site_Health/Debug_Data.php:323
+msgid "Not verified"
+msgstr "Chưa được xác minh"
+
+#: includes/Core/Site_Health/Debug_Data.php:314
+msgid "Verification Status"
+msgstr "Trạng thái xác minh"
+
+#. translators: %s: module name
+#: includes/Core/Modules/Module.php:551
+msgid "Site Kit can’t access the relevant data from %s because you haven’t granted all permissions requested during setup."
+msgstr "Site Kit không thể truy cập dữ liệu liên quan từ %s vì bạn chưa cấp tất cả quyền được yêu cầu trong quá trình thiết lập."
+
+#. translators: %s: List of invalid parameters.
+#: includes/Modules/Analytics_4/Datapoints/Get_Webdatastreams_Batch.php:52
+msgid "Invalid parameter(s): %s"
+msgstr "Tham số không hợp lệ: %s"
+
+#: includes/Core/Admin/Available_Tools.php:50
+msgid "Resetting will disconnect all users and remove all Site Kit settings and data within WordPress. You and any other users who wish to use Site Kit will need to reconnect to restore access."
+msgstr "Khởi động lại sẽ ngắt kết nối tất cả người dùng và xóa tất cả cài đặt và dữ liệu của Site Kit trong WordPress. Bạn và bất kỳ người dùng nào khác muốn sử dụng Site Kit sẽ cần kết nối lại để khôi phục quyền truy cập."
+
+#: includes/Modules/Analytics_4.php:989
+msgid "You’ll need to grant Site Kit permission to create a new Analytics custom dimension on your behalf."
+msgstr "Bạn sẽ cần cấp quyền cho Site Kit để tạo một chiều tùy chỉnh Analytics mới thay mặt bạn."
+
+#: includes/Modules/Analytics_4.php:682
+msgid "Analytics: Measurement ID"
+msgstr "Phân tích: ID đo lường"
+
+#: includes/Modules/Analytics_4.php:677
+msgid "Analytics: Web data stream ID"
+msgstr "Analytics: ID luồng dữ liệu web"
+
+#: includes/Core/Authentication/Google_Proxy.php:350
+msgid "Failed to parse response."
+msgstr "Không thể phân tích cú pháp phản hồi."
+
+#: includes/Core/Authentication/Google_Proxy.php:293
+#: includes/Core/Authentication/Google_Proxy.php:599
+msgid "OAuth credentials haven't been found."
+msgstr "Chưa tìm thấy thông tin xác thực OAuth."
+
+#: includes/Core/Site_Health/Debug_Data.php:594
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:2
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:2
+msgid "Features"
+msgstr "Tính năng"
+
+#: includes/Core/Admin/Plugin_Row_Meta.php:51
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#: includes/Core/Admin/Plugin_Row_Meta.php:50
+msgid "Rate Site Kit"
+msgstr "Đánh giá Site Kit"
+
+#: includes/Core/Site_Health/Debug_Data.php:547
+msgid "User Capabilities"
+msgstr "Khả năng của người dùng"
+
+#: includes/Core/Modules/Datapoint.php:139
+msgid "You’ll need to grant Site Kit permission to do this."
+msgstr "Bạn sẽ cần cấp quyền cho Site Kit để làm điều này."
+
+#: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:204
+#: dist/assets/js/googlesitekit-key-metrics-setup-e0dbc72082c5f7400503.js:29
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:45
+#: dist/assets/js/googlesitekit-user-input-e2cce73ec1bc74aa58e6.js:33
+msgid "Never"
+msgstr "Không bao giờ"
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:145
+msgid "Missing settings data."
+msgstr "Thiếu dữ liệu cài đặt."
+
+#: includes/Core/Authentication/Authentication.php:1378
+#: includes/Core/Golinks/Golinks.php:161
+msgid "Something went wrong."
+msgstr "Có lỗi xảy ra."
+
+#: includes/Core/Authentication/Authentication.php:1318
+msgid "You have insufficient permissions to manage Site Kit permissions."
+msgstr "Bạn không có đủ quyền để quản lý quyền của Site Kit."
+
+#: includes/Core/Admin/Screens.php:733
+msgid "User Input"
+msgstr "Đầu vào của người dùng"
+
+#: includes/Core/Authentication/Authentication.php:1322
+#: includes/Core/Authentication/Setup.php:160
+msgid "Site Kit is not configured to use the authentication proxy."
+msgstr "Site Kit chưa được cấu hình để sử dụng proxy xác thực."
+
+#: includes/Core/Authentication/Setup.php:156
+msgid "You have insufficient permissions to connect Site Kit."
+msgstr "Bạn không có đủ quyền để kết nối Site Kit."
+
+#: includes/Core/Authentication/Authentication.php:1075
+msgid "Reconnect"
+msgstr "Kết nối lại"
+
+#: includes/Core/Authentication/Authentication.php:1073
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:9
+msgid "Looks like the URL of your site has changed. In order to continue using Site Kit, you’ll need to reconnect, so that your plugin settings are updated with the new URL."
+msgstr "Có vẻ URL của trang web của bạn đã thay đổi. Để tiếp tục sử dụng Site Kit, bạn sẽ cần kết nối lại để cài đặt plugin của bạn được cập nhật với URL mới."
+
+#: includes/Modules/Site_Verification.php:356
+msgctxt "Service name"
+msgid "Site Verification"
+msgstr "Xác minh trang web"
+
+#: includes/Core/Site_Health/Debug_Data.php:369
+msgid "Connected user count"
+msgstr "Số người dùng đã kết nối"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:171
+msgid "Owner login."
+msgstr "Đăng nhập của chủ sở hữu."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:166
+msgid "Owner ID."
+msgstr "ID của chủ sở hữu."
+
+#. translators: 1: Title prefix. 2: Title.
+#: includes/Core/Util/Entity_Factory.php:497
+msgctxt "archive title"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: includes/Core/Util/Entity_Factory.php:407
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr "F j, Y"
+
+#: includes/Core/Util/Entity_Factory.php:406
+msgctxt "date archive title prefix"
+msgid "Day:"
+msgstr "Ngày:"
+
+#: includes/Core/Util/Entity_Factory.php:400
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#: includes/Core/Util/Entity_Factory.php:399
+msgctxt "date archive title prefix"
+msgid "Month:"
+msgstr "Tháng:"
+
+#: includes/Core/Util/Entity_Factory.php:394
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Năm:"
+
+#: includes/Core/Util/Entity_Factory.php:393
+msgctxt "date archive title prefix"
+msgid "Year:"
+msgstr "Năm:"
+
+#: includes/Core/Util/Entity_Factory.php:365
+msgctxt "post type archive title prefix"
+msgid "Archives:"
+msgstr "Lưu trữ:"
+
+#: includes/Core/Util/Entity_Factory.php:340
+msgctxt "author archive title prefix"
+msgid "Author:"
+msgstr "Tác giả:"
+
+#. translators: %s: Taxonomy singular name.
+#: includes/Core/Util/Entity_Factory.php:312
+msgctxt "taxonomy term archive title prefix"
+msgid "%s:"
+msgstr "%s:"
+
+#: includes/Core/Util/Entity_Factory.php:304
+msgctxt "post format archive title"
+msgid "Chats"
+msgstr "Cuộc trò chuyện"
+
+#: includes/Core/Util/Entity_Factory.php:301
+msgctxt "post format archive title"
+msgid "Audio"
+msgstr "Âm thanh"
+
+#: includes/Core/Util/Entity_Factory.php:298
+msgctxt "post format archive title"
+msgid "Statuses"
+msgstr "Trạng thái"
+
+#: includes/Core/Util/Entity_Factory.php:295
+msgctxt "post format archive title"
+msgid "Links"
+msgstr "Liên kết"
+
+#: includes/Core/Util/Entity_Factory.php:292
+msgctxt "post format archive title"
+msgid "Quotes"
+msgstr "Báo giá"
+
+#: includes/Core/Util/Entity_Factory.php:289
+msgctxt "post format archive title"
+msgid "Videos"
+msgstr "Video"
+
+#: includes/Core/Util/Entity_Factory.php:286
+msgctxt "post format archive title"
+msgid "Images"
+msgstr "Hình ảnh"
+
+#: includes/Core/Util/Entity_Factory.php:283
+msgctxt "post format archive title"
+msgid "Galleries"
+msgstr "Bộ sưu tập"
+
+#: includes/Core/Util/Entity_Factory.php:280
+msgctxt "post format archive title"
+msgid "Asides"
+msgstr "Ghi chú"
+
+#: includes/Core/Util/Entity_Factory.php:274
+msgctxt "tag archive title prefix"
+msgid "Tag:"
+msgstr "Thẻ:"
+
+#: includes/Core/Util/Entity_Factory.php:271
+msgctxt "category archive title prefix"
+msgid "Category:"
+msgstr "Danh mục:"
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:305
+msgid "Looks like the verification token for your site is missing."
+msgstr "Có vẻ như mã thông báo xác minh cho trang web của bạn đang bị thiếu."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:303
+msgid "Looks like there is no Search Console property for your site."
+msgstr "Có vẻ như không có thuộc tính Search Console nào cho trang web của bạn."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:301
+msgid "Looks like your site is not allowed access to Google account data and can’t display stats in the dashboard."
+msgstr "Có vẻ như trang web của bạn không được phép truy cập dữ liệu tài khoản Google và không thể hiển thị thống kê trên bảng điều khiển."
+
+#: includes/Core/Util/Entity_Factory.php:250
+msgid "Home"
+msgstr "Trang chủ"
+
+#: includes/Core/Modules/Module.php:494
+msgid "Invalid datapoint request."
+msgstr "Yêu cầu dữ liệu không hợp lệ."
+
+#: includes/Modules/Tag_Manager.php:285
+msgid "Additional permissions are required to create a new Tag Manager container on your behalf."
+msgstr "Cần thêm quyền để tạo container Tag Manager mới thay mặt bạn."
+
+#: includes/Modules/Analytics_4.php:895
+msgid "You’ll need to grant Site Kit permission to create a new Analytics property on your behalf."
+msgstr "Bạn cần cấp quyền cho Site Kit để tạo thuộc tính Analytics mới thay mặt bạn."
+
+#: includes/Modules/Analytics_4.php:875
+msgid "You’ll need to grant Site Kit permission to create a new Analytics account on your behalf."
+msgstr "Bạn cần cấp quyền cho Site Kit để tạo tài khoản Analytics mới thay mặt bạn."
+
+#: includes/Core/Authentication/Authentication.php:744
+#: includes/Core/Authentication/Authentication.php:764
+#: includes/Core/Authentication/Authentication.php:798
+msgid "You don’t have permissions to authenticate with Site Kit."
+msgstr "Bạn không có quyền xác thực với Site Kit."
+
+#: includes/Core/Authentication/Setup.php:243
+#: includes/Core/Authentication/Setup.php:300 includes/Core/Util/Reset.php:370
+msgid "You don’t have permissions to set up Site Kit."
+msgstr "Bạn không có quyền thiết lập Site Kit."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:287
+msgid "Setup was interrupted because you did not grant the necessary permissions."
+msgstr "Quá trình thiết lập bị gián đoạn vì bạn chưa cấp quyền cần thiết."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:536
+msgid "Settings to set."
+msgstr "Cài đặt cần thiết lập."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:489
+#: includes/Core/Modules/REST_Modules_Controller.php:522
+msgid "Module does not support settings."
+msgstr "Mô-đun này không hỗ trợ cài đặt."
+
+#: includes/Core/Util/Requires_Javascript_Trait.php:36
+msgid "The Site Kit by Google plugin requires JavaScript to be enabled in your browser."
+msgstr "Plugin Site Kit của Google yêu cầu bật JavaScript trong trình duyệt của bạn."
+
+#: includes/Core/Site_Health/Debug_Data.php:528
+msgid "Required scopes"
+msgstr "Phạm vi cần thiết"
+
+#. translators: used between list items, there is a space after the comma.
+#. translators: used between list items, there is a space after the comma
+#: includes/Core/Site_Health/Debug_Data.php:388
+#: includes/Core/Site_Health/Debug_Data.php:409
+#: includes/Core/Site_Health/Debug_Data.php:479
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:282
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:325
+#: includes/Modules/Analytics_4.php:697 includes/Modules/Analytics_4.php:740
+#: includes/Modules/Analytics_4.php:766
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:177
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:248
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:321
+#: dist/assets/js/googlesitekit-activation-c2efbaed0a997518710b.js:23
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:27
+#: dist/assets/js/googlesitekit-admin-pointers-tracking-58772a2f7e8c062a86c7.js:23
+#: dist/assets/js/googlesitekit-adminbar-36acce1c074fccc6f3ac.js:28
+#: dist/assets/js/googlesitekit-api-79958bc36acfd24e30c3.js:26
+#: dist/assets/js/googlesitekit-block-tracking-267862c4a64013d81888.js:23
+#: dist/assets/js/googlesitekit-datastore-forms-ecf13ec51393604bcf58.js:23
+#: dist/assets/js/googlesitekit-datastore-site-40c335484128efdbe255.js:23
+#: dist/assets/js/googlesitekit-datastore-ui-d5f7f76cdb3892967e47.js:23
+#: dist/assets/js/googlesitekit-datastore-user-be6e7b520473fa05050b.js:23
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:29
+#: dist/assets/js/googlesitekit-feature-discovery-3e3cd9aaad576d0b9825.js:23
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:29
+#: dist/assets/js/googlesitekit-intents-5a7802faad475e9c8275.js:23
+#: dist/assets/js/googlesitekit-key-metrics-setup-e0dbc72082c5f7400503.js:24
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:37
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:27
+#: dist/assets/js/googlesitekit-modules-03eef243d8656e923ec6.js:26
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:28
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:36
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:72
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-a14b94a3e3ecb2fb8e98.js:31
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:38
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:29
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:38
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:34
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:38
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:34
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:34
+#: dist/assets/js/googlesitekit-user-input-e2cce73ec1bc74aa58e6.js:28
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:36
+#: dist/assets/js/googlesitekit-wp-dashboard-ec3df0d4a8930b204c22.js:28
+msgid ", "
+msgstr ", "
+
+#: includes/Core/Site_Health/Debug_Data.php:385
+msgid "Active Modules"
+msgstr "Mô-đun Hoạt động"
+
+#: includes/Core/Site_Health/Debug_Data.php:301
+msgid "Not authenticated"
+msgstr "Chưa xác thực"
+
+#: includes/Core/Site_Health/Debug_Data.php:300
+msgid "Authenticated"
+msgstr "Đã xác thực"
+
+#: includes/Core/Site_Health/Debug_Data.php:298
+msgid "User Status"
+msgstr "Trạng thái người dùng"
+
+#: includes/Core/Site_Health/Debug_Data.php:281
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:10
+msgid "Site Status"
+msgstr "Trạng thái trang web"
+
+#: includes/Core/Site_Health/Debug_Data.php:269
+#: includes/Modules/Analytics_4.php:706 includes/Modules/Analytics_4.php:719
+msgid "Not connected"
+msgstr "Chưa kết nối"
+
+#: includes/Core/Site_Health/Debug_Data.php:268
+msgid "Connected through OAuth client credentials"
+msgstr "Kết nối thông qua thông tin xác thực của khách hàng OAuth"
+
+#: includes/Core/Site_Health/Debug_Data.php:267
+msgid "Connected through site credentials"
+msgstr "Kết nối thông qua thông tin xác thực của trang web"
+
+#: includes/Core/Site_Health/Debug_Data.php:250
+msgid "AMP Mode"
+msgstr "Chế độ AMP"
+
+#: includes/Core/Site_Health/Debug_Data.php:246
+msgid "Secondary"
+msgstr "Thứ cấp"
+
+#: includes/Core/Site_Health/Debug_Data.php:245
+msgid "Primary"
+msgstr "Chủ yếu"
+
+#: includes/Core/Site_Health/Debug_Data.php:220
+#: includes/Core/Site_Health/Debug_Data.php:462
+#: includes/Modules/Analytics_4.php:694 includes/Modules/Analytics_4.php:737
+#: includes/Modules/Analytics_4.php:763
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:112
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:135
+#: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:153
+#: dist/assets/blocks/reader-revenue-manager/block-editor-plugin/index.js:2
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:10
+msgid "None"
+msgstr "Không có"
+
+#: includes/Core/Site_Health/Debug_Data.php:191
+msgid "Reference Site URL"
+msgstr "URL trang web tham chiếu"
+
+#: includes/Core/Site_Health/Debug_Data.php:187
+msgid "WordPress Version"
+msgstr "Phiên bản WordPress"
+
+#: includes/Core/Site_Health/Debug_Data.php:183
+msgid "PHP Version"
+msgstr "Phiên bản PHP"
+
+#: includes/Core/Site_Health/Debug_Data.php:179
+msgid "Version"
+msgstr "Phiên bản"
+
+#: includes/Modules/AdSense.php:255
+msgid "AdSense: Snippet placed"
+msgstr "AdSense: Đoạn mã đã được đặt"
+
+#: includes/Modules/AdSense.php:247
+msgid "AdSense: Account status"
+msgstr "AdSense: Trạng thái tài khoản"
+
+#: includes/Modules/AdSense.php:237
+msgid "AdSense: Account ID"
+msgstr "AdSense: ID tài khoản"
+
+#: includes/Modules/Tag_Manager.php:237
+msgid "Tag Manager: Snippet placed"
+msgstr "Quản lý thẻ: Đoạn mã đã được đặt"
+
+#: includes/Modules/Tag_Manager.php:232
+msgid "Tag Manager: AMP Container ID"
+msgstr "Quản lý thẻ: ID Container AMP"
+
+#: includes/Modules/Tag_Manager.php:227
+msgid "Tag Manager: Container ID"
+msgstr "Quản lý thẻ: ID thẻ"
+
+#: includes/Modules/Tag_Manager.php:222
+msgid "Tag Manager: Account ID"
+msgstr "Quản lý thẻ: ID tài khoản"
+
+#: includes/Modules/Analytics_4.php:687
+msgid "Analytics: Snippet placed"
+msgstr "Phân tích: Đoạn mã đã được đặt"
+
+#: includes/Modules/Analytics_4.php:672
+msgid "Analytics: Property ID"
+msgstr "Phân tích: ID tài sản"
+
+#: includes/Modules/Analytics_4.php:667
+msgid "Analytics: Account ID"
+msgstr "Phân tích: ID tài khoản"
+
+#: includes/Modules/Search_Console.php:179
+msgid "Search Console: Property"
+msgstr "Tìm kiếm Console: Tài sản"
+
+#: includes/Modules/AdSense.php:242
+msgid "AdSense: Client ID"
+msgstr "AdSense: Client ID"
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:307
+msgid "Unable to authenticate Site Kit, as no client credentials exist."
+msgstr "Không thể xác thực Site Kit vì không có thông tin xác thực khách hàng nào."
+
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:155
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:118
+#: includes/Core/Email_Reporting/templates/simple-email/parts/content.php:90
+#: dist/assets/js/googlesitekit-activation-c2efbaed0a997518710b.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:37
+#: dist/assets/js/googlesitekit-adminbar-36acce1c074fccc6f3ac.js:1
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:1
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:35
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:1
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:3
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-key-metrics-setup-e0dbc72082c5f7400503.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:48
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:65
+#: dist/assets/js/googlesitekit-metric-selection-8807dfc587261d6d1264.js:1
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:31
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:6
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:10
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:45
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:47
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:52
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:1
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:3
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:81
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:83
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:94
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:100
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-a14b94a3e3ecb2fb8e98.js:2
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:1
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:2
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:13
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:44
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:1
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:32
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:33
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:1
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:1
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:5
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:38
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:1
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:8
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:38
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:1
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:6
+#: dist/assets/js/googlesitekit-user-input-e2cce73ec1bc74aa58e6.js:1
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:1
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:42
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:44
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:54
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-ec3df0d4a8930b204c22.js:1
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+#: includes/Core/Notifications/Notification.php:71
+#: dist/assets/js/googlesitekit-entity-dashboard-4e956190269bf1858e60.js:50
+#: dist/assets/js/googlesitekit-features-022d9b6aa64e0230c8ed.js:39
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:6
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:63
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c987d21ac980b2ca3dcd.js:8
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:5
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:41
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:157
+#: dist/assets/js/googlesitekit-adminbar-36acce1c074fccc6f3ac.js:30
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:42
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:74
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:31
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:5
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:38
+#: dist/assets/js/googlesitekit-wp-dashboard-ec3df0d4a8930b204c22.js:30
+msgid "Set up Analytics"
+msgstr "Thiết lập Analytics"
+
+#: includes/Modules/Analytics_4.php:706 includes/Modules/Analytics_4.php:719
+#: dist/assets/js/googlesitekit-modules-03eef243d8656e923ec6.js:1
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-e6810e1419c3efe15d99.js:1
+msgid "Connected"
+msgstr "Đã kết nối"
+
+#: includes/Core/Admin/Available_Tools.php:47
+#: includes/Core/Admin/Available_Tools.php:61
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:38
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:38
+msgid "Reset Site Kit"
+msgstr "Đặt lại Site Kit"
+
+#: includes/Modules/AdSense.php:521
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:37
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-d3b66bd576823c27b931.js:41
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:10
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:52
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:56
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:54
+msgctxt "Service name"
+msgid "AdSense"
+msgstr "AdSense"
+
+#: includes/Modules/PageSpeed_Insights.php:187
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-a14b94a3e3ecb2fb8e98.js:6
+msgctxt "Service name"
+msgid "PageSpeed Insights"
+msgstr "PageSpeed Insights"
+
+#: includes/Modules/Tag_Manager.php:513
+#: dist/assets/js/googlesitekit-modules-tagmanager-7740eb999a4f28af10b6.js:9
+msgctxt "Service name"
+msgid "Tag Manager"
+msgstr "Trình quản lý thẻ"
+
+#: includes/Modules/Search_Console.php:462
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:25
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:3
+#: dist/assets/js/googlesitekit-splash-98389e8a99891c831348.js:4
+msgctxt "Service name"
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/Modules/Analytics_4.php:1550
+#: dist/assets/js/googlesitekit-main-dashboard-8abac69cba13a87e712d.js:71
+#: dist/assets/js/googlesitekit-modules-adsense-bb0ea69905d625f44f06.js:10
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:11
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:12
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:25
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:33
+#: dist/assets/js/googlesitekit-modules-analytics-4-b8da1d9fec6f265fa1d0.js:100
+#: dist/assets/js/googlesitekit-modules-search-console-c1fed96d9fd6b5457938.js:3
+#: dist/assets/js/googlesitekit-widgets-d0e22c6b45dff9e9337e.js:60
+msgctxt "Service name"
+msgid "Analytics"
+msgstr "Analytics"
+
+#. Author URI of the plugin
+#: google-site-kit.php
+msgid "https://opensource.google.com"
+msgstr "https://opensource.google.com"
+
+#. Author of the plugin
+#: google-site-kit.php
+msgid "Google"
+msgstr "Google"
+
+#: includes/Modules/Search_Console.php:278
+msgid "Error adding the site to Search Console."
+msgstr "Lỗi khi thêm web vào Search Console."
+
+#: includes/Core/Admin/Plugin_Action_Links.php:70
+#: includes/Core/Admin/Screens.php:694
+#: dist/assets/js/googlesitekit-settings-310b06d8edfc7e1b0949.js:9
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/Modules/Search_Console.php:463
+msgid "Google Search Console and helps you understand how Google views your site and optimize its performance in search results."
+msgstr "Google Search Console giúp bạn hiểu cách Google đọc trang web và tối ưu hiệu suất ở kết quả tìm kiếm."
+
+#: includes/Core/Site_Health/Debug_Data.php:251
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:154
+#: includes/Modules/AdSense.php:256 includes/Modules/AdSense.php:277
+#: includes/Modules/AdSense.php:285 includes/Modules/Analytics_4.php:688
+#: includes/Modules/Sign_In_With_Google.php:862
+#: includes/Modules/Sign_In_With_Google.php:868
+#: includes/Modules/Tag_Manager.php:238
+msgid "No"
+msgstr "Không"
+
+#: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:152
+#: includes/Modules/AdSense.php:256 includes/Modules/AdSense.php:277
+#: includes/Modules/AdSense.php:285 includes/Modules/Analytics_4.php:688
+#: includes/Modules/Sign_In_With_Google.php:862
+#: includes/Modules/Sign_In_With_Google.php:868
+#: includes/Modules/Tag_Manager.php:238
+msgid "Yes"
+msgstr "Có"
+
+#. translators: %s: service identifier
+#: includes/Core/Modules/Module.php:665
+msgid "Google service identified by %s does not exist."
+msgstr "Dịch vụ Google được xác định bởi %s không tồn tại."
+
+#: includes/Core/Modules/Module.php:653 includes/Core/Modules/Module.php:657
+msgid "Google services not set up correctly."
+msgstr "Dịch vụ Google chưa được cài đặt hợp lí."
+
+#: includes/Core/Modules/Module.php:599
+msgid "Google client not set up correctly."
+msgstr "Google client chưa được cài đặt hợp lí."
+
+#. translators: %s: module slug
+#: includes/Core/Modules/Modules.php:579 includes/Core/Modules/Modules.php:617
+#: includes/Core/Modules/Modules.php:638
+msgid "Invalid module slug %s."
+msgstr "Slug module không hợp lệ %s."
+
+#: includes/Core/Admin/Screen.php:129
+#: includes/Core/Site_Health/Tag_Placement.php:106
+msgid "Site Kit"
+msgstr "Site Kit"
+
+#: includes/Core/Admin/Screens.php:585 includes/Core/Admin/Screens.php:636
+msgid "Dashboard"
+msgstr "Bảng tin"
+
+#: includes/Modules/Analytics_4.php:1552
+msgid "https://analytics.google.com/analytics/web"
+msgstr "https://analytics.google.com/analytics/web"
+
+#: includes/Modules/Site_Verification.php:359
+msgid "https://www.google.com/webmasters/verification/home"
+msgstr "https://www.google.com/webmasters/verification/home"
+
+#: includes/Modules/Site_Verification.php:357
+msgid "Google Site Verification allows you to manage ownership of your site."
+msgstr "Google Site Verification cho phép bạn quản lí chủ sở hữu trang web."
+
+#: includes/Modules/Site_Verification.php:180
+msgid "Unknown user."
+msgstr "Thành viên không xác định."
+
+#: includes/Modules/Tag_Manager.php:515
+msgid "https://tagmanager.google.com/"
+msgstr "https://tagmanager.google.com/"
+
+#: google-site-kit.php:53 google-site-kit.php:61
+msgid "Error Activating"
+msgstr "Lỗi kích hoạt"
+
+#. Description of the plugin
+#: google-site-kit.php
+msgid "Site Kit is a one-stop solution for WordPress users to use everything Google has to offer to make them successful on the web."
+msgstr "Site Kit là giải pháp trọn gói cho phép khách hàng sử dụng mọi dịch vụ của Google để thành công."
+
+#. Plugin URI of the plugin
+#: google-site-kit.php
+msgid "https://sitekit.withgoogle.com"
+msgstr "https://sitekit.withgoogle.com"
+
+#. Plugin Name of the plugin
+#. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
+#: google-site-kit.php includes/Core/Admin/Screen.php:87
+#: includes/Core/Authentication/Authentication.php:1072
+#: includes/Core/Authentication/Authentication.php:1133
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:31
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:97
+#: includes/Core/Email_Reporting/templates/email-report/parts/header.php:29
+#: includes/Core/Email_Reporting/templates/simple-email/parts/header.php:21
+#: includes/Core/Site_Health/Debug_Data.php:132
+#: includes/Modules/Sign_In_With_Google.php:1150
+msgid "Site Kit by Google"
+msgstr "Site Kit by Google"
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:293
+msgid "Unable to receive access token because of an invalid client."
+msgstr "Không thể nhận access token vì client không hợp lệ."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:299
+msgid "Unable to receive access token because of an invalid OAuth request."
+msgstr "Không thể nhận access token vì yêu cầu OAuth không hợp lệ."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:289
+msgid "Unable to receive access token because of an unknown error."
+msgstr "Không thể nhận access token vì lỗi chưa xác định."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:295
+msgid "Unable to receive access token because of an empty authorization code."
+msgstr "Không thể nhận access token bởi mã xác minh trống."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:291
+msgid "Internal error that the Google login redirect failed."
+msgstr "Lỗi nội bộ khiến chuyển hướng đăng nhập Google không thành công."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:309
+msgid "Unable to refresh access token, as no refresh token exists."
+msgstr "Không thể làm mới access token, vì không có token mới tồn tại."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:147
+msgid "List of slugs of other modules depending on the module."
+msgstr "Danh sách slug module khác tùy thuộc vào module."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:139
+msgid "List of slugs of other modules that the module depends on."
+msgstr "Danh sách slug module khác mà module phụ thuộc."
+
+#: includes/Modules/AdSense.php:522
+msgid "Earn money by placing ads on your website. It’s free and easy."
+msgstr "Đặt quảng cáo lên trang web để kiếm tiền. Miễn phí và đơn giản."
+
+#: includes/Modules/AdSense/Datapoints/Get_Notifications.php:118
+msgid "Go to AdSense"
+msgstr "Đi tới AdSense"
+
+#: includes/Modules/AdSense.php:449
+msgid "AdSense account ID not set."
+msgstr "Chưa thiết lập ID tài khoản AdSense."
+
+#: includes/Core/Authentication/Authentication.php:1141
+msgid "Click here"
+msgstr "Bấm vào đây"
+
+#: includes/Core/Authentication/Authentication.php:1134
+msgid "You need to reauthenticate your Google account."
+msgstr "Bạn cần xác minh lại tài khoản Google."
+
+#. translators: %s: error code from API
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:316
+msgid "Unknown Error (code: %s)."
+msgstr "Lỗi chưa xác định (mã: %s)."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:109
+msgid "Name of the module."
+msgstr "Tên module."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:119
+msgid "The module homepage."
+msgstr "Trang chủ module."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:114
+msgid "Description of the module."
+msgstr "Mô tả module."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:359
+#: includes/Core/Modules/REST_Modules_Controller.php:424
+#: includes/Core/Modules/REST_Modules_Controller.php:485
+#: includes/Core/Modules/REST_Modules_Controller.php:518
+#: includes/Core/Modules/REST_Modules_Controller.php:578
+#: includes/Core/Modules/REST_Modules_Controller.php:642
+#: includes/Core/Modules/REST_Modules_Controller.php:666
+msgid "Invalid module slug."
+msgstr "Slug module không hợp lệ."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:914
+msgid "An internal error occurred while trying to deactivate the module."
+msgstr "Đã xảy ra lỗi nội bộ khi ngừng kích hoạt module."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:874
+msgid "An internal error occurred while trying to activate the module."
+msgstr "Xảy ra lỗi nội bộ khi kích hoạt module."
+
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:210
+msgid "Invalid date range."
+msgstr "Khoảng ngày không hợp lệ."
+
+#: includes/Modules/Search_Console.php:465
+msgid "https://search.google.com/search-console"
+msgstr "https://search.google.com/search-console"
+
+#: includes/Core/REST_API/Exception/Invalid_Datapoint_Exception.php:40
+msgid "Invalid datapoint."
+msgstr "Datapoint không hợp lệ."
+
+#. translators: %s: Missing parameter name
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:148
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:110
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:120
+#: includes/Core/Feature_Tours/REST_Feature_Tours_Controller.php:108
+#: includes/Core/Notifications/Notifications.php:288
+#: includes/Core/Prompts/REST_Prompts_Controller.php:109
+#: includes/Core/REST_API/Exception/Missing_Required_Param_Exception.php:48
+#: includes/Modules/AdSense/Datapoints/Get_Adunits.php:70
+#: includes/Modules/AdSense/Datapoints/Get_Adunits.php:75
+#: includes/Modules/AdSense/Datapoints/Get_Alerts.php:41
+#: includes/Modules/AdSense/Datapoints/Get_Clients.php:43
+#: includes/Modules/AdSense/Datapoints/Get_Sites.php:43
+#: includes/Modules/Analytics_4/Datapoints/Get_Batch_Report.php:83
+#: includes/Modules/Analytics_4/Datapoints/Get_Container_Destinations.php:43
+#: includes/Modules/Analytics_4/Datapoints/Get_Container_Destinations.php:51
+#: includes/Modules/Analytics_4/Datapoints/Get_Container_Lookup.php:42
+#: includes/Modules/Analytics_4/Datapoints/Get_Enhanced_Measurement_Settings.php:43
+#: includes/Modules/Analytics_4/Datapoints/Get_Enhanced_Measurement_Settings.php:52
+#: includes/Modules/Analytics_4/Datapoints/Get_Google_Tag_Settings.php:40
+#: includes/Modules/Analytics_4/Datapoints/Get_Report.php:83
+#: includes/Modules/Analytics_4/Datapoints/Get_Webdatastreams.php:43
+#: includes/Modules/Analytics_4/Datapoints/Get_Webdatastreams_Batch.php:43
+#: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:44
+#: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:53
+#: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:62
+#: includes/Modules/PageSpeed_Insights.php:104
+#: includes/Modules/Search_Console.php:250
+#: includes/Modules/Site_Verification.php:173
+#: includes/Modules/Tag_Manager.php:310 includes/Modules/Tag_Manager.php:318
+#: includes/Modules/Tag_Manager.php:361 includes/Modules/Tag_Manager.php:369
+msgid "Request parameter is empty: %s."
+msgstr "Request parameter trống: %s."
+
+#: includes/Modules/Analytics_4.php:1551
+#: dist/assets/js/googlesitekit-notifications-332d59b2248b346b9f45.js:5
+msgid "Get a deeper understanding of your customers. Google Analytics gives you the free tools you need to analyze data for your business in one place."
+msgstr "Hiểu sâu hơn về khách hàng. Google Analytics cung cấp công cụ miễn phí cần thiết để phân tích dữ liệu cho doanh nghiệp của bạn."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:311
+msgid "Unable to receive access token because of an unauthorized client."
+msgstr "Không thể nhận access token vì client chưa xác minh."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:313
+msgid "Unable to receive access token because of an unsupported grant type."
+msgstr "Unable to receive access token because of an unsupported grant type."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:297
+msgid "Unable to receive access token because of an invalid authorization code or refresh token."
+msgstr "Unable to receive access token because of an invalid authorization code or refresh token."
+
+#. translators: %s: module name
+#: includes/Core/Modules/REST_Modules_Controller.php:902
+msgid "Module cannot be deactivated because deactivation of dependant %s failed."
+msgstr "Module cannot be deactivated because deactivation of dependant %s failed."
+
+#. translators: %s: module name
+#: includes/Core/Modules/REST_Modules_Controller.php:863
+msgid "Module cannot be activated because of inactive dependency %s."
+msgstr "Module cannot be activated because of inactive dependency %s."
+
+#: includes/Core/Admin/Plugin_Action_Links.php:59
+#: dist/assets/js/googlesitekit-activation-c2efbaed0a997518710b.js:1
+#: dist/assets/js/googlesitekit-modules-ads-1b8a86d3087f7a9dfe2f.js:1
+msgid "Start setup"
+msgstr "Bắt đầu thiết lập"
+
+#: includes/Core/Modules/REST_Modules_Controller.php:134
+msgid "Whether the module setup has been completed."
+msgstr "Cho dù thiết lập mô-đun đã hoàn thành hay chưa."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:130
+msgid "Whether the module is active."
+msgstr "Cho dù mô-đun có hoạt động hay không."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:125
+msgid "Whether the module is internal, thus without any UI."
+msgstr "Cho dù mô-đun có phải là nội bộ hay không, do đó không có giao diện người dùng nào."
+
+#: includes/Core/Util/REST_Entity_Search_Controller.php:133
+msgid "Text content to search for."
+msgstr "Nội dung văn bản để tìm kiếm."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:703
+msgid "Module data point to address."
+msgstr "Điểm dữ liệu mô-đun cần giải quyết."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:686
+msgid "Data to set."
+msgstr "Dữ liệu cần đặt."
+
+#: includes/Core/Modules/REST_Modules_Controller.php:104
+#: includes/Core/Modules/REST_Modules_Controller.php:321
+#: includes/Core/Modules/REST_Modules_Controller.php:394
+#: includes/Core/Modules/REST_Modules_Controller.php:446
+#: includes/Core/Modules/REST_Modules_Controller.php:548
+#: includes/Core/Modules/REST_Modules_Controller.php:598
+#: includes/Core/Modules/REST_Modules_Controller.php:698
+msgid "Identifier for the module."
+msgstr "Bộ nhận dạng cho mô-đun."
+
+#: includes/Modules/Tag_Manager.php:514
+msgid "Tag Manager creates an easy to manage way to create tags on your site without updating code"
+msgstr "Trình quản lý thẻ tạo ra một cách dễ dàng để quản lý việc tạo thẻ trên trang web của bạn mà không cần cập nhật mã"
+
+#: includes/Modules/PageSpeed_Insights.php:188
+msgid "Google PageSpeed Insights gives you metrics about performance, accessibility, SEO and PWA"
+msgstr "Google PageSpeed Insights cung cấp cho bạn các số liệu về hiệu suất, khả năng truy cập, SEO và PWA"
+
+#. translators: 1: Invalid parameter name, 2: list of valid values
+#: includes/Modules/PageSpeed_Insights.php:118
+#: includes/Modules/Tag_Manager.php:330
+msgid "Request parameter %1$s is not one of %2$s"
+msgstr "Tham số yêu cầu %1$s không phải là một trong số %2$s"
+
+#: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:78
+#: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:103
+msgid "Dismiss this notice."
+msgstr "Đóng thông báo"

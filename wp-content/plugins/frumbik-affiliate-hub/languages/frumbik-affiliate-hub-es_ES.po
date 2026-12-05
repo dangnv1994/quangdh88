@@ -1,0 +1,120 @@
+# Translation of Frumbik Affiliate Hub in Spanish
+# (renamed to match text domain)
+msgid ""
+msgstr ""
+"Project-Id-Version: Frumbik Affiliate Hub 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Affiliate Links"
+msgstr "Enlaces de Afiliados"
+
+msgid "Affiliate Link"
+msgstr "Enlace de Afiliado"
+
+msgid "Add New"
+msgstr "Añadir Nuevo"
+
+msgid "Add New Link"
+msgstr "Añadir Nuevo Enlace"
+
+msgid "Edit Link"
+msgstr "Editar Enlace"
+
+msgid "New Link"
+msgstr "Nuevo Enlace"
+
+msgid "View Link"
+msgstr "Ver Enlace"
+
+msgid "View Links"
+msgstr "Ver Enlaces"
+
+msgid "Search Links"
+msgstr "Buscar Enlaces"
+
+msgid "No links found."
+msgstr "No se encontraron enlaces."
+
+msgid "No links found in Trash."
+msgstr "No se encontraron enlaces en la papelera."
+
+msgid "Affiliate Hub Settings"
+msgstr "Configuración de Affiliate Hub"
+
+msgid "Affiliate Hub"
+msgstr "Affiliate Hub"
+
+msgid "General Settings"
+msgstr "Configuración General"
+
+msgid "Enable Click Tracking"
+msgstr "Habilitar Seguimiento de Clics"
+
+msgid "Track clicks on affiliate links"
+msgstr "Rastrear clics en enlaces de afiliados"
+
+msgid "Link Prefix"
+msgstr "Prefijo del Enlace"
+
+msgid "Prefix for shortened links (e.g., 'go' for /go/link-name)"
+msgstr "Prefijo para enlaces acortados (ej: 'ir' para /ir/nombre-enlace)"
+
+msgid "Auto Link Keywords"
+msgstr "Palabras Clave de Enlace Automático"
+
+msgid "Automatically convert keywords to affiliate links"
+msgstr "Convertir automáticamente palabras clave en enlaces de afiliados"
+
+msgid "Hide Affiliate Links from Search Engines"
+msgstr "Ocultar Enlaces de Afiliados de los Motores de Búsqueda"
+
+msgid "Add nofollow and noindex to affiliate links"
+msgstr "Añadir nofollow y noindex a los enlaces de afiliados"
+
+msgid "Link Details"
+msgstr "Detalles del Enlace"
+
+msgid "Destination URL"
+msgstr "URL de Destino"
+
+msgid "Link Slug"
+msgstr "Slug del Enlace"
+
+msgid "Keywords"
+msgstr "Palabras Clave"
+
+msgid "Comma-separated keywords for auto-linking"
+msgstr "Palabras clave separadas por comas para enlace automático"
+
+msgid "Link Statistics"
+msgstr "Estadísticas del Enlace"
+
+msgid "Total Clicks"
+msgstr "Clics Totales"
+
+msgid "Unique Clicks"
+msgstr "Clics Únicos"
+
+msgid "First Click"
+msgstr "Primer Clic"
+
+msgid "Last Click"
+msgstr "Último Clic"
+
+msgid "Direct"
+msgstr "Directo"
+
+msgid "Unknown"
+msgstr "Desconocido"
+
+msgid "Unknown Link"
+msgstr "Enlace Desconocido"

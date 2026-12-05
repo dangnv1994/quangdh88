@@ -1,0 +1,1 @@
+2026-11-21T11:30:29+00:00 WARNING Test email "customer_processing_order" for order #0 failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"customer_processing_order","status":"failed","recipient":"guest","order":0,"is_test":true}

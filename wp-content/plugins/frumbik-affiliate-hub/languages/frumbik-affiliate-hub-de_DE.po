@@ -1,0 +1,120 @@
+# Translation of Frumbik Affiliate Hub in German
+# (renamed to match text domain)
+msgid ""
+msgstr ""
+"Project-Id-Version: Frumbik Affiliate Hub 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"PO-Revision-Date: 2024-01-01 00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Affiliate Links"
+msgstr "Affiliate Links"
+
+msgid "Affiliate Link"
+msgstr "Affiliate Link"
+
+msgid "Add New"
+msgstr "Neu hinzufügen"
+
+msgid "Add New Link"
+msgstr "Neuen Link hinzufügen"
+
+msgid "Edit Link"
+msgstr "Link bearbeiten"
+
+msgid "New Link"
+msgstr "Neuer Link"
+
+msgid "View Link"
+msgstr "Link ansehen"
+
+msgid "View Links"
+msgstr "Links ansehen"
+
+msgid "Search Links"
+msgstr "Links suchen"
+
+msgid "No links found."
+msgstr "Keine Links gefunden."
+
+msgid "No links found in Trash."
+msgstr "Keine Links im Papierkorb gefunden."
+
+msgid "Affiliate Hub Settings"
+msgstr "Affiliate Hub Einstellungen"
+
+msgid "Affiliate Hub"
+msgstr "Affiliate Hub"
+
+msgid "General Settings"
+msgstr "Allgemeine Einstellungen"
+
+msgid "Enable Click Tracking"
+msgstr "Klick-Tracking aktivieren"
+
+msgid "Track clicks on affiliate links"
+msgstr "Klicks auf Affiliate Links verfolgen"
+
+msgid "Link Prefix"
+msgstr "Link-Präfix"
+
+msgid "Prefix for shortened links (e.g., 'go' for /go/link-name)"
+msgstr "Präfix für verkürzte Links (z.B. 'gehe' für /gehe/link-name)"
+
+msgid "Auto Link Keywords"
+msgstr "Automatische Schlüsselwort-Verlinkung"
+
+msgid "Automatically convert keywords to affiliate links"
+msgstr "Schlüsselwörter automatisch in Affiliate Links umwandeln"
+
+msgid "Hide Affiliate Links from Search Engines"
+msgstr "Affiliate Links vor Suchmaschinen verstecken"
+
+msgid "Add nofollow and noindex to affiliate links"
+msgstr "Nofollow und noindex zu Affiliate Links hinzufügen"
+
+msgid "Link Details"
+msgstr "Link-Details"
+
+msgid "Destination URL"
+msgstr "Ziel-URL"
+
+msgid "Link Slug"
+msgstr "Link-Slug"
+
+msgid "Keywords"
+msgstr "Schlüsselwörter"
+
+msgid "Comma-separated keywords for auto-linking"
+msgstr "Kommagetrennte Schlüsselwörter für automatische Verlinkung"
+
+msgid "Link Statistics"
+msgstr "Link-Statistiken"
+
+msgid "Total Clicks"
+msgstr "Gesamte Klicks"
+
+msgid "Unique Clicks"
+msgstr "Eindeutige Klicks"
+
+msgid "First Click"
+msgstr "Erster Klick"
+
+msgid "Last Click"
+msgstr "Letzter Klick"
+
+msgid "Direct"
+msgstr "Direkt"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Unknown Link"
+msgstr "Unbekannter Link"

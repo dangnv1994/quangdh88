@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//quangdh88.com/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>https://quangdh88.com/post-sitemap.xml</loc>
+		<lastmod>2026-11-24T12:04:57+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://quangdh88.com/page-sitemap.xml</loc>
+		<lastmod>2026-11-24T12:12:40+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://quangdh88.com/category-sitemap.xml</loc>
+		<lastmod>2026-11-24T12:04:57+00:00</lastmod>
+	</sitemap>
+</sitemapindex>

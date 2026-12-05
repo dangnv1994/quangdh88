@@ -1,0 +1,343 @@
+# Copyright (C) 2024 Frumbik Affiliate Hub
+# This file is distributed under the same license as the Frumbik Affiliate Hub plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Frumbik Affiliate Hub 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: includes/Core/Plugin.php:85
+msgid "Affiliate Links"
+msgstr ""
+
+#: includes/Core/Plugin.php:86
+msgid "Affiliate Link"
+msgstr ""
+
+#: includes/Core/Plugin.php:87
+msgid "Add New"
+msgstr ""
+
+#: includes/Core/Plugin.php:88
+msgid "Add New Link"
+msgstr ""
+
+#: includes/Core/Plugin.php:89
+msgid "Edit Link"
+msgstr ""
+
+#: includes/Core/Plugin.php:90
+msgid "New Link"
+msgstr ""
+
+#: includes/Core/Plugin.php:91
+msgid "View Link"
+msgstr ""
+
+#: includes/Core/Plugin.php:92
+msgid "View Links"
+msgstr ""
+
+#: includes/Core/Plugin.php:93
+msgid "Search Links"
+msgstr ""
+
+#: includes/Core/Plugin.php:94
+msgid "No links found."
+msgstr ""
+
+#: includes/Core/Plugin.php:95
+msgid "No links found in Trash."
+msgstr ""
+
+#: includes/Admin/Settings.php:35
+msgid "Affiliate Hub Settings"
+msgstr ""
+
+#: includes/Admin/Settings.php:36
+msgid "Affiliate Hub"
+msgstr ""
+
+#: includes/Admin/Settings.php:45
+msgid "General Settings"
+msgstr ""
+
+#: includes/Admin/Settings.php:54
+msgid "Enable Click Tracking"
+msgstr ""
+
+#: includes/Admin/Settings.php:60
+msgid "Track clicks on affiliate links"
+msgstr ""
+
+#: includes/Admin/Settings.php:66
+msgid "Link Prefix"
+msgstr ""
+
+#: includes/Admin/Settings.php:72
+msgid "Prefix for shortened links (e.g., 'go' for /go/link-name)"
+msgstr ""
+
+#: includes/Admin/Settings.php:78
+msgid "Auto Link Keywords"
+msgstr ""
+
+#: includes/Admin/Settings.php:84
+msgid "Automatically convert keywords to affiliate links"
+msgstr ""
+
+#: includes/Admin/Settings.php:90
+msgid "Hide Affiliate Links from Search Engines"
+msgstr ""
+
+#: includes/Admin/Settings.php:96
+msgid "Add nofollow and noindex to affiliate links"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:35
+msgid "Link Details"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:47
+msgid "Destination URL"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:54
+msgid "Link Slug"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:61
+msgid "Keywords"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:67
+msgid "Comma-separated keywords for auto-linking"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:72
+msgid "Link Statistics"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:83
+msgid "Total Clicks"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:87
+msgid "Unique Clicks"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:91
+msgid "First Click"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php:95
+msgid "Last Click"
+msgstr ""
+
+#: includes/Controllers/LinkController.php:45
+msgid "Invalid link ID"
+msgstr ""
+
+#: includes/Controllers/LinkController.php:55
+msgid "Link not found"
+msgstr ""
+
+#: includes/Controllers/LinkController.php:87
+msgid "Search query is required"
+msgstr ""
+
+#: includes/Controllers/StatsController.php:45
+msgid "Invalid date range"
+msgstr ""
+
+#: includes/Models/AffiliateLink.php:78
+msgid "Please enter a valid URL"
+msgstr ""
+
+#: includes/Models/AffiliateLink.php:83
+msgid "Title is required"
+msgstr ""
+
+#: includes/Modules/LinkShortener.php:65
+msgid "link"
+msgstr ""
+
+#: includes/Modules/LinkShortener.php:65
+msgid "Go to"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Testing..."
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Working!"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Error"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Test Link"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Copied!"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Copy Link"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Are you sure you want to delete the selected links?"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Clicks"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php
+msgid "Link Slug"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php
+msgid "Enter the slug for your affiliate link. Use only lowercase letters, numbers, and hyphens."
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php
+msgid "Example: \"amazon-product\" will create:"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php
+msgid "Generated Cloaked URL"
+msgstr ""
+
+#: includes/Admin/MetaBoxes.php
+msgid "This is your final cloaked URL that will be generated based on the slug above."
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Link Tags"
+msgstr ""
+
+#: includes/Core/Plugin.php  
+msgid "Link Tag"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "All Tags"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Search Tags"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Edit Tag"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Update Tag"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Add New Tag"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "New Tag Name"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Popular Tags"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Separate tags with commas"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Add or remove tags"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "Choose from the most used tags"
+msgstr ""
+
+#: includes/Core/Plugin.php
+msgid "No tags found."
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Tags"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Items per page"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "items"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "IP Address"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Timestamp"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Referer"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Traffic Source"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Operating System"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Browser"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Device Type"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Country"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Loading detailed click statistics..."
+msgstr ""
+
+#: includes/Controllers/StatsController.php
+msgid "Direct"
+msgstr ""
+
+#: includes/Controllers/StatsController.php
+msgid "Unknown"
+msgstr ""
+
+#: includes/Controllers/StatsController.php
+msgid "Unknown Link"
+msgstr ""
+
+#: includes/Core/Admin.php
+msgid "Generate Sample Data"
+msgstr ""

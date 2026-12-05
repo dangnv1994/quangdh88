@@ -1,0 +1,1126 @@
+[2026-12-04 07:35:05] a8b60ffd.526 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 07:35:05] a8b60ffd.542 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 07:35:05] a8b60ffd.557 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 07:35:05] a8b60ffd.696 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 07:35:05] a8b60ffd.738 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 07:35:05] a8b60ffd.777 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 07:35:05] a8b60ffd.579 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 07:35:05] a8b60ffd.962 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 07:35:05] a8b60ffd.989 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 07:35:05] a8b60ffd.995 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 07:35:05] a8b60ffd.028 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.573 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.739 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.778 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 07:45:05] 60667e78.785 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 07:45:05] 60667e78.796 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 07:45:05] 60667e78.805 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 07:45:05] 60667e78.814 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 07:45:05] 60667e78.826 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.852 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.857 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 07:45:05] 60667e78.886 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.051 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.058 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.077 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 07:55:05] 7742b4c1.082 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 07:55:05] 7742b4c1.091 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 07:55:05] 7742b4c1.205 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 07:55:05] 7742b4c1.256 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 07:55:05] 7742b4c1.345 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.371 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.392 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 07:55:05] 7742b4c1.453 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.172 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.178 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.249 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:05:06] 009e1e36.255 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:05:06] 009e1e36.268 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:05:06] 009e1e36.278 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:05:06] 009e1e36.285 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:05:06] 009e1e36.292 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.312 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.317 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:05:06] 009e1e36.337 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:05:07] 009e1e36.611 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 08:05:07] 009e1e36.106 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 08:15:05] 79cc0ed8.653 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:15:05] 79cc0ed8.663 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:15:05] 79cc0ed8.701 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:15:05] 79cc0ed8.474 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:15:05] 79cc0ed8.475 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:15:05] 79cc0ed8.787 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:15:05] 79cc0ed8.814 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:15:05] 79cc0ed8.886 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:15:05] 79cc0ed8.983 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:15:05] 79cc0ed8.991 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:15:05] 79cc0ed8.059 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.718 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.189 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.265 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:25:05] 8e26d0f7.298 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:25:05] 8e26d0f7.313 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:25:05] 8e26d0f7.325 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:25:05] 8e26d0f7.362 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:25:05] 8e26d0f7.371 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.397 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.402 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:25:05] 8e26d0f7.453 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.059 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.071 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.231 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:33:26] 42c281a3.242 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:33:26] 42c281a3.252 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:33:26] 42c281a3.264 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:33:26] 42c281a3.279 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:33:26] 42c281a3.289 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.317 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.326 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:33:26] 42c281a3.375 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.789 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.801 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.823 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:38:29] 5464d57d.881 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:38:29] 5464d57d.891 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:38:29] 5464d57d.899 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:38:29] 5464d57d.908 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:38:29] 5464d57d.916 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.939 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.005 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:38:29] 5464d57d.032 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.328 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.335 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.453 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:45:06] 3f7d6ce0.554 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:45:06] 3f7d6ce0.668 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:45:06] 3f7d6ce0.694 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:45:06] 3f7d6ce0.706 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:45:06] 3f7d6ce0.716 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.744 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.869 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:45:06] 3f7d6ce0.963 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.725 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.733 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.188 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 08:55:05] 6b1cad56.908 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 08:55:05] 6b1cad56.925 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 08:55:05] 6b1cad56.022 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 08:55:05] 6b1cad56.029 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 08:55:05] 6b1cad56.039 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.073 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.208 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 08:55:05] 6b1cad56.124 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.885 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.857 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.948 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:05:05] b0bfc577.965 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:05:05] b0bfc577.984 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:05:05] b0bfc577.025 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:05:05] b0bfc577.045 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:05:05] b0bfc577.918 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.283 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.934 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:05:05] b0bfc577.408 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:05:06] b0bfc577.683 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 09:05:06] b0bfc577.654 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 09:15:05] 6cafb387.612 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:15:05] 6cafb387.619 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:15:05] 6cafb387.703 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:15:05] 6cafb387.709 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:15:05] 6cafb387.736 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:15:05] 6cafb387.976 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:15:05] 6cafb387.896 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:15:05] 6cafb387.921 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:15:05] 6cafb387.946 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:15:05] 6cafb387.951 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:15:05] 6cafb387.998 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.044 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.054 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.159 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:25:06] feef9be3.211 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:25:06] feef9be3.247 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:25:06] feef9be3.259 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:25:06] feef9be3.304 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:25:06] feef9be3.335 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.436 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.536 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:25:06] feef9be3.666 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.166 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.176 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.308 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:30:07] d27b6ca9.432 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:30:07] d27b6ca9.333 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:30:07] d27b6ca9.441 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:30:07] d27b6ca9.535 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:30:07] d27b6ca9.662 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.753 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.476 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:30:07] d27b6ca9.812 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.079 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.809 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.343 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:40:06] 9359d45f.418 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:40:06] 9359d45f.476 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:40:06] 9359d45f.495 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:40:06] 9359d45f.853 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:40:06] 9359d45f.595 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.639 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.731 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:40:06] 9359d45f.813 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.6.7 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.701 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.718 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 09:50:06] 71c91bb2.278 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 09:50:06] 71c91bb2.337 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 09:50:06] 71c91bb2.351 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 09:50:06] 71c91bb2.502 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 09:50:06] 71c91bb2.765 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.767 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.854 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 09:50:06] 71c91bb2.952 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.023 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.034 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.244 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:00:06] 43772113.252 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:00:06] 43772113.264 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:00:06] 43772113.436 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:00:06] 43772113.523 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:00:06] 43772113.573 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.667 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.574 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:00:06] 43772113.801 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:05:05] 41e16d7a.749 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 10:05:05] 41e16d7a.633 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 10:10:05] 591fd9d0.687 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:10:05] 591fd9d0.696 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:10:05] 591fd9d0.858 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:10:05] 591fd9d0.866 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:10:05] 591fd9d0.989 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:10:05] 591fd9d0.039 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:10:05] 591fd9d0.081 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:10:05] 591fd9d0.231 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:10:05] 591fd9d0.277 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:10:05] 591fd9d0.285 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:10:05] 591fd9d0.407 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.167 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.168 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.175 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:20:05] 197a0791.787 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:20:05] 197a0791.937 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:20:05] 197a0791.069 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:20:05] 197a0791.165 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:20:05] 197a0791.189 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.217 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.297 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:20:05] 197a0791.423 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.027 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.038 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.077 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:28:02] fcecea83.094 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:28:02] fcecea83.103 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:28:02] fcecea83.112 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:28:02] fcecea83.123 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:28:02] fcecea83.248 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.275 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.286 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:28:02] fcecea83.316 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.575 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.586 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.647 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:35:05] e3932ff7.674 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:35:05] e3932ff7.708 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:35:05] e3932ff7.719 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:35:05] e3932ff7.731 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:35:05] e3932ff7.875 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.931 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.036 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:35:05] e3932ff7.087 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.423 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.433 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.541 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:40:07] 2c3c28b1.667 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:40:07] 2c3c28b1.681 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:40:07] 2c3c28b1.695 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:40:07] 2c3c28b1.709 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:40:07] 2c3c28b1.188 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.038 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.156 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:40:07] 2c3c28b1.261 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.706 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.718 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.769 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:45:10] d7436c56.778 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:45:10] d7436c56.863 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:45:10] d7436c56.881 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:45:10] d7436c56.914 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:45:10] d7436c56.701 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.715 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.243 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:45:10] d7436c56.327 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.918 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.192 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.212 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 10:54:30] 2a50d1b9.922 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 10:54:30] 2a50d1b9.333 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 10:54:30] 2a50d1b9.342 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 10:54:30] 2a50d1b9.351 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 10:54:30] 2a50d1b9.359 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.383 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.391 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 10:54:30] 2a50d1b9.417 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.638 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.651 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.303 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:00:06] d8323d23.043 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:00:06] d8323d23.061 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:00:06] d8323d23.178 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:00:06] d8323d23.205 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:00:06] d8323d23.354 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.467 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.501 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:00:06] d8323d23.524 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:05:06] 13c25cfe.181 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 11:05:06] 13c25cfe.573 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 11:10:06] d3b4c6bb.792 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:10:06] d3b4c6bb.803 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:10:06] d3b4c6bb.854 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:10:06] d3b4c6bb.926 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:10:06] d3b4c6bb.006 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:10:06] d3b4c6bb.046 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:10:06] d3b4c6bb.059 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:10:06] d3b4c6bb.067 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:10:06] d3b4c6bb.122 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:10:06] d3b4c6bb.246 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:10:06] d3b4c6bb.321 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:20:05] edff719d.983 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:20:05] edff719d.841 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:20:06] edff719d.003 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:20:06] edff719d.058 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:20:06] edff719d.081 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:20:06] edff719d.099 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:20:06] edff719d.125 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:20:06] edff719d.143 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:20:06] edff719d.173 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:20:06] edff719d.178 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:20:06] edff719d.437 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.923 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.936 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.038 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:30:06] 60fe1cbf.144 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:30:06] 60fe1cbf.224 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:30:06] 60fe1cbf.279 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:30:06] 60fe1cbf.395 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:30:06] 60fe1cbf.544 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.864 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.682 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:30:06] 60fe1cbf.708 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:40:05] ad63cdbb.913 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:40:05] ad63cdbb.922 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:40:05] ad63cdbb.986 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:40:05] ad63cdbb.992 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:40:06] ad63cdbb.011 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:40:06] ad63cdbb.027 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:40:06] ad63cdbb.043 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:40:06] ad63cdbb.065 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:40:06] ad63cdbb.012 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:40:06] ad63cdbb.126 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:40:06] ad63cdbb.213 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.941 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.795 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.084 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:50:05] 7cd61eaf.091 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:50:05] 7cd61eaf.101 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:50:05] 7cd61eaf.221 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:50:05] 7cd61eaf.302 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:50:05] 7cd61eaf.375 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.436 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.514 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:50:05] 7cd61eaf.604 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.903 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.914 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.949 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 11:55:06] 8a54ec50.957 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 11:55:06] 8a54ec50.255 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 11:55:06] 8a54ec50.675 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 11:55:06] 8a54ec50.737 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 11:55:06] 8a54ec50.794 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.052 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.119 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 11:55:06] 8a54ec50.245 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.165 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.176 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.335 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:05:05] 68e8f22d.518 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:05:05] 68e8f22d.598 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:05:05] 68e8f22d.883 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:05:05] 68e8f22d.947 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:05:05] 68e8f22d.018 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.618 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.243 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:05:05] 68e8f22d.334 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:05:06] 68e8f22d.267 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 12:05:06] 68e8f22d.642 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 12:10:06] 7d8fb945.338 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:10:06] 7d8fb945.346 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:10:06] 7d8fb945.408 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:10:06] 7d8fb945.438 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:10:06] 7d8fb945.636 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:10:06] 7d8fb945..27 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:10:06] 7d8fb945.719 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:10:06] 7d8fb945.733 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:10:06] 7d8fb945.758 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:10:06] 7d8fb945.878 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:10:06] 7d8fb945.008 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.458 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.473 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.742 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:20:05] 18c0478b.889 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:20:05] 18c0478b.969 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:20:05] 18c0478b.047 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:20:05] 18c0478b.105 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:20:05] 18c0478b.158 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.266 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.331 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:20:05] 18c0478b.944 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.077 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.089 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.117 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:28:52] f2eaa67d.126 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:28:52] f2eaa67d.134 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:28:52] f2eaa67d.145 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:28:52] f2eaa67d.155 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:28:52] f2eaa67d.217 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.238 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.247 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:28:52] f2eaa67d.527 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.764 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.651 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.745 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:35:05] ca1735a8.754 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:35:05] ca1735a8.115 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:35:05] ca1735a8.181 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:35:05] ca1735a8.827 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:35:05] ca1735a8.346 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.841 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.463 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:35:05] ca1735a8.496 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.621 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.222 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.262 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:42:59] f588275f.627 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:42:59] f588275f.279 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:42:59] f588275f.287 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:42:59] f588275f.305 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:42:59] f588275f.314 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.334 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.343 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:42:59] f588275f.366 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.591 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.604 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.631 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:48:20] 75623b99.639 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:48:20] 75623b99.649 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:48:20] 75623b99.659 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:48:20] 75623b99.668 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:48:20] 75623b99.688 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.709 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.717 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:48:20] 75623b99.762 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.332 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.341 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.404 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 12:55:05] e2c9a91d.511 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 12:55:05] e2c9a91d.738 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 12:55:05] e2c9a91d.676 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 12:55:05] e2c9a91d.808 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 12:55:05] e2c9a91d.847 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.694 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.975 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 12:55:05] e2c9a91d.038 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.081 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.093 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.171 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:03:31] a377b61d.181 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:03:31] a377b61d.245 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:03:31] a377b61d.264 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:03:31] a377b61d.321 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:03:31] a377b61d.341 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.387 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.396 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:03:31] a377b61d.422 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:05:06] 5501f5d2.809 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 13:05:06] 5501f5d2.406 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 13:10:05] 42f2845d.096 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:10:05] 42f2845d.108 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:10:05] 42f2845d.416 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:10:05] 42f2845d.476 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:10:05] 42f2845d.704 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:10:05] 42f2845d.821 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:10:05] 42f2845d.901 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:10:05] 42f2845d.997 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:10:05] 42f2845d.063 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:10:05] 42f2845d.174 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:10:05] 42f2845d.277 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.589 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.598 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.761 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:20:05] 7acb3689.868 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:20:05] 7acb3689.939 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:20:05] 7acb3689.964 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:20:05] 7acb3689.006 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:20:05] 7acb3689.057 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.099 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.124 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:20:05] 7acb3689.148 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.262 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.631 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.772 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:30:06] 73e13dda.836 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:30:06] 73e13dda.882 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:30:06] 73e13dda.955 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:30:06] 73e13dda.306 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:30:06] 73e13dda.099 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.207 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.304 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:30:06] 73e13dda.437 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.784 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.795 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.826 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:40:07] c2921741.843 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:40:07] c2921741.924 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:40:07] c2921741.001 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:40:07] c2921741.051 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:40:07] c2921741.196 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.232 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.299 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:40:07] c2921741.394 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.743 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.754 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.795 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 13:50:06] 15083f09.852 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 13:50:06] 15083f09.872 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 13:50:06] 15083f09.192 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 13:50:06] 15083f09.026 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 13:50:06] 15083f09.205 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.081 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.114 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 13:50:06] 15083f09.217 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.136 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.368 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.145 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:00:06] 8a1e3b9d.491 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:00:06] 8a1e3b9d.503 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:00:06] 8a1e3b9d.566 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:00:06] 8a1e3b9d.592 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:00:06] 8a1e3b9d.632 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.168 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.755 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:00:06] 8a1e3b9d.867 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:05:05] 839b5a12.555 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 14:05:05] 839b5a12.212 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 14:10:06] 02bd67e0.936 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:10:06] 02bd67e0.945 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:10:06] 02bd67e0.083 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:10:06] 02bd67e0..74 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:10:06] 02bd67e0.564 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:10:06] 02bd67e0.588 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:10:06] 02bd67e0.769 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:10:06] 02bd67e0.821 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:10:06] 02bd67e0.858 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:10:07] 02bd67e0.045 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:10:07] 02bd67e0.116 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.288 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.298 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.384 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:20:05] 340c585b.452 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:20:05] 340c585b.597 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:20:05] 340c585b.565 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:20:05] 340c585b.805 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:20:05] 340c585b.839 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.969 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.605 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:20:05] 340c585b.608 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.984 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.996 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.202 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:25:10] af47b023.233 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:25:10] af47b023.252 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:25:10] af47b023.311 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:25:10] af47b023.339 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:25:10] af47b023.354 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.381 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.392 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:25:10] af47b023.486 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:35:04] 2704fea9.433 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:35:04] 2704fea9.445 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:35:04] 2704fea9.616 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:35:04] 2704fea9.963 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:35:04] 2704fea9.686 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:35:04] 2704fea9.728 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:35:04] 2704fea9.981 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:35:04] 2704fea9.849 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:35:04] 2704fea9.921 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:35:04] 2704fea9.991 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:35:05] 2704fea9.076 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.394 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.405 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.449 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:40:06] fb128aeb.525 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:40:06] fb128aeb.559 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:40:06] fb128aeb.701 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:40:06] fb128aeb.873 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:40:06] fb128aeb.967 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.058 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.141 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:40:06] fb128aeb.184 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.198 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.211 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.448 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:47:24] 733a3dbc.459 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:47:24] 733a3dbc.471 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:47:24] 733a3dbc.484 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:47:24] 733a3dbc.536 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:47:24] 733a3dbc.549 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.575 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.585 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:47:24] 733a3dbc.614 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.763 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.771 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.909 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 14:55:05] a64ebe36.059 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 14:55:05] a64ebe36.115 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 14:55:05] a64ebe36.213 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 14:55:05] a64ebe36.325 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 14:55:05] a64ebe36.436 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.549 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.694 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 14:55:05] a64ebe36.743 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.684 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.695 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.789 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:00:06] b463bcee.877 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:00:06] b463bcee.954 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:00:06] b463bcee.044 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:00:06] b463bcee.127 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:00:06] b463bcee.257 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.302 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.333 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:00:06] b463bcee.416 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.046 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.059 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.205 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:05:08] 0eac0d5f.315 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:05:08] 0eac0d5f.358 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:05:08] 0eac0d5f.476 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:05:08] 0eac0d5f.526 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:05:08] 0eac0d5f.675 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.774 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.851 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:05:08] 0eac0d5f.951 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:05:09] 0eac0d5f.339 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 15:05:09] 0eac0d5f.288 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 15:15:05] dbf0e470.016 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:15:05] dbf0e470.028 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:15:05] dbf0e470.083 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:15:05] dbf0e470.191 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:15:05] dbf0e470.269 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:15:05] dbf0e470.351 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:15:05] dbf0e470.425 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:15:05] dbf0e470.549 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:15:05] dbf0e470.768 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:15:05] dbf0e470.705 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:15:05] dbf0e470.749 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.026 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.036 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.057 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:20:07] 8dce96ba.065 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:20:07] 8dce96ba.076 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:20:07] 8dce96ba.088 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:20:07] 8dce96ba.186 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:20:07] 8dce96ba.264 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.417 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.496 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:20:07] 8dce96ba.522 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:25:09] f7362426.717 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:25:09] f7362426.732 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:25:09] f7362426.883 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:25:09] f7362426.965 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:25:10] f7362426.007 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:25:10] f7362426.077 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:25:10] f7362426.116 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:25:10] f7362426.027 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:25:10] f7362426.327 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:25:10] f7362426.384 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:25:10] f7362426.527 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.746 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.759 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.877 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:33:04] df1ed875.291 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:33:04] df1ed875.954 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:33:04] df1ed875.004 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:33:04] df1ed875.036 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:33:04] df1ed875.307 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.168 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.179 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:33:04] df1ed875.326 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.597 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.606 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.272 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:40:06] 34334d92.762 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:40:06] 34334d92.782 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:40:06] 34334d92.108 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:40:06] 34334d92.148 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:40:06] 34334d92.245 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.319 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.358 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:40:06] 34334d92.483 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:50:05] c1bd8166.527 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:50:05] c1bd8166.538 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:50:05] c1bd8166.642 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:50:05] c1bd8166.873 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:50:05] c1bd8166.955 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:50:06] c1bd8166.026 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:50:06] c1bd8166.105 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:50:06] c1bd8166.169 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:50:06] c1bd8166.201 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:50:06] c1bd8166.351 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:50:06] c1bd8166.443 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.843 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.856 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.196 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 15:55:07] 02ad9360.973 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 15:55:07] 02ad9360.009 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 15:55:07] 02ad9360.186 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 15:55:07] 02ad9360.212 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 15:55:07] 02ad9360.387 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.446 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.458 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 15:55:07] 02ad9360.489 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.614 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.149 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.223 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:05:06] 952b4303.347 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:05:06] 952b4303.434 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:05:06] 952b4303.447 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:05:06] 952b4303.458 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:05:06] 952b4303.477 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.531 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.575 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:05:06] 952b4303.664 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:05:07] 952b4303.509 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 16:05:07] 952b4303.936 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 16:10:07] d8cc26a7.476 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:10:07] d8cc26a7.485 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:10:07] d8cc26a7.626 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:10:07] d8cc26a7.173 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:10:07] d8cc26a7.994 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:10:07] d8cc26a7.208 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:10:07] d8cc26a7.199 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:10:07] d8cc26a7.258 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:10:07] d8cc26a7.289 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:10:07] d8cc26a7.475 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:10:07] d8cc26a7.513 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.193 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.021 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.233 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:17:40] 5f67b4a3.243 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:17:40] 5f67b4a3.254 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:17:40] 5f67b4a3.274 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:17:40] 5f67b4a3.286 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:17:40] 5f67b4a3.294 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.383 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.046 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:17:40] 5f67b4a3.049 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.072 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.084 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.106 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:25:05] e7abd87c.112 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:25:05] e7abd87c.127 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:25:05] e7abd87c.314 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:25:05] e7abd87c.154 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:25:05] e7abd87c.229 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.256 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.348 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:25:05] e7abd87c.383 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.853 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.864 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.102 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:30:06] 3a43c005.126 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:30:06] 3a43c005.264 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:30:06] 3a43c005.331 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:30:06] 3a43c005.478 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:30:06] 3a43c005.664 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.761 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.892 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:30:06] 3a43c005.963 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.788 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.798 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.831 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:40:06] 7895447c.927 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:40:06] 7895447c.968 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:40:06] 7895447c.991 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:40:06] 7895447c.011 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:40:06] 7895447c.067 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.102 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.111 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:40:06] 7895447c.268 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.813 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.825 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.862 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:50:05] c297646a.929 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:50:05] c297646a.012 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:50:05] c297646a.126 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:50:05] c297646a.207 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:50:05] c297646a.247 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.465 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.533 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:50:05] c297646a.587 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.264 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.278 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.322 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 16:55:10] ce2f7453.401 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 16:55:10] ce2f7453.247 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 16:55:10] ce2f7453.547 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 16:55:10] ce2f7453.619 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 16:55:10] ce2f7453.665 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.271 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.781 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 16:55:10] ce2f7453.968 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.735 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.363 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.428 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:02:20] f3d8f794.439 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:02:20] f3d8f794.487 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:02:20] f3d8f794.528 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:02:20] f3d8f794.558 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:02:20] f3d8f794.652 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.743 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.761 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:02:20] f3d8f794.779 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:05:06] 08e5aec0.196 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 17:05:06] 08e5aec0.255 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 17:10:05] 427f32d7.884 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:10:05] 427f32d7.895 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:10:05] 427f32d7.934 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:10:05] 427f32d7.142 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:10:05] 427f32d7.239 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:10:05] 427f32d7.321 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:10:05] 427f32d7.407 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:10:05] 427f32d7.431 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:10:05] 427f32d7.559 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:10:05] 427f32d7.594 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:10:05] 427f32d7.751 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.748 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.758 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.925 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:15:06] cb36e150.998 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:15:06] cb36e150.077 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:15:06] cb36e150.198 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:15:06] cb36e150.257 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:15:06] cb36e150.324 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.448 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.519 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:15:06] cb36e150.258 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.931 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.941 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.065 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:25:05] fa7c6965.091 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:25:05] fa7c6965.109 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:25:05] fa7c6965.207 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:25:05] fa7c6965.299 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:25:05] fa7c6965.419 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.509 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.628 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:25:05] fa7c6965.771 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.286 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.874 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.908 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:30:11] adaae795.935 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:30:11] adaae795.004 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:30:11] adaae795.057 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:30:11] adaae795.084 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:30:11] adaae795.096 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.123 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.132 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:30:11] adaae795.204 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.135 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.149 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.172 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:36:40] 26d881ba.182 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:36:40] 26d881ba.192 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:36:40] 26d881ba.204 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:36:40] 26d881ba.215 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:36:40] 26d881ba.228 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.286 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.295 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:36:40] 26d881ba.322 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.964 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.977 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.058 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:44:09] 7e110047.069 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:44:09] 7e110047.193 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:44:09] 7e110047.226 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:44:09] 7e110047.242 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:44:09] 7e110047.256 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.286 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.298 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:44:09] 7e110047.337 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.151 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.164 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.198 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 17:50:06] f3b59978.208 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 17:50:06] f3b59978.289 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 17:50:06] f3b59978.351 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 17:50:06] f3b59978.435 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 17:50:06] f3b59978.453 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.484 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.951 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 17:50:06] f3b59978.571 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.898 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.912 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.159 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:00:05] c5038ab6.182 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:00:05] c5038ab6.207 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:00:05] c5038ab6.225 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:00:05] c5038ab6.317 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:00:05] c5038ab6.471 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.583 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.597 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:00:05] c5038ab6.646 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:05:08] df729bde.449 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 18:05:08] df729bde.469 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 18:10:05] 55a14c88.485 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:10:05] 55a14c88.496 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:10:05] 55a14c88.571 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:10:05] 55a14c88.636 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:10:05] 55a14c88.722 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:10:05] 55a14c88.759 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:10:05] 55a14c88.776 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:10:05] 55a14c88..78 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:10:05] 55a14c88.846 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:10:05] 55a14c88.854 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:10:05] 55a14c88.881 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:16:53] 52738451.638 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:16:53] 52738451.651 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:16:53] 52738451.838 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:16:53] 52738451.849 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:16:53] 52738451.876 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:16:53] 52738451.989 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:16:54] 52738451.002 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:16:54] 52738451.017 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:16:54] 52738451.069 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:16:54] 52738451.113 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:16:54] 52738451.171 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.908 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.919 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.066 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:25:05] 8c5a117b.124 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:25:05] 8c5a117b.141 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:25:05] 8c5a117b.659 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:25:05] 8c5a117b.984 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:25:05] 8c5a117b.016 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.063 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.237 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:25:05] 8c5a117b.486 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.021 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.034 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.254 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:30:06] f9956e3d.454 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:30:06] f9956e3d.515 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:30:06] f9956e3d.637 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:30:06] f9956e3d.759 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:30:06] f9956e3d.834 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.936 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.947 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:30:06] f9956e3d.981 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.581 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.598 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.626 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:35:10] 8e071c99.679 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:35:10] 8e071c99.695 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:35:10] 8e071c99.711 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:35:10] 8e071c99.805 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:35:10] 8e071c99.842 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.872 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.916 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:35:10] 8e071c99.959 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.063 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.081 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.186 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:40:24] c7820b34.227 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:40:24] c7820b34.266 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:40:24] c7820b34.282 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:40:24] c7820b34..23 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:40:24] c7820b34.319 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.397 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.441 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:40:24] c7820b34.475 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.037 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.805 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.161 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 18:50:06] 02a87bd6.175 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 18:50:06] 02a87bd6.192 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 18:50:06] 02a87bd6.207 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 18:50:06] 02a87bd6.297 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 18:50:06] 02a87bd6.349 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.502 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.609 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 18:50:06] 02a87bd6.874 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.472 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.483 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.367 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:00:06] 925a5f9a.704 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:00:06] 925a5f9a.372 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:00:06] 925a5f9a.732 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:00:06] 925a5f9a.745 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:00:06] 925a5f9a.759 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.803 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.809 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:00:06] 925a5f9a.833 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:05:06] 9a143fb0.379 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 19:05:06] 9a143fb0.758 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 19:10:05] d4e6e229.834 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:10:05] d4e6e229.847 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:10:05] d4e6e229.881 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:10:05] d4e6e229.917 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:10:05] d4e6e229.998 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:10:05] d4e6e229.155 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:10:05] d4e6e229.236 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:10:05] d4e6e229.315 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:10:05] d4e6e229.349 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:10:05] d4e6e229.836 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:10:05] d4e6e229.407 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.076 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.089 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.118 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:20:05] 8b982a16.128 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:20:05] 8b982a16.148 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:20:05] 8b982a16.166 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:20:05] 8b982a16.191 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:20:05] 8b982a16.233 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.301 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.311 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:20:05] 8b982a16.347 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:30:05] b7ea4c11.578 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:30:05] b7ea4c11.959 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:30:05] b7ea4c11.756 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:30:05] b7ea4c11.983 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:30:06] b7ea4c11.044 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:30:06] b7ea4c11.095 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:30:06] b7ea4c11.112 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:30:06] b7ea4c11.209 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:30:06] b7ea4c11.257 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:30:06] b7ea4c11.355 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:30:06] b7ea4c11.448 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.946 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.958 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.987 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:40:06] cb2a51ce.013 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:40:06] cb2a51ce.034 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:40:06] cb2a51ce.049 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:40:06] cb2a51ce.064 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:40:06] cb2a51ce.079 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.104 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.171 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:40:06] cb2a51ce.289 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351.888 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351.899 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351.801 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 19:50:05] 459c5351.802 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 19:50:05] 459c5351.052 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 19:50:05] 459c5351.085 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 19:50:05] 459c5351.214 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 19:50:05] 459c5351.332 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351..84 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351.458 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 19:50:05] 459c5351.548 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.639 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.649 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.879 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:00:06] 00e812aa.891 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:00:06] 00e812aa.911 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:00:06] 00e812aa.941 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:00:06] 00e812aa.964 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:00:06] 00e812aa.507 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.202 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.521 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:00:06] 00e812aa.238 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:05:05] 1ff5666b.858 DEBUG: Health check started (in class-wp-hook.php:353) [development]
+[2026-12-04 20:05:05] 1ff5666b.367 WARNING: Health check failed (in class-wp-hook.php:353) [development] {"status":"warning","failed_checks":["system.memory_usage","configuration.migration","performance.caching"]}
+[2026-12-04 20:10:06] 0b32e39e.496 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:10:06] 0b32e39e.507 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:10:06] 0b32e39e.527 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:10:06] 0b32e39e.544 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:10:06] 0b32e39e.555 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:10:06] 0b32e39e.632 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:10:06] 0b32e39e.669 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:10:06] 0b32e39e.682 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:10:06] 0b32e39e.726 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:10:06] 0b32e39e.734 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:10:06] 0b32e39e.758 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.383 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.399 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.435 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:17:18] 47942788.446 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:17:18] 47942788.461 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:17:18] 47942788.479 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:17:18] 47942788.524 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:17:18] 47942788.544 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.576 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.588 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:17:18] 47942788.619 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.159 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.174 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.199 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:23:55] 572fad3a.211 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:23:55] 572fad3a.224 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:23:55] 572fad3a.424 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:23:55] 572fad3a.264 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:23:55] 572fad3a.428 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.321 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.337 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:23:55] 572fad3a.372 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.801 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.811 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.838 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:30:05] 3a76dd4a.847 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:30:05] 3a76dd4a.886 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:30:05] 3a76dd4a.874 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:30:05] 3a76dd4a.887 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:30:05] 3a76dd4a..89 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.936 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.896 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:30:05] 3a76dd4a.987 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.037 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.054 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.155 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:36:05] 0baeb5f8.206 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:36:05] 0baeb5f8.434 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:36:05] 0baeb5f8.429 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:36:05] 0baeb5f8.462 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:36:05] 0baeb5f8.659 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.747 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.843 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:36:05] 0baeb5f8.946 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.128 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.414 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.251 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:45:05] 6303c8e1.261 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:45:05] 6303c8e1.274 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:45:05] 6303c8e1.296 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:45:05] 6303c8e1.431 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:45:05] 6303c8e1.328 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.469 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.534 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:45:05] 6303c8e1.699 INFO: Cache warming system initialized (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.771 INFO: Initializing enterprise components (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.785 INFO: Enterprise Logger initialized (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.835 DEBUG: Custom validation rule registered (in ValidationEngine.php:450) [development] {"name":"click_id"}
+[2026-12-04 20:53:26] bb8c3737.906 DEBUG: Custom validation rule registered (in ValidationEngine.php:463) [development] {"name":"user_agent"}
+[2026-12-04 20:53:26] bb8c3737.945 DEBUG: Custom validation rule registered (in ValidationEngine.php:481) [development] {"name":"ip_address"}
+[2026-12-04 20:53:26] bb8c3737.959 DEBUG: Custom type validator registered (in ValidationEngine.php:504) [development] {"type":"post_id"}
+[2026-12-04 20:53:26] bb8c3737.003 DEBUG: Custom type validator registered (in ValidationEngine.php:519) [development] {"type":"json"}
+[2026-12-04 20:53:26] bb8c3737.052 INFO: ValidationEngine initialized (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.079 INFO: HealthChecker initialized (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.099 INFO: Enterprise core components initialized successfully (in Plugin.php:263) [development]
+[2026-12-04 20:53:26] bb8c3737.129 INFO: Cache warming system initialized (in Plugin.php:263) [development]
