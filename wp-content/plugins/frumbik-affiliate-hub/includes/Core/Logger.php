@@ -82,11 +82,6 @@ class Logger {
         // Always add error_log handler
         self::add_handler('error_log', [__CLASS__, 'handle_error_log']);
         
-        // Add file handler in development
-        if ($environment === 'development') {
-            self::add_handler('file', [__CLASS__, 'handle_file']);
-        }
-        
         // Add admin notices in development/staging
         if (in_array($environment, ['development', 'staging'], true)) {
             self::add_handler('admin_notice', [__CLASS__, 'handle_admin_notice']);

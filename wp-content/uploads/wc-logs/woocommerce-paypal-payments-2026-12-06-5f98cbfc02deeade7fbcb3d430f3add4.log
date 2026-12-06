@@ -1,0 +1,15 @@
+2026-12-06T03:56:21+00:00 DEBUG #8613 - [New Request] POST /quangdh88/wp-admin/plugins.php @ 03:56:07.105
+2026-12-06T03:56:21+00:00 DEBUG #8613 - Webhook lock acquired for 'unregister'.
+2026-12-06T03:56:21+00:00 DEBUG #8613 - Webhook operation 'unregister' started.
+2026-12-06T03:56:22+00:00 DEBUG #8613 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-12-06T03:56:23+00:00 ERROR #8613 - Failed to delete webhooks: [Error] Not Found
+2026-12-06T03:56:23+00:00 INFO #8613 - Webhooks deleted.
+2026-12-06T03:56:23+00:00 DEBUG #8613 - Webhook lock released for 'unregister'.
