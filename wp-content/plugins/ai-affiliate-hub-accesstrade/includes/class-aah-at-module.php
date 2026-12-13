@@ -25,6 +25,7 @@ class AAH_AT_Module {
         add_action('admin_post_aah_at_sync_products', array($this, 'handle_sync_products'));
         add_action('admin_post_aah_at_import_csv', array($this, 'handle_import_csv'));
         add_action('admin_post_aah_at_create_reviews', array($this, 'handle_create_reviews'));
+        add_action('admin_post_aah_at_add_woo_products', array($this, 'handle_add_woo_products'));
         add_action('aah_at_scheduled_sync', array($this, 'scheduled_sync'));
         add_filter('cron_schedules', array($this, 'cron_schedules'));
     }
@@ -184,15 +185,94 @@ class AAH_AT_Module {
         submit_button('Import CSV Datafeed','secondary','submit',false); echo '</form>';
         echo '<h2>5. Tạo bài review</h2><p>Tạo bài viết WordPress trạng thái Pending Review cho sản phẩm chưa có bài review. Nội dung sử dụng dữ liệu feed, không giả định đã trải nghiệm sản phẩm.</p>';
         $this->action_form('aah_at_create_reviews', 'Tạo review chờ duyệt');
-        echo '<h2>6. Sản phẩm gần đây</h2>';
-        $rows = $wpdb->get_results("SELECT id,product_name,merchant,original_price,discount_price,review_status,review_post_id FROM {$this->products} ORDER BY updated_at DESC LIMIT 20");
-        echo '<table class="widefat striped"><thead><tr><th>Sản phẩm</th><th>Merchant</th><th>Giá</th><th>Giá KM</th><th>Review</th></tr></thead><tbody>';
-        if ($rows) foreach ($rows as $r) {
-            $review = esc_html($r->review_status);
-            if ($r->review_post_id) { $review .= ' – <a href="'.esc_url(get_edit_post_link((int)$r->review_post_id)).'">Mở bài viết</a>'; }
-            echo '<tr><td>'.esc_html(wp_trim_words($r->product_name,16)).'</td><td>'.esc_html($r->merchant).'</td><td>'.esc_html($this->money($r->original_price)).'</td><td>'.esc_html($this->money($r->discount_price)).'</td><td>'.$review.'</td></tr>';
-        } else { echo '<tr><td colspan="5">Chưa có sản phẩm.</td></tr>'; }
+        echo '<h2>6. Lọc sản phẩm và thêm vào WooCommerce</h2>';
+        if (!class_exists('WC_Product_External')) {
+            echo '<div class="notice notice-warning inline"><p>WooCommerce chưa được kích hoạt hoặc chưa tải class sản phẩm affiliate.</p></div>';
+        }
+        $filters = $this->product_filter_values();
+        $product_list = $this->query_filtered_products($filters);
+        $merchants = $wpdb->get_col("SELECT DISTINCT merchant FROM {$this->products} WHERE merchant<>'' ORDER BY merchant");
+        $categories = $wpdb->get_col("SELECT DISTINCT category_name FROM {$this->products} WHERE category_name<>'' ORDER BY category_name");
+        $woo_map = $this->get_woo_product_map();
+
+        echo '<form method="get" action="'.esc_url(admin_url('admin.php')).'">';
+        echo '<input type="hidden" name="page" value="aah-accesstrade">';
+        echo '<table class="form-table"><tbody>';
+        echo '<tr><th><label for="aah-product-keyword">Từ khóa</label></th><td><input id="aah-product-keyword" name="product_keyword" value="'.esc_attr($filters['keyword']).'" class="regular-text" placeholder="Tên, mô tả hoặc SKU"></td></tr>';
+        echo '<tr><th><label for="aah-product-merchant">Merchant</label></th><td><select id="aah-product-merchant" name="product_merchant"><option value="">Tất cả merchant</option>';
+        foreach ($merchants as $merchant) {
+            echo '<option value="'.esc_attr($merchant).'" '.selected($filters['merchant'],$merchant,false).'>'.esc_html($merchant).'</option>';
+        }
+        echo '</select></td></tr>';
+        echo '<tr><th><label for="aah-product-category">Danh mục</label></th><td><select id="aah-product-category" name="product_category"><option value="">Tất cả danh mục</option>';
+        foreach ($categories as $category) {
+            echo '<option value="'.esc_attr($category).'" '.selected($filters['category'],$category,false).'>'.esc_html($category).'</option>';
+        }
+        echo '</select></td></tr>';
+        echo '<tr><th>Khoảng giá</th><td><input type="number" min="0" step="1000" name="product_min_price" value="'.esc_attr($filters['min_price']).'" placeholder="Giá tối thiểu"> – <input type="number" min="0" step="1000" name="product_max_price" value="'.esc_attr($filters['max_price']).'" placeholder="Giá tối đa"></td></tr>';
+        echo '<tr><th><label for="aah-woo-status">Trạng thái WooCommerce</label></th><td><select id="aah-woo-status" name="product_woo_status">';
+        foreach (array('all'=>'Tất cả','not_added'=>'Chưa thêm WooCommerce','added'=>'Đã thêm WooCommerce') as $value=>$label) {
+            echo '<option value="'.esc_attr($value).'" '.selected($filters['woo_status'],$value,false).'>'.esc_html($label).'</option>';
+        }
+        echo '</select></td></tr>';
+        echo '<tr><th><label for="aah-product-per-page">Số dòng/trang</label></th><td><select id="aah-product-per-page" name="product_per_page">';
+        foreach (array(20,50,100) as $per_page) {
+            echo '<option value="'.(int)$per_page.'" '.selected($filters['per_page'],$per_page,false).'>'.(int)$per_page.'</option>';
+        }
+        echo '</select></td></tr>';
         echo '</tbody></table>';
+        submit_button('Lọc sản phẩm','secondary','submit',false);
+        echo '</form>';
+
+        echo '<form method="post" action="'.esc_url(admin_url('admin-post.php')).'">';
+        wp_nonce_field('aah_at_add_woo_products');
+        echo '<input type="hidden" name="action" value="aah_at_add_woo_products">';
+        echo '<p><label for="aah-woo-product-status">Trạng thái sản phẩm tạo mới:</label> <select id="aah-woo-product-status" name="woo_product_status"><option value="draft">Draft - không hiển thị</option><option value="publish">Publish - hiển thị ngay</option></select> ';
+        submit_button('Thêm sản phẩm đã chọn vào WooCommerce','primary','submit',false);
+        echo '</p>';
+        echo '<table class="widefat striped"><thead><tr><th><input type="checkbox" id="aah-select-all-products"></th><th>Sản phẩm</th><th>Merchant / Danh mục</th><th>Giá gốc</th><th>Giá KM</th><th>WooCommerce</th><th>Review</th></tr></thead><tbody>';
+        if ($product_list['rows']) {
+            foreach ($product_list['rows'] as $r) {
+                $woo_id = isset($woo_map[$r->external_product_id]) ? (int)$woo_map[$r->external_product_id] : 0;
+                $woo = $woo_id ? '<a href="'.esc_url(get_edit_post_link($woo_id)).'">Đã thêm – mở sản phẩm</a>' : 'Chưa thêm';
+                $review = esc_html($r->review_status);
+                if ($r->review_post_id) { $review .= ' – <a href="'.esc_url(get_edit_post_link((int)$r->review_post_id)).'">Mở bài viết</a>'; }
+                echo '<tr><td>';
+                if (!$woo_id) { echo '<input type="checkbox" name="product_ids[]" value="'.(int)$r->id.'">'; }
+                echo '</td><td>'.esc_html(wp_trim_words($r->product_name,16)).'<br><small>'.esc_html($r->sku).'</small></td>';
+                echo '<td>'.esc_html($r->merchant).'<br><small>'.esc_html($r->category_name).'</small></td>';
+                echo '<td>'.esc_html($this->money($r->original_price)).'</td><td>'.esc_html($this->money($r->discount_price)).'</td>';
+                echo '<td>'.$woo.'</td><td>'.$review.'</td></tr>';
+            }
+        } else {
+            echo '<tr><td colspan="7">Không có sản phẩm phù hợp bộ lọc.</td></tr>';
+        }
+        echo '</tbody></table>';
+        echo '</form>';
+        echo '<script>document.getElementById("aah-select-all-products").addEventListener("change",function(){document.querySelectorAll(\'input[name="product_ids[]"]\').forEach(function(c){c.checked=this.checked;}.bind(this));});</script>';
+        if ($product_list['total_pages'] > 1) {
+            echo '<div class="tablenav"><div class="tablenav-pages">';
+            for ($i=1;$i<=$product_list['total_pages'];$i++) {
+                $args = array(
+                    'page'=>'aah-accesstrade',
+                    'product_keyword'=>$filters['keyword'],
+                    'product_merchant'=>$filters['merchant'],
+                    'product_category'=>$filters['category'],
+                    'product_min_price'=>$filters['min_price'],
+                    'product_max_price'=>$filters['max_price'],
+                    'product_woo_status'=>$filters['woo_status'],
+                    'product_per_page'=>$filters['per_page'],
+                    'product_page'=>$i
+                );
+                $url = add_query_arg($args, admin_url('admin.php'));
+                if ($i === $product_list['current_page']) {
+                    echo '<strong>'.(int)$i.'</strong> ';
+                } else {
+                    echo '<a href="'.esc_url($url).'">'.(int)$i.'</a> ';
+                }
+            }
+            echo '</div></div>';
+        }
 
         echo '<h2>7. Nhật ký đồng bộ gần đây</h2>';
         $logs = $wpdb->get_results("SELECT * FROM {$this->logs} ORDER BY id DESC LIMIT 10");
@@ -200,6 +280,202 @@ class AAH_AT_Module {
         if ($logs) foreach ($logs as $l) echo '<tr><td>'.esc_html($l->created_at).'</td><td>'.esc_html($l->job_type).'</td><td>'.esc_html($l->status).'</td><td>'.(int)$l->items_success.'</td><td>'.(int)$l->items_failed.'</td><td>'.esc_html($l->message).'</td></tr>';
         else echo '<tr><td colspan="6">Chưa có log.</td></tr>';
         echo '</tbody></table></div>';
+    }
+
+    private function product_filter_values() {
+        $per_page = isset($_GET['product_per_page']) ? (int)$_GET['product_per_page'] : 20;
+        if (!in_array($per_page, array(20,50,100), true)) { $per_page = 20; }
+        $woo_status = isset($_GET['product_woo_status']) ? sanitize_text_field(wp_unslash($_GET['product_woo_status'])) : 'all';
+        if (!in_array($woo_status, array('all','not_added','added'), true)) { $woo_status = 'all'; }
+        $min_price = isset($_GET['product_min_price']) ? sanitize_text_field(wp_unslash($_GET['product_min_price'])) : '';
+        $max_price = isset($_GET['product_max_price']) ? sanitize_text_field(wp_unslash($_GET['product_max_price'])) : '';
+        if ($min_price !== '' && !is_numeric($min_price)) { $min_price = ''; }
+        if ($max_price !== '' && !is_numeric($max_price)) { $max_price = ''; }
+        return array(
+            'keyword'=>isset($_GET['product_keyword']) ? sanitize_text_field(wp_unslash($_GET['product_keyword'])) : '',
+            'merchant'=>isset($_GET['product_merchant']) ? sanitize_text_field(wp_unslash($_GET['product_merchant'])) : '',
+            'category'=>isset($_GET['product_category']) ? sanitize_text_field(wp_unslash($_GET['product_category'])) : '',
+            'min_price'=>$min_price,
+            'max_price'=>$max_price,
+            'woo_status'=>$woo_status,
+            'per_page'=>$per_page,
+            'current_page'=>isset($_GET['product_page']) ? max(1,(int)$_GET['product_page']) : 1
+        );
+    }
+
+    private function query_filtered_products($filters) {
+        global $wpdb;
+        $where = array('1=1');
+        $args = array();
+        if ($filters['keyword'] !== '') {
+            $like = '%' . $wpdb->esc_like($filters['keyword']) . '%';
+            $where[] = '(ap.product_name LIKE %s OR ap.product_description LIKE %s OR ap.sku LIKE %s)';
+            $args[] = $like; $args[] = $like; $args[] = $like;
+        }
+        if ($filters['merchant'] !== '') {
+            $where[] = 'ap.merchant=%s';
+            $args[] = $filters['merchant'];
+        }
+        if ($filters['category'] !== '') {
+            $where[] = 'ap.category_name=%s';
+            $args[] = $filters['category'];
+        }
+        if ($filters['min_price'] !== '') {
+            $where[] = 'COALESCE(ap.discount_price, ap.original_price)>=%f';
+            $args[] = (float)$filters['min_price'];
+        }
+        if ($filters['max_price'] !== '') {
+            $where[] = 'COALESCE(ap.discount_price, ap.original_price)<=%f';
+            $args[] = (float)$filters['max_price'];
+        }
+        $woo_exists = "EXISTS (SELECT 1 FROM {$wpdb->postmeta} pm INNER JOIN {$wpdb->posts} wp ON wp.ID=pm.post_id WHERE pm.meta_key='_aah_at_external_product_id' AND pm.meta_value=ap.external_product_id AND wp.post_type='product' AND wp.post_status<> 'trash')";
+        if ($filters['woo_status'] === 'added') {
+            $where[] = $woo_exists;
+        } elseif ($filters['woo_status'] === 'not_added') {
+            $where[] = 'NOT ' . $woo_exists;
+        }
+        $where_sql = implode(' AND ', $where);
+        $count_sql = "SELECT COUNT(*) FROM {$this->products} ap WHERE {$where_sql}";
+        $total = (int)$wpdb->get_var($wpdb->prepare($count_sql, $args));
+        $total_pages = (int)ceil($total / $filters['per_page']);
+        $current_page = $total_pages ? min($filters['current_page'], $total_pages) : 1;
+        $offset = ($current_page - 1) * $filters['per_page'];
+        $row_sql = "SELECT ap.* FROM {$this->products} ap WHERE {$where_sql} ORDER BY ap.updated_at DESC LIMIT %d OFFSET %d";
+        $row_args = array_merge($args, array($filters['per_page'], $offset));
+        $rows = $wpdb->get_results($wpdb->prepare($row_sql, $row_args));
+        return array('rows'=>$rows ?: array(), 'total'=>$total, 'total_pages'=>$total_pages, 'current_page'=>$current_page);
+    }
+
+    private function get_woo_product_map() {
+        global $wpdb;
+        $rows = $wpdb->get_results(
+            "SELECT pm.meta_value AS external_id, MIN(wp.ID) AS woo_id
+             FROM {$wpdb->postmeta} pm
+             INNER JOIN {$wpdb->posts} wp ON wp.ID=pm.post_id
+             WHERE pm.meta_key='_aah_at_external_product_id'
+               AND wp.post_type='product'
+               AND wp.post_status<> 'trash'
+             GROUP BY pm.meta_value"
+        );
+        $map = array();
+        foreach ($rows as $row) { $map[(string)$row->external_id] = (int)$row->woo_id; }
+        return $map;
+    }
+
+    public function handle_add_woo_products() {
+        $this->authorize_action('aah_at_add_woo_products');
+        if (!class_exists('WC_Product_External')) {
+            $this->redirect_notice('WooCommerce chưa được kích hoạt hoặc không hỗ trợ sản phẩm affiliate.');
+        }
+        $ids = isset($_POST['product_ids']) && is_array($_POST['product_ids']) ? array_map('absint', wp_unslash($_POST['product_ids'])) : array();
+        $ids = array_values(array_filter(array_unique($ids)));
+        if (!$ids) { $this->redirect_notice('Chưa chọn sản phẩm để thêm vào WooCommerce.'); }
+        $status = isset($_POST['woo_product_status']) && $_POST['woo_product_status'] === 'publish' ? 'publish' : 'draft';
+        global $wpdb;
+        $created = 0; $skipped = 0; $failed = 0;
+        foreach ($ids as $id) {
+            $p = $wpdb->get_row($wpdb->prepare("SELECT * FROM {$this->products} WHERE id=%d", $id));
+            if (!$p) { $failed++; continue; }
+            if ($this->find_woo_product_id($p->external_product_id)) { $skipped++; continue; }
+            $result = $this->create_woo_product($p, $status);
+            if (is_wp_error($result)) {
+                $failed++;
+                error_log('[AAH] WooCommerce create failed for '.$p->external_product_id.': '.$result->get_error_message());
+            } else {
+                $created++;
+            }
+        }
+        $this->log('woo_products', $failed ? 'warning' : 'success', 'Add selected products to WooCommerce', count($ids), $created, $failed);
+        $message = 'Đã thêm '.$created.' sản phẩm vào WooCommerce.';
+        if ($skipped) { $message .= ' Bỏ qua '.$skipped.' sản phẩm đã tồn tại.'; }
+        if ($failed) { $message .= ' Lỗi '.$failed.' sản phẩm; xem wp-content/debug.log.'; }
+        $this->redirect_notice($message);
+    }
+
+    private function find_woo_product_id($external_product_id) {
+        global $wpdb;
+        return (int)$wpdb->get_var($wpdb->prepare(
+            "SELECT wp.ID FROM {$wpdb->posts} wp
+             INNER JOIN {$wpdb->postmeta} pm ON pm.post_id=wp.ID
+             WHERE pm.meta_key='_aah_at_external_product_id'
+               AND pm.meta_value=%s
+               AND wp.post_type='product'
+               AND wp.post_status<> 'trash'
+             LIMIT 1",
+            (string)$external_product_id
+        ));
+    }
+
+    private function create_woo_product($p, $status) {
+        if (empty($p->affiliate_url)) {
+            return new WP_Error('aah_at_missing_affiliate_url', 'Sản phẩm không có Affiliate URL.');
+        }
+        $product = new WC_Product_External();
+        $product->set_name(wp_strip_all_tags($p->product_name));
+        $product->set_status($status);
+        $product->set_catalog_visibility('visible');
+        $product->set_description(wp_kses_post($p->product_description));
+        $product->set_short_description(wp_trim_words(wp_strip_all_tags($p->product_description), 55));
+        $product->set_product_url(esc_url_raw($p->affiliate_url));
+        $product->set_button_text('Mua ngay');
+        if ($p->sku) { $product->set_sku(sanitize_text_field($p->sku)); }
+
+        $regular = $p->original_price;
+        $sale = $p->discount_price;
+        if ($regular === null || $regular === '') {
+            $regular = $sale;
+            $sale = null;
+        } elseif ($sale !== null && $sale !== '' && (float)$sale < (float)$regular) {
+            $product->set_sale_price((string)$sale);
+        } else {
+            $sale = null;
+        }
+        if ($regular !== null && $regular !== '') { $product->set_regular_price((string)$regular); }
+
+        $category_id = $this->ensure_woo_category($p->category_name);
+        if ($category_id) { $product->set_category_ids(array($category_id)); }
+        $product->update_meta_data('_aah_at_product_id', (int)$p->id);
+        $product->update_meta_data('_aah_at_external_product_id', (string)$p->external_product_id);
+        $product->update_meta_data('_aah_at_merchant', (string)$p->merchant);
+        $product->update_meta_data('_aah_at_affiliate_url', (string)$p->affiliate_url);
+        $product->update_meta_data('_aah_at_original_url', (string)$p->original_url);
+        $product->update_meta_data('_aah_at_source', 'accesstrade');
+        try {
+            $product_id = $product->save();
+        } catch (WC_Data_Exception $e) {
+            return new WP_Error('aah_at_woo_save_error', $e->getMessage());
+        }
+        if (!$product_id) {
+            return new WP_Error('aah_at_woo_save_error', 'WooCommerce không lưu được sản phẩm.');
+        }
+        if ($p->product_image) {
+            require_once ABSPATH . 'wp-admin/includes/media.php';
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+            require_once ABSPATH . 'wp-admin/includes/image.php';
+            $attachment_id = media_sideload_image(esc_url_raw($p->product_image), $product_id, wp_strip_all_tags($p->product_name), 'id');
+            if (is_wp_error($attachment_id)) {
+                error_log('[AAH] Image sideload failed for '.$p->external_product_id.': '.$attachment_id->get_error_message());
+            } else {
+                $product->set_image_id((int)$attachment_id);
+                $product->save();
+            }
+        }
+        return (int)$product_id;
+    }
+
+    private function ensure_woo_category($category_name) {
+        $category_name = sanitize_text_field($category_name);
+        if ($category_name === '') { return 0; }
+        $term = term_exists($category_name, 'product_cat');
+        if ($term) {
+            return is_array($term) ? (int)$term['term_id'] : (int)$term;
+        }
+        $term = wp_insert_term($category_name, 'product_cat');
+        if (is_wp_error($term)) {
+            error_log('[AAH] Category create failed for '.$category_name.': '.$term->get_error_message());
+            return 0;
+        }
+        return (int)$term['term_id'];
     }
 
     private function action_form($action, $label) {
@@ -210,34 +486,87 @@ class AAH_AT_Module {
         echo '</form>';
     }
 
-    private function api_request($method, $path, $params = array(), $body = null) {
-        $s = $this->settings();
-        if (empty($s['api_key'])) { return new WP_Error('aah_at_no_key', 'Chưa cấu hình API Access Key.'); }
-        $url = trailingslashit($s['api_base']) . ltrim($path, '/');
-        if (!empty($params)) { $url = add_query_arg($params, $url); }
-        $args = array(
-            'method' => strtoupper($method),
-            'timeout' => 45,
-            'redirection' => 3,
-            'headers' => array(
-                'Authorization' => 'Token ' . trim($s['api_key']),
-                'Content-Type' => 'application/json',
-                'Accept' => 'application/json'
-            )
-        );
-        if ($body !== null) { $args['body'] = wp_json_encode($body); }
-        $response = wp_remote_request($url, $args);
-        if (is_wp_error($response)) { return $response; }
-        $code = wp_remote_retrieve_response_code($response);
-        $raw = wp_remote_retrieve_body($response);
-        $json = json_decode($raw, true);
-        if ($code < 200 || $code >= 300) {
-            $message = is_array($json) && !empty($json['message']) ? $json['message'] : 'HTTP ' . $code . ': ' . substr(wp_strip_all_tags($raw), 0, 500);
-            return new WP_Error('aah_at_http_error', $message, array('status'=>$code));
+    
+    private function api_request($method, $endpoint, $params = array()) {
+        $settings = $this->settings();
+        $access_key = $settings['api_key'];
+        if (empty($access_key)) {
+            return new WP_Error(
+                'missing_access_key',
+                'Chưa cấu hình ACCESSTRADE Access Key.'
+            );
         }
-        if (!is_array($json)) { return new WP_Error('aah_at_invalid_json', 'API trả về JSON không hợp lệ.'); }
-        return $json;
+        if (strpos($endpoint, '/campaigns') !== false) {
+            $params = array_merge(
+                array(
+                    'page'     => 1,
+                    'limit'    => 20,
+                    'approval' => 'successful',
+                ),
+                $params
+            );
+        }       
+
+        $api_base = rtrim($settings['api_base'], '/');
+        $url = $api_base . '/' . ltrim($endpoint, '/');
+
+        if (!empty($params)) {
+            $url = add_query_arg($params, $url);
+        }
+
+        $response = wp_remote_request($url, array(
+            'method'  => strtoupper($method),
+            'timeout' => 60,
+            'headers' => array(
+                'Authorization' => 'Token ' . trim($access_key),
+                'Content-Type'  => 'Application/json',
+                'Accept'        => 'application/json',
+            ),
+        ));
+        error_log('[AAH] Request URL: ' . $url);
+
+        if (is_wp_error($response)) {
+            error_log('[AAH] API Error: ' . $response->get_error_message());
+            return $response;
+        }
+
+        $http_code = wp_remote_retrieve_response_code($response);
+        $body = wp_remote_retrieve_body($response);
+
+        error_log('[AAH] HTTP Code: ' . $http_code);
+        error_log('[AAH] Response Body: ' . substr($body, 0, 3000));
+        
+        $data = json_decode($body, true);
+
+        if ($http_code < 200 || $http_code >= 300) {
+            return new WP_Error(
+                'accesstrade_http_error',
+                'ACCESSTRADE HTTP ' . $http_code . ': ' . substr($body, 0, 1000)
+            );
+        }
+
+        if (json_last_error() !== JSON_ERROR_NONE) {
+            return new WP_Error(
+                'accesstrade_invalid_json',
+                'JSON không hợp lệ: ' . json_last_error_msg()
+                . '. Response: ' . substr($body, 0, 1000)
+            );
+        }
+
+        if (is_string($data)) {
+            $data = json_decode($data, true);
+            if (json_last_error() !== JSON_ERROR_NONE) {
+                return new WP_Error(
+                    'accesstrade_invalid_nested_json',
+                    'JSON lồng không hợp lệ: ' . json_last_error_msg()
+                    . '. Response: ' . substr($body, 0, 1000)
+                );
+            }
+        }
+
+        return $data;
     }
+
 
     public function handle_sync_campaigns() {
         $this->authorize_action('aah_at_sync_campaigns');
@@ -247,29 +576,37 @@ class AAH_AT_Module {
 
     private function sync_campaigns() {
         global $wpdb;
-        $page = 1; $limit = 100; $saved = 0; $failed = 0; $total = null; $max_pages = 500;
+        $page = 1; $limit = 20; $saved = 0; $failed = 0; $total = null; $max_pages = 500;
         do {
             $json = $this->api_request('GET', '/v1/campaigns', array('approval'=>'successful','page'=>$page,'limit'=>$limit));
             if (is_wp_error($json)) { $this->log('campaigns','error',$json->get_error_message(),0,$saved,1); return $json; }
-            $data = isset($json['data']) && is_array($json['data']) ? $json['data'] : array();
+            $data = $this->extract_campaign_rows($json);
+            if ($page === 1 && empty($data)) {
+                $keys = is_array($json) ? implode(', ', array_keys($json)) : gettype($json);
+                $error = new WP_Error('aah_at_empty_campaign_response', 'API không trả campaign hợp lệ. Top-level keys: ' . $keys);
+                $this->log('campaigns','error',$error->get_error_message(),0,$saved,1);
+                return $error;
+            }
             if ($total === null && isset($json['total'])) { $total = (int)$json['total']; }
             foreach ($data as $campaign) {
-                if (!is_array($campaign) || empty($campaign['id'])) { $failed++; continue; }
+                if (!is_array($campaign)) { $failed++; continue; }
+                $campaign_id = $campaign['id'] ?? $campaign['campaign_id'] ?? '';
+                if ($campaign_id === '') { $failed++; continue; }
                 if (isset($campaign['approval']) && $campaign['approval'] !== 'successful') { continue; }
                 $now = current_time('mysql');
                 $description = $campaign['description'] ?? '';
                 if (is_array($description)) { $description = wp_json_encode($description); }
                 $row = array(
-                    'campaign_id' => sanitize_text_field((string)$campaign['id']),
-                    'campaign_name' => sanitize_text_field($campaign['name'] ?? ''),
+                    'campaign_id' => sanitize_text_field((string)$campaign_id),
+                    'campaign_name' => sanitize_text_field($campaign['name'] ?? $campaign['campaign_name'] ?? ''),
                     'merchant' => sanitize_text_field($campaign['merchant'] ?? ''),
                     'approval' => sanitize_text_field($campaign['approval'] ?? ''),
-                    'campaign_status' => isset($campaign['status']) ? (int)$campaign['status'] : 0,
+                    'campaign_status' => isset($campaign['status']) ? (int)$campaign['status'] : (int)($campaign['campaign_status'] ?? 0),
                     'category' => sanitize_text_field($campaign['category'] ?? ''),
                     'sub_category' => sanitize_text_field($campaign['sub_category'] ?? ''),
                     'campaign_type' => sanitize_text_field((string)($campaign['type'] ?? '')),
-                    'campaign_url' => esc_url_raw($campaign['url'] ?? ''),
-                    'logo_url' => esc_url_raw($campaign['logo'] ?? ''),
+                    'campaign_url' => esc_url_raw($campaign['url'] ?? $campaign['campaign_url'] ?? ''),
+                    'logo_url' => esc_url_raw($campaign['logo'] ?? $campaign['logo_url'] ?? ''),
                     'description' => wp_kses_post($description),
                     'start_time' => $this->mysql_datetime($campaign['start_time'] ?? ''),
                     'end_time' => $this->mysql_datetime($campaign['end_time'] ?? ''),
@@ -291,6 +628,34 @@ class AAH_AT_Module {
         } while ($page <= $max_pages && ($total === null || (($page - 1) * $limit) < $total));
         $this->log('campaigns', $failed ? 'warning' : 'success', 'Campaigns API sync', $saved + $failed, $saved, $failed);
         return $saved;
+    }
+
+    private function extract_campaign_rows($json) {
+        if (!is_array($json)) { return array(); }
+        $containers = array($json);
+        if (isset($json['data']) && is_array($json['data'])) {
+            $containers[] = $json['data'];
+        }
+        foreach ($containers as $container) {
+            foreach (array('campaigns', 'items', 'results', 'list', 'data') as $key) {
+                if (isset($container[$key]) && $this->is_list($container[$key])) {
+                    return array_values($container[$key]);
+                }
+            }
+            if ($this->is_list($container)) {
+                return array_values($container);
+            }
+        }
+        return array();
+    }
+
+    private function is_list($value) {
+        if (!is_array($value) || empty($value)) { return false; }
+        $expected = 0;
+        foreach ($value as $key => $unused) {
+            if ($key !== $expected++) { return false; }
+        }
+        return true;
     }
 
     public function handle_sync_products() {

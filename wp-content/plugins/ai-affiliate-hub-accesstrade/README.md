@@ -10,6 +10,9 @@ Module WordPress bổ sung cho `ai-affiliate-hub`.
 - GET `/v1/datafeeds?campaign={merchant}&page=N&limit=200`
 - Import CSV Datafeed qua màn hình quản trị.
 - Upsert sản phẩm theo khóa `source + external_product_id`.
+- Lọc sản phẩm theo từ khóa, merchant, danh mục, khoảng giá và trạng thái đã/chưa thêm WooCommerce.
+- Tạo WooCommerce External Product từ các sản phẩm đã chọn; mặc định ở trạng thái Draft.
+- Tự tạo danh mục WooCommerce theo `category_name` và tải ảnh feed làm ảnh đại diện.
 - Giữ dữ liệu sản phẩm và Affiliate Link ACCESSTRADE riêng biệt.
 - Tạo bài WordPress `post_status=pending` để biên tập viên duyệt.
 - Cron đồng bộ mỗi 12 giờ.
@@ -25,7 +28,8 @@ Module WordPress bổ sung cho `ai-affiliate-hub`.
 6. Lưu cấu hình.
 7. Chạy **Đồng bộ chiến dịch đã duyệt**.
 8. Chạy **Đồng bộ tất cả sản phẩm**.
-9. Chạy **Tạo review chờ duyệt** (hoặc bật tự tạo khi đồng bộ).
+9. Dùng bộ lọc ở mục **Lọc sản phẩm và thêm vào WooCommerce**, chọn sản phẩm và bấm **Thêm sản phẩm đã chọn vào WooCommerce**.
+10. Chạy **Tạo review chờ duyệt** (hoặc bật tự tạo khi đồng bộ).
 
 ## Datafeed API semantics
 
