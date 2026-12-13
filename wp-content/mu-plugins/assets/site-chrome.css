@@ -101,6 +101,21 @@ body.woocommerce .ah-footer .ah-brand-logo {
 	scrollbar-width: thin;
 }
 
+.ah-nav-menu {
+	display: flex;
+	min-width: 0;
+	align-items: center;
+	gap: clamp(14px, 2.2vw, 30px);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ah-nav-menu > li {
+	margin: 0;
+	padding: 0;
+}
+
 .ah-nav a {
 	position: relative;
 	padding: 28px 0 25px;
@@ -112,11 +127,13 @@ body.woocommerce .ah-footer .ah-brand-logo {
 }
 
 .ah-nav a:hover,
-.ah-nav a.is-current {
+.ah-nav .current-menu-item > a,
+.ah-nav .current_page_item > a {
 	color: var(--ah-purple);
 }
 
-.ah-nav a.is-current::after {
+.ah-nav .current-menu-item > a::after,
+.ah-nav .current_page_item > a::after {
 	position: absolute;
 	right: 0;
 	bottom: 17px;
@@ -203,16 +220,12 @@ body:not(.home) .site-footer {
 
 .ah-footer-grid {
 	display: grid;
-	grid-template-columns: 1.5fr 1fr 1fr 1fr;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 	gap: 42px;
 	width: 100%;
 	max-width: 1200px;
 	margin: 0 auto;
 	padding-bottom: 27px;
-}
-
-.ah-footer-grid.without-social-links {
-	grid-template-columns: 1.5fr 1fr 1fr;
 }
 
 .ah-brand-inverse .ah-brand-copy strong {
@@ -225,11 +238,73 @@ body:not(.home) .site-footer {
 }
 
 .ah-footer-grid > div:not(.ah-footer-brand),
-.ah-footer-grid > .ah-footer-column {
+.ah-footer-grid > .ah-footer-widget {
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
 	gap: 8px;
+}
+
+.ah-footer-widget .widget {
+	margin: 0;
+}
+
+.ah-footer-widget .widget-title {
+	margin: 0 0 8px;
+	color: #fff;
+	font-size: 13px;
+	font-weight: 800;
+}
+
+.ah-footer-widget ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ah-footer-widget li {
+	margin: 0 0 8px;
+	padding: 0;
+}
+
+.ah-footer-widget a {
+	color: #d3d1de;
+	font-size: 11px;
+	text-decoration: none;
+}
+
+.ah-footer-widget a:hover {
+	color: #c3adff;
+}
+
+.ah-footer-product-list a {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+}
+
+.ah-footer-product-list img {
+	width: 44px;
+	height: 44px;
+	object-fit: cover;
+	border-radius: 6px;
+}
+
+.ah-footer-product-list span,
+.ah-footer-product-list strong,
+.ah-footer-product-list small {
+	display: block;
+}
+
+.ah-footer-product-list strong {
+	margin-bottom: 2px;
+	color: #fff;
+	font-size: 11px;
+}
+
+.ah-footer-product-list small {
+	color: #c1bfd0;
+	font-size: 10px;
 }
 
 .ah-footer-links {
@@ -394,10 +469,6 @@ body:not(.home) .site-footer {
 	.ah-footer-grid {
 		grid-template-columns: 1fr 1fr;
 		gap: 27px 18px;
-	}
-
-	.ah-footer-grid.without-social-links {
-		grid-template-columns: 1fr 1fr;
 	}
 
 	.ah-footer-bottom {

@@ -95,24 +95,6 @@ function affiliatehub_homepage_sanitize_settings( $input ) {
 		'brand_tagline',
 		'seo_title',
 		'search_placeholder',
-		'nav_home_label',
-		'nav_reviews_label',
-		'nav_best_label',
-		'nav_categories_label',
-		'nav_about_label',
-		'footer_discovery_title',
-		'footer_link_one_label',
-		'footer_link_two_label',
-		'footer_link_three_label',
-		'footer_info_title',
-		'footer_about_label',
-		'footer_contact_label',
-		'footer_privacy_label',
-		'footer_social_title',
-		'footer_social_one_label',
-		'footer_social_two_label',
-		'footer_copyright',
-		'footer_tagline',
 		'hero_eyebrow',
 		'hero_title',
 		'hero_cta_label',
@@ -126,6 +108,8 @@ function affiliatehub_homepage_sanitize_settings( $input ) {
 		'proof_three_text',
 		'categories_title',
 		'reviews_title',
+		'featured_products_title',
+		'new_products_title',
 		'best_title',
 		'newsletter_title',
 		'newsletter_button',
@@ -143,11 +127,11 @@ function affiliatehub_homepage_sanitize_settings( $input ) {
 		'seo_description',
 		'categories_subtitle',
 		'reviews_subtitle',
+		'featured_products_subtitle',
+		'new_products_subtitle',
 		'best_subtitle',
 		'newsletter_text',
 		'about_text',
-		'footer_description',
-		'footer_social_text',
 	);
 
 	foreach ( $textarea_fields as $field ) {
@@ -157,45 +141,15 @@ function affiliatehub_homepage_sanitize_settings( $input ) {
 	}
 
 	$url_fields = array(
-		'nav_reviews_url',
-		'nav_best_url',
-		'nav_categories_url',
-		'nav_about_url',
 		'hero_cta_url',
 		'hero_secondary_url',
 		'ad_banner_url',
 		'newsletter_url',
-		'footer_link_one_url',
-		'footer_link_two_url',
-		'footer_link_three_url',
-		'footer_about_url',
-		'footer_contact_url',
-		'footer_privacy_url',
-		'footer_social_one_url',
-		'footer_social_two_url',
 	);
 
 	foreach ( $url_fields as $field ) {
 		if ( isset( $input[ $field ] ) ) {
 			$clean[ $field ] = is_scalar( $input[ $field ] ) ? esc_url_raw( trim( (string) $input[ $field ] ) ) : '';
-		}
-	}
-
-	$clean['extra_nav_items'] = array();
-	$submitted_nav_items      = isset( $input['extra_nav_items'] ) && is_array( $input['extra_nav_items'] ) ? array_slice( $input['extra_nav_items'], 0, 10 ) : array();
-	foreach ( $submitted_nav_items as $nav_item ) {
-		if ( ! is_array( $nav_item ) ) {
-			continue;
-		}
-
-		$label = isset( $nav_item['label'] ) && is_scalar( $nav_item['label'] ) ? sanitize_text_field( (string) $nav_item['label'] ) : '';
-		$url   = isset( $nav_item['url'] ) && is_scalar( $nav_item['url'] ) ? esc_url_raw( trim( (string) $nav_item['url'] ) ) : '';
-
-		if ( '' !== $label && '' !== $url ) {
-			$clean['extra_nav_items'][] = array(
-				'label' => $label,
-				'url'   => $url,
-			);
 		}
 	}
 
@@ -268,9 +222,10 @@ function affiliatehub_homepage_sanitize_settings( $input ) {
 		}
 	}
 
-	$allowed_sections       = array( 'categories', 'reviews', 'best', 'newsletter', 'about' );
+	$allowed_sections       = array( 'categories', 'featured_products', 'new_products', 'reviews', 'best', 'newsletter', 'about' );
 	$submitted_sections     = isset( $input['enabled_sections'] ) && is_array( $input['enabled_sections'] ) ? array_map( 'sanitize_key', array_filter( $input['enabled_sections'], 'is_scalar' ) ) : array();
 	$clean['enabled_sections'] = array_values( array_intersect( $allowed_sections, $submitted_sections ) );
+	$clean['product_sections_migrated'] = true;
 
 	$primary_color = isset( $input['primary_color'] ) && is_scalar( $input['primary_color'] ) ? sanitize_hex_color( (string) $input['primary_color'] ) : false;
 	$clean['primary_color'] = $primary_color ? $primary_color : $defaults['primary_color'];
@@ -376,32 +331,6 @@ function affiliatehub_homepage_ad_banner_row( $index, $banner ) {
 }
 
 /**
- * Render one additional header menu item.
- *
- * @param string $index   Menu index or template placeholder.
- * @param array  $nav_item Menu item values.
- */
-function affiliatehub_homepage_nav_item_row( $index, $nav_item ) {
-	$label = isset( $nav_item['label'] ) && is_string( $nav_item['label'] ) ? $nav_item['label'] : '';
-	$url   = isset( $nav_item['url'] ) && is_string( $nav_item['url'] ) ? $nav_item['url'] : '';
-	?>
-	<div class="ah-admin-subpanel ah-admin-menu-row" data-ah-menu-row data-ah-menu-index="<?php echo esc_attr( $index ); ?>">
-		<div class="ah-admin-grid">
-			<label class="ah-admin-field">
-				<span class="ah-admin-label"><?php esc_html_e( 'Tên menu', 'affiliatehub-homepage' ); ?></span>
-				<input class="regular-text" type="text" name="affiliatehub_homepage_options[extra_nav_items][<?php echo esc_attr( $index ); ?>][label]" value="<?php echo esc_attr( $label ); ?>">
-			</label>
-			<label class="ah-admin-field">
-				<span class="ah-admin-label"><?php esc_html_e( 'Đường dẫn', 'affiliatehub-homepage' ); ?></span>
-				<input class="regular-text" type="text" name="affiliatehub_homepage_options[extra_nav_items][<?php echo esc_attr( $index ); ?>][url]" value="<?php echo esc_attr( $url ); ?>" placeholder="https:// hoặc #reviews">
-			</label>
-		</div>
-		<button type="button" class="button-link-delete" data-ah-menu-remove><?php esc_html_e( 'Xóa menu', 'affiliatehub-homepage' ); ?></button>
-	</div>
-	<?php
-}
-
-/**
  * Render the homepage settings screen.
  */
 function affiliatehub_homepage_render_settings_page() {
@@ -419,16 +348,18 @@ function affiliatehub_homepage_render_settings_page() {
 		)
 	);
 	$sections   = array(
-		'categories' => __( 'Danh mục nổi bật', 'affiliatehub-homepage' ),
-		'reviews'    => __( 'Review mới nhất', 'affiliatehub-homepage' ),
-		'best'       => __( 'Gợi ý chọn mua', 'affiliatehub-homepage' ),
-		'newsletter' => __( 'Banner đăng ký / CTA', 'affiliatehub-homepage' ),
-		'about'      => __( 'Giới thiệu ngắn', 'affiliatehub-homepage' ),
+		'categories'        => __( 'Danh mục nổi bật', 'affiliatehub-homepage' ),
+		'featured_products' => __( 'Sản phẩm nổi bật', 'affiliatehub-homepage' ),
+		'new_products'      => __( 'Sản phẩm mới nhất', 'affiliatehub-homepage' ),
+		'reviews'           => __( 'Review mới nhất', 'affiliatehub-homepage' ),
+		'best'              => __( 'Gợi ý chọn mua', 'affiliatehub-homepage' ),
+		'newsletter'        => __( 'Banner đăng ký / CTA', 'affiliatehub-homepage' ),
+		'about'             => __( 'Giới thiệu ngắn', 'affiliatehub-homepage' ),
 	);
 	?>
 	<div class="wrap ah-admin-wrap">
 		<h1><?php esc_html_e( 'Cấu hình trang chủ AffiliateHub', 'affiliatehub-homepage' ); ?></h1>
-		<p class="ah-admin-intro"><?php esc_html_e( 'Chỉnh nội dung hiển thị trên trang chủ và header/footer dùng chung. Bài review lấy từ Bài viết; danh mục lấy từ WordPress. SEO title, mô tả tìm kiếm và ảnh chia sẻ của trang chủ được đồng bộ qua Rank Math; schema và SEO cho bài viết/trang khác tiếp tục quản lý trong Rank Math.', 'affiliatehub-homepage' ); ?></p>
+		<p class="ah-admin-intro"><?php esc_html_e( 'Chỉnh nội dung hiển thị trên trang chủ và header dùng chung. Menu footer được cấu hình trong Giao diện → Widget. Bài review lấy từ Bài viết; danh mục lấy từ WordPress. SEO title, mô tả tìm kiếm và ảnh chia sẻ của trang chủ được đồng bộ qua Rank Math; schema và SEO cho bài viết/trang khác tiếp tục quản lý trong Rank Math.', 'affiliatehub-homepage' ); ?></p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'affiliatehub_homepage_group' ); ?>
 
@@ -443,38 +374,14 @@ function affiliatehub_homepage_render_settings_page() {
 			</div>
 
 			<div class="ah-admin-panel">
-				<h2><?php esc_html_e( 'Thương hiệu và điều hướng', 'affiliatehub-homepage' ); ?></h2>
+				<h2><?php esc_html_e( 'Thương hiệu và menu header', 'affiliatehub-homepage' ); ?></h2>
 				<div class="ah-admin-grid">
 					<?php affiliatehub_homepage_text_field( $settings, 'brand_name', __( 'Tên thương hiệu', 'affiliatehub-homepage' ) ); ?>
 					<?php affiliatehub_homepage_text_field( $settings, 'brand_tagline', __( 'Dòng mô tả dưới logo', 'affiliatehub-homepage' ) ); ?>
 					<?php affiliatehub_homepage_text_field( $settings, 'search_placeholder', __( 'Gợi ý trong ô tìm kiếm', 'affiliatehub-homepage' ) ); ?>
 					<?php affiliatehub_homepage_media_field( $settings, 'logo_id', __( 'Logo (không bắt buộc)', 'affiliatehub-homepage' ) ); ?>
 				</div>
-				<div class="ah-admin-grid">
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_reviews_label', __( 'Menu bài review', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_reviews_url', __( 'Liên kết menu bài review', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_best_label', __( 'Menu gợi ý mua', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_best_url', __( 'Liên kết menu gợi ý mua', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_categories_label', __( 'Menu danh mục', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_categories_url', __( 'Liên kết menu danh mục', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_about_label', __( 'Menu giới thiệu', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'nav_about_url', __( 'Liên kết menu giới thiệu', 'affiliatehub-homepage' ) ); ?>
-				</div>
-				<h3><?php esc_html_e( 'Thêm menu điều hướng', 'affiliatehub-homepage' ); ?></h3>
-				<p class="description"><?php esc_html_e( 'Thêm tối đa 10 mục menu mới vào header, bên cạnh các mục mặc định. Đường dẫn có thể là URL đầy đủ hoặc liên kết trong trang như #reviews.', 'affiliatehub-homepage' ); ?></p>
-				<div class="ah-admin-menu-list" data-ah-menu-list>
-					<?php
-					$extra_nav_items = is_array( $settings['extra_nav_items'] ) ? array_slice( $settings['extra_nav_items'], 0, 10 ) : array();
-					if ( ! $extra_nav_items ) {
-						$extra_nav_items = array( array() );
-					}
-					foreach ( $extra_nav_items as $index => $nav_item ) :
-						affiliatehub_homepage_nav_item_row( (string) $index, is_array( $nav_item ) ? $nav_item : array() );
-					endforeach;
-					?>
-				</div>
-				<button type="button" class="button" data-ah-menu-add <?php disabled( count( $extra_nav_items ) >= 10 ); ?>><?php esc_html_e( 'Thêm mục menu', 'affiliatehub-homepage' ); ?></button>
-				<template data-ah-menu-template><?php affiliatehub_homepage_nav_item_row( '__INDEX__', array() ); ?></template>
+				<p class="description"><?php esc_html_e( 'Các mục menu header được lấy từ Menu chính trong Giao diện → Menu. Hãy gán menu đó vào vị trí Primary Menu.', 'affiliatehub-homepage' ); ?></p>
 			</div>
 
 			<div class="ah-admin-panel">
@@ -519,43 +426,6 @@ function affiliatehub_homepage_render_settings_page() {
 			</div>
 
 			<div class="ah-admin-panel">
-				<h2><?php esc_html_e( 'Header và footer dùng chung', 'affiliatehub-homepage' ); ?></h2>
-				<p class="description"><?php esc_html_e( 'Header và footer này hiển thị đồng nhất trên trang chủ, bài viết, trang, danh mục và kết quả tìm kiếm. Dùng nhãn liên kết cụ thể, dễ hiểu; tránh lặp từ khóa không tự nhiên.', 'affiliatehub-homepage' ); ?></p>
-				<h3><?php esc_html_e( 'Footer: giới thiệu và cột khám phá', 'affiliatehub-homepage' ); ?></h3>
-				<div class="ah-admin-grid">
-					<?php affiliatehub_homepage_textarea_field( $settings, 'footer_description', __( 'Mô tả thương hiệu ở footer', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_discovery_title', __( 'Tiêu đề cột khám phá', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_one_label', __( 'Liên kết khám phá 1 - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_one_url', __( 'Liên kết khám phá 1 - URL', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_two_label', __( 'Liên kết khám phá 2 - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_two_url', __( 'Liên kết khám phá 2 - URL', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_three_label', __( 'Liên kết khám phá 3 - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_link_three_url', __( 'Liên kết khám phá 3 - URL', 'affiliatehub-homepage' ) ); ?>
-				</div>
-				<h3><?php esc_html_e( 'Footer: thông tin và mạng xã hội', 'affiliatehub-homepage' ); ?></h3>
-				<div class="ah-admin-grid">
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_info_title', __( 'Tiêu đề cột thông tin', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_about_label', __( 'Giới thiệu - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_about_url', __( 'Giới thiệu - URL', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_contact_label', __( 'Liên hệ - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_contact_url', __( 'Liên hệ - URL', 'affiliatehub-homepage' ), __( 'Để trống để tự lấy trang có đường dẫn lien-he.', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_privacy_label', __( 'Chính sách - nhãn', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_privacy_url', __( 'Chính sách - URL', 'affiliatehub-homepage' ), __( 'Để trống để tự lấy trang có đường dẫn chinh-sach-bao-mat.', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_social_title', __( 'Tiêu đề cột mạng xã hội', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_textarea_field( $settings, 'footer_social_text', __( 'Mô tả mạng xã hội', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_social_one_label', __( 'Mạng xã hội 1 - tên', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_social_one_url', __( 'Mạng xã hội 1 - URL', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_social_two_label', __( 'Mạng xã hội 2 - tên', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_social_two_url', __( 'Mạng xã hội 2 - URL', 'affiliatehub-homepage' ) ); ?>
-				</div>
-				<h3><?php esc_html_e( 'Dòng cuối footer', 'affiliatehub-homepage' ); ?></h3>
-				<div class="ah-admin-grid">
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_copyright', __( 'Nội dung sau năm và tên thương hiệu', 'affiliatehub-homepage' ) ); ?>
-					<?php affiliatehub_homepage_text_field( $settings, 'footer_tagline', __( 'Dòng tagline cuối trang', 'affiliatehub-homepage' ) ); ?>
-				</div>
-			</div>
-
-			<div class="ah-admin-panel">
 				<h2><?php esc_html_e( 'Danh mục nổi bật', 'affiliatehub-homepage' ); ?></h2>
 				<div class="ah-admin-grid">
 					<?php affiliatehub_homepage_text_field( $settings, 'categories_title', __( 'Tiêu đề khối', 'affiliatehub-homepage' ) ); ?>
@@ -586,6 +456,7 @@ function affiliatehub_homepage_render_settings_page() {
 					<?php affiliatehub_homepage_text_field( $settings, 'best_title', __( 'Tiêu đề khối gợi ý', 'affiliatehub-homepage' ) ); ?>
 					<?php affiliatehub_homepage_text_field( $settings, 'best_subtitle', __( 'Mô tả khối gợi ý', 'affiliatehub-homepage' ) ); ?>
 				</div>
+
 				<p class="description"><?php esc_html_e( 'Chọn tối đa 3 danh mục cho các thẻ gợi ý. Nếu để trống, website dùng 3 danh mục đầu tiên ở danh sách trên.', 'affiliatehub-homepage' ); ?></p>
 				<div class="ah-admin-grid ah-admin-grid-three">
 					<?php for ( $index = 0; $index < 3; $index++ ) : ?>
@@ -599,6 +470,21 @@ function affiliatehub_homepage_render_settings_page() {
 							</select>
 						</label>
 					<?php endfor; ?>
+				</div>
+			</div>
+
+			<div class="ah-admin-panel">
+				<h2><?php esc_html_e( 'Sản phẩm nổi bật và mới nhất', 'affiliatehub-homepage' ); ?></h2>
+				<p class="description"><?php esc_html_e( 'Mỗi khối hiển thị tối đa 8 sản phẩm và có liên kết xem tất cả sản phẩm trong cửa hàng.', 'affiliatehub-homepage' ); ?></p>
+				<p class="description">
+					<?php esc_html_e( 'Sản phẩm nổi bật lấy từ các sản phẩm được đánh dấu Nổi bật trong WooCommerce. Sản phẩm mới nhất được lấy tự động theo ngày đăng.', 'affiliatehub-homepage' ); ?>
+					<a href="<?php echo esc_url( admin_url( 'edit.php?post_type=product' ) ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Mở danh sách sản phẩm', 'affiliatehub-homepage' ); ?> ↗</a>
+				</p>
+				<div class="ah-admin-grid">
+					<?php affiliatehub_homepage_text_field( $settings, 'featured_products_title', __( 'Tiêu đề sản phẩm nổi bật', 'affiliatehub-homepage' ) ); ?>
+					<?php affiliatehub_homepage_text_field( $settings, 'featured_products_subtitle', __( 'Mô tả sản phẩm nổi bật', 'affiliatehub-homepage' ) ); ?>
+					<?php affiliatehub_homepage_text_field( $settings, 'new_products_title', __( 'Tiêu đề sản phẩm mới nhất', 'affiliatehub-homepage' ) ); ?>
+					<?php affiliatehub_homepage_text_field( $settings, 'new_products_subtitle', __( 'Mô tả sản phẩm mới nhất', 'affiliatehub-homepage' ) ); ?>
 				</div>
 			</div>
 

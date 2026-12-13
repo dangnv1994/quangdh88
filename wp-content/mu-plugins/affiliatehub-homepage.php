@@ -9,6 +9,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+require_once __DIR__ . '/includes/footer-product-widget.php';
+
 /**
  * Get homepage settings with defaults for newly added fields.
  *
@@ -23,16 +25,6 @@ function affiliatehub_homepage_defaults() {
 		'seo_description'        => 'Đọc đánh giá, so sánh sản phẩm và khám phá gợi ý mua sắm hữu ích. Tham khảo thông tin rõ ràng để lựa chọn phù hợp.',
 		'seo_social_image_id'    => 0,
 		'search_placeholder'     => 'Tìm bài đánh giá...',
-		'nav_home_label'         => 'Trang chủ',
-		'nav_reviews_url'        => '#reviews',
-		'nav_reviews_label'      => 'Reviews',
-		'nav_best_url'           => '#best-lists',
-		'nav_best_label'         => 'Gợi ý mua',
-		'nav_categories_url'     => '#categories',
-		'nav_categories_label'   => 'Danh mục',
-		'nav_about_url'          => '#about',
-		'nav_about_label'        => 'Giới thiệu',
-		'extra_nav_items'        => array(),
 		'hero_eyebrow'           => 'Review thông minh · Lựa chọn tự tin',
 		'hero_title'             => 'Khám phá, so sánh và chọn sản phẩm tốt nhất!',
 		'hero_description'       => 'Những bài đánh giá khách quan, chi tiết và cập nhật để bạn mua sắm thông minh hơn mỗi ngày.',
@@ -58,6 +50,10 @@ function affiliatehub_homepage_defaults() {
 		'reviews_title'          => 'Review mới nhất',
 		'reviews_subtitle'       => 'Bài đánh giá mới được đăng trên website',
 		'reviews_count'          => 4,
+		'featured_products_title'=> 'Sản phẩm nổi bật',
+		'featured_products_subtitle' => 'Những sản phẩm được lựa chọn nổi bật',
+		'new_products_title'     => 'Sản phẩm mới nhất',
+		'new_products_subtitle'  => 'Sản phẩm mới được cập nhật',
 		'best_title'             => 'Gợi ý chọn mua',
 		'best_subtitle'          => 'Bắt đầu khám phá theo chủ đề bạn quan tâm',
 		'recommendation_ids'     => array(),
@@ -67,31 +63,9 @@ function affiliatehub_homepage_defaults() {
 		'newsletter_url'         => '#reviews',
 		'about_title'            => 'Mua sắm sáng suốt hơn',
 		'about_text'             => 'AffiliateHub tổng hợp đánh giá, so sánh và thông tin sản phẩm để giúp bạn có thêm cơ sở trước khi lựa chọn.',
-		'footer_description'     => 'Đồng hành cùng bạn trên hành trình mua sắm thông minh hơn.',
-		'footer_discovery_title' => 'Khám phá',
-		'footer_link_one_label'  => 'Bài review mới',
-		'footer_link_one_url'    => '#reviews',
-		'footer_link_two_label'  => 'Gợi ý chọn mua',
-		'footer_link_two_url'    => '#best-lists',
-		'footer_link_three_label'=> 'Danh mục',
-		'footer_link_three_url'  => '#categories',
-		'footer_info_title'      => 'Thông tin',
-		'footer_about_label'     => 'Giới thiệu',
-		'footer_about_url'       => '#about',
-		'footer_contact_label'   => 'Liên hệ',
-		'footer_contact_url'     => '',
-		'footer_privacy_label'   => 'Chính sách bảo mật',
-		'footer_privacy_url'     => '',
-		'footer_social_title'    => 'Theo dõi chúng tôi',
-		'footer_social_text'     => 'Cập nhật các bài đánh giá mới nhất trên website.',
-		'footer_social_one_url'  => '',
-		'footer_social_one_label'=> 'Facebook',
-		'footer_social_two_url'  => '',
-		'footer_social_two_label'=> 'YouTube',
-		'footer_copyright'       => 'Nội dung thuộc về website.',
-		'footer_tagline'         => 'Đánh giá hữu ích · Lựa chọn tự tin',
 		'primary_color'          => '#642ff0',
-		'enabled_sections'       => array( 'categories', 'reviews', 'best', 'newsletter', 'about' ),
+		'enabled_sections'       => array( 'categories', 'featured_products', 'new_products', 'reviews', 'best', 'newsletter', 'about' ),
+		'product_sections_migrated' => false,
 	);
 }
 
@@ -108,6 +82,18 @@ function affiliatehub_homepage_get_settings() {
 	}
 
 	$settings = wp_parse_args( $saved, affiliatehub_homepage_defaults() );
+
+	if ( array_key_exists( 'enabled_sections', $saved ) && empty( $saved['product_sections_migrated'] ) ) {
+		$enabled_sections = is_array( $settings['enabled_sections'] ) ? $settings['enabled_sections'] : array();
+		$settings['enabled_sections'] = array_values(
+			array_unique(
+				array_merge(
+					$enabled_sections,
+					array( 'featured_products', 'new_products' )
+				)
+			)
+		);
+	}
 
 	if ( ! array_key_exists( 'ad_banners', $saved ) && ! empty( $settings['ad_banner_image_id'] ) && ! empty( $settings['ad_banner_url'] ) ) {
 		$settings['ad_banners'] = array(
@@ -136,38 +122,6 @@ function affiliatehub_homepage_template( $template ) {
 	return $template;
 }
 add_filter( 'template_include', 'affiliatehub_homepage_template', 99 );
-
-/**
- * Resolve a shared site navigation URL from a saved relative anchor or URL.
- *
- * @param string $url Configured URL.
- * @return string
- */
-function affiliatehub_site_chrome_url( $url ) {
-	$url = trim( (string) $url );
-
-	if ( '' === $url ) {
-		return '';
-	}
-
-	if ( '#' === substr( $url, 0, 1 ) ) {
-		$section_ids = array(
-			'#reviews'    => 'reviews',
-			'#best-lists' => 'best',
-			'#categories' => 'categories',
-			'#about'      => 'about',
-		);
-		$settings    = affiliatehub_homepage_get_settings();
-
-		if ( isset( $section_ids[ $url ] ) && ! in_array( $section_ids[ $url ], $settings['enabled_sections'], true ) ) {
-			return home_url( '/' );
-		}
-
-		return ( is_front_page() ? '' : home_url( '/' ) ) . $url;
-	}
-
-	return $url;
-}
 
 /**
  * Replace GeneratePress header and footer with the shared AffiliateHub layout.

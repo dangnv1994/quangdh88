@@ -162,6 +162,35 @@ $reviews = get_posts(
 	)
 );
 
+$featured_products = array();
+$new_products      = array();
+$shop_url          = function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'shop' ) : home_url( '/' );
+
+if ( function_exists( 'wc_get_products' ) ) {
+	$featured_products = wc_get_products(
+		array(
+			'status'   => 'publish',
+			'featured' => true,
+			'visibility' => 'visible',
+			'limit'    => 8,
+			'orderby'  => 'date',
+			'order'    => 'DESC',
+			'return'   => 'objects',
+		)
+	);
+
+	$new_products = wc_get_products(
+		array(
+			'status'  => 'publish',
+			'visibility' => 'visible',
+			'limit'   => 8,
+			'orderby' => 'date',
+			'order'   => 'DESC',
+			'return'  => 'objects',
+		)
+	);
+}
+
 $posts_page_id    = (int) get_option( 'page_for_posts' );
 $reviews_page_url = $posts_page_id ? get_permalink( $posts_page_id ) : add_query_arg( 'post_type', 'post', home_url( '/' ) );
 
@@ -274,6 +303,66 @@ get_header();
 							<span class="ah-category-icon" aria-hidden="true"><?php echo esc_html( $category_card['icon'] ); ?></span>
 							<span><?php echo esc_html( $category_card['name'] ); ?></span>
 						</a>
+					<?php endforeach; ?>
+				</div>
+			</section>
+		<?php endif; ?>
+
+		<?php if ( in_array( 'featured_products', $enabled_sections, true ) && $featured_products ) : ?>
+			<section id="featured-products" class="ah-section ah-product-section" aria-labelledby="ah-featured-products-title">
+				<div class="ah-section-heading">
+					<div><h2 id="ah-featured-products-title"><span class="ah-heading-icon" aria-hidden="true">★</span> <?php echo esc_html( $settings['featured_products_title'] ); ?></h2><p><?php echo esc_html( $settings['featured_products_subtitle'] ); ?></p></div>
+					<a class="ah-text-link" href="<?php echo esc_url( $shop_url ); ?>"><?php esc_html_e( 'Xem tất cả', 'affiliatehub-homepage' ); ?> <span aria-hidden="true">→</span></a>
+				</div>
+				<div class="ah-product-grid">
+					<?php foreach ( $featured_products as $product ) : ?>
+						<?php
+						$product_id = $product->get_id();
+						$image      = get_the_post_thumbnail( $product_id, 'medium', array( 'class' => 'ah-product-image', 'loading' => 'lazy', 'alt' => esc_attr( $product->get_name() ) ) );
+						?>
+						<article class="ah-product-card">
+							<a class="ah-product-image-wrap" href="<?php echo esc_url( get_permalink( $product_id ) ); ?>">
+								<?php if ( $image ) : ?>
+									<?php echo wp_kses_post( $image ); ?>
+								<?php else : ?>
+									<span class="ah-product-placeholder" aria-hidden="true">✦</span>
+								<?php endif; ?>
+							</a>
+							<div class="ah-product-content">
+								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
+								<div class="ah-product-price"><?php echo wp_kses_post( $product->get_price_html() ); ?></div>
+							</div>
+						</article>
+					<?php endforeach; ?>
+				</div>
+			</section>
+		<?php endif; ?>
+
+		<?php if ( in_array( 'new_products', $enabled_sections, true ) && $new_products ) : ?>
+			<section id="new-products" class="ah-section ah-product-section" aria-labelledby="ah-new-products-title">
+				<div class="ah-section-heading">
+					<div><h2 id="ah-new-products-title"><span class="ah-heading-icon" aria-hidden="true">✦</span> <?php echo esc_html( $settings['new_products_title'] ); ?></h2><p><?php echo esc_html( $settings['new_products_subtitle'] ); ?></p></div>
+					<a class="ah-text-link" href="<?php echo esc_url( $shop_url ); ?>"><?php esc_html_e( 'Xem tất cả', 'affiliatehub-homepage' ); ?> <span aria-hidden="true">→</span></a>
+				</div>
+				<div class="ah-product-grid">
+					<?php foreach ( $new_products as $product ) : ?>
+						<?php
+						$product_id = $product->get_id();
+						$image      = get_the_post_thumbnail( $product_id, 'medium', array( 'class' => 'ah-product-image', 'loading' => 'lazy', 'alt' => esc_attr( $product->get_name() ) ) );
+						?>
+						<article class="ah-product-card">
+							<a class="ah-product-image-wrap" href="<?php echo esc_url( get_permalink( $product_id ) ); ?>">
+								<?php if ( $image ) : ?>
+									<?php echo wp_kses_post( $image ); ?>
+								<?php else : ?>
+									<span class="ah-product-placeholder" aria-hidden="true">✦</span>
+								<?php endif; ?>
+							</a>
+							<div class="ah-product-content">
+								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
+								<div class="ah-product-price"><?php echo wp_kses_post( $product->get_price_html() ); ?></div>
+							</div>
+						</article>
 					<?php endforeach; ?>
 				</div>
 			</section>
