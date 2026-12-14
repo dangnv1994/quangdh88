@@ -291,6 +291,15 @@ function affiliatehub_homepage_enqueue_styles() {
 		file_exists( $shared_style_path ) ? (string) filemtime( $shared_style_path ) : '1.0.0'
 	);
 
+	$script_path = __DIR__ . '/assets/site-chrome.js';
+	wp_enqueue_script(
+		'affiliatehub-site-chrome',
+		plugins_url( 'assets/site-chrome.js', __FILE__ ),
+		array(),
+		file_exists( $script_path ) ? (string) filemtime( $script_path ) : '1.0.0',
+		true
+	);
+
 	if ( is_front_page() ) {
 		$stylesheet_path = __DIR__ . '/assets/homepage.css';
 		$version         = file_exists( $stylesheet_path ) ? (string) filemtime( $stylesheet_path ) : '1.0.0';

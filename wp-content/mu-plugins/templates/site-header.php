@@ -33,16 +33,23 @@ $home_url       = home_url( '/' );
 			</span>
 		</a>
 
+		<button class="ah-menu-toggle" type="button" aria-controls="ah-primary-menu" aria-expanded="false" aria-label="<?php esc_attr_e( 'Mở menu', 'affiliatehub-homepage' ); ?>">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+
 		<?php
 		wp_nav_menu(
 			array(
 				'theme_location' => 'primary',
 				'container'      => 'nav',
 				'container_class'=> 'ah-nav',
+				'container_id'   => 'ah-primary-menu',
 				'container_aria_label' => __( 'Điều hướng chính', 'affiliatehub-homepage' ),
 				'menu_class'     => 'ah-nav-menu',
 				'fallback_cb'    => false,
-				'depth'          => 1,
+				'depth'          => 0,
 			)
 		);
 		?>

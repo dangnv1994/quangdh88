@@ -165,6 +165,24 @@ $reviews = get_posts(
 $featured_products = array();
 $new_products      = array();
 $shop_url          = function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'shop' ) : home_url( '/' );
+$get_affiliate_url = static function ( $product ) {
+	if ( ! is_object( $product ) ) {
+		return '';
+	}
+
+	if ( method_exists( $product, 'get_product_url' ) ) {
+		$affiliate_url = $product->get_product_url();
+		if ( $affiliate_url ) {
+			return $affiliate_url;
+		}
+	}
+
+	if ( method_exists( $product, 'get_meta' ) ) {
+		return $product->get_meta( '_aah_at_affiliate_url', true );
+	}
+
+	return '';
+};
 
 if ( function_exists( 'wc_get_products' ) ) {
 	$featured_products = wc_get_products(
@@ -319,6 +337,7 @@ get_header();
 						<?php
 						$product_id = $product->get_id();
 						$image      = get_the_post_thumbnail( $product_id, 'medium', array( 'class' => 'ah-product-image', 'loading' => 'lazy', 'alt' => esc_attr( $product->get_name() ) ) );
+						$affiliate_url = $get_affiliate_url( $product );
 						?>
 						<article class="ah-product-card">
 							<a class="ah-product-image-wrap" href="<?php echo esc_url( get_permalink( $product_id ) ); ?>">
@@ -329,8 +348,11 @@ get_header();
 								<?php endif; ?>
 							</a>
 							<div class="ah-product-content">
-								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
+								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>" title="<?php echo esc_attr( $product->get_name() ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
 								<div class="ah-product-price"><?php echo wp_kses_post( $product->get_price_html() ); ?></div>
+								<?php if ( $affiliate_url ) : ?>
+									<a class="ah-product-buy" href="<?php echo esc_url( $affiliate_url ); ?>" target="_blank" rel="sponsored nofollow noopener"><?php esc_html_e( 'Mua ngay', 'affiliatehub-homepage' ); ?> <span aria-hidden="true">→</span></a>
+								<?php endif; ?>
 							</div>
 						</article>
 					<?php endforeach; ?>
@@ -349,6 +371,7 @@ get_header();
 						<?php
 						$product_id = $product->get_id();
 						$image      = get_the_post_thumbnail( $product_id, 'medium', array( 'class' => 'ah-product-image', 'loading' => 'lazy', 'alt' => esc_attr( $product->get_name() ) ) );
+						$affiliate_url = $get_affiliate_url( $product );
 						?>
 						<article class="ah-product-card">
 							<a class="ah-product-image-wrap" href="<?php echo esc_url( get_permalink( $product_id ) ); ?>">
@@ -359,8 +382,11 @@ get_header();
 								<?php endif; ?>
 							</a>
 							<div class="ah-product-content">
-								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
+								<h3><a href="<?php echo esc_url( get_permalink( $product_id ) ); ?>" title="<?php echo esc_attr( $product->get_name() ); ?>"><?php echo esc_html( $product->get_name() ); ?></a></h3>
 								<div class="ah-product-price"><?php echo wp_kses_post( $product->get_price_html() ); ?></div>
+								<?php if ( $affiliate_url ) : ?>
+									<a class="ah-product-buy" href="<?php echo esc_url( $affiliate_url ); ?>" target="_blank" rel="sponsored nofollow noopener"><?php esc_html_e( 'Mua ngay', 'affiliatehub-homepage' ); ?> <span aria-hidden="true">→</span></a>
+								<?php endif; ?>
 							</div>
 						</article>
 					<?php endforeach; ?>
